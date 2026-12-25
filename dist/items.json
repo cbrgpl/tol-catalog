@@ -1,0 +1,5962 @@
+[
+  {
+    "id": "ash-devourer",
+    "group": "units",
+    "title": "Пепельный пожиратель",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/ash-devourer/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/ash-devourer/gifs/motion.gif",
+      "media/units/ash-devourer/gifs/idle.gif",
+      "media/units/ash-devourer/gifs/attack-alt.gif",
+      "media/units/ash-devourer/gifs/attack.gif",
+      "media/units/ash-devourer/gifs/death-alt.gif",
+      "media/units/ash-devourer/gifs/death.gif",
+      "media/units/ash-devourer/gifs/idle-alt.gif",
+      "media/units/ash-devourer/gifs/move-alt.gif",
+      "media/units/ash-devourer/gifs/move.gif"
+    ],
+    "doc": "media/units/ash-devourer/description.md"
+  },
+  {
+    "id": "astral-lancer",
+    "group": "units",
+    "title": "Астральный копейщик",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/astral-lancer/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/astral-lancer/gifs/motion.gif",
+      "media/units/astral-lancer/gifs/idle.gif",
+      "media/units/astral-lancer/gifs/attack-alt.gif",
+      "media/units/astral-lancer/gifs/attack.gif",
+      "media/units/astral-lancer/gifs/death-alt.gif",
+      "media/units/astral-lancer/gifs/death.gif",
+      "media/units/astral-lancer/gifs/idle-alt.gif",
+      "media/units/astral-lancer/gifs/move-alt.gif",
+      "media/units/astral-lancer/gifs/move.gif"
+    ],
+    "doc": "media/units/astral-lancer/description.md"
+  },
+  {
+    "id": "aurion-god-of-singularity",
+    "group": "units",
+    "title": "Аурион, бог сингулярности",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/aurion-god-of-singularity/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/aurion-god-of-singularity/gifs/motion.gif",
+      "media/units/aurion-god-of-singularity/gifs/idle.gif",
+      "media/units/aurion-god-of-singularity/gifs/attack-alt.gif",
+      "media/units/aurion-god-of-singularity/gifs/attack.gif",
+      "media/units/aurion-god-of-singularity/gifs/death-alt.gif",
+      "media/units/aurion-god-of-singularity/gifs/death.gif",
+      "media/units/aurion-god-of-singularity/gifs/idle-alt.gif",
+      "media/units/aurion-god-of-singularity/gifs/move-alt.gif",
+      "media/units/aurion-god-of-singularity/gifs/move.gif"
+    ],
+    "doc": "media/units/aurion-god-of-singularity/description.md"
+  },
+  {
+    "id": "azure-manticore",
+    "group": "units",
+    "title": "Лазурная мантикора",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/azure-manticore/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/azure-manticore/gifs/motion.gif",
+      "media/units/azure-manticore/gifs/idle.gif",
+      "media/units/azure-manticore/gifs/attack-alt.gif",
+      "media/units/azure-manticore/gifs/attack.gif",
+      "media/units/azure-manticore/gifs/death-alt.gif",
+      "media/units/azure-manticore/gifs/death.gif",
+      "media/units/azure-manticore/gifs/idle-alt.gif",
+      "media/units/azure-manticore/gifs/move-alt.gif",
+      "media/units/azure-manticore/gifs/move.gif"
+    ],
+    "doc": "media/units/azure-manticore/description.md"
+  },
+  {
+    "id": "bone-chimera",
+    "group": "units",
+    "title": "Костяная химера",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/bone-chimera/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/bone-chimera/gifs/motion.gif",
+      "media/units/bone-chimera/gifs/idle.gif",
+      "media/units/bone-chimera/gifs/attack-alt.gif",
+      "media/units/bone-chimera/gifs/attack.gif",
+      "media/units/bone-chimera/gifs/death-alt.gif",
+      "media/units/bone-chimera/gifs/death.gif",
+      "media/units/bone-chimera/gifs/idle-alt.gif",
+      "media/units/bone-chimera/gifs/move-alt.gif",
+      "media/units/bone-chimera/gifs/move.gif"
+    ],
+    "doc": "media/units/bone-chimera/description.md"
+  },
+  {
+    "id": "bone-drone",
+    "group": "units",
+    "title": "Костяной дрон",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/bone-drone/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/bone-drone/gifs/motion.gif",
+      "media/units/bone-drone/gifs/idle.gif",
+      "media/units/bone-drone/gifs/attack-alt.gif",
+      "media/units/bone-drone/gifs/attack.gif",
+      "media/units/bone-drone/gifs/death-alt.gif",
+      "media/units/bone-drone/gifs/death.gif",
+      "media/units/bone-drone/gifs/idle-alt.gif",
+      "media/units/bone-drone/gifs/move-alt.gif",
+      "media/units/bone-drone/gifs/move.gif"
+    ],
+    "doc": "media/units/bone-drone/description.md"
+  },
+  {
+    "id": "celestial-leviathan",
+    "group": "units",
+    "title": "Небесный левиафан",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/celestial-leviathan/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/celestial-leviathan/gifs/motion.gif",
+      "media/units/celestial-leviathan/gifs/idle.gif",
+      "media/units/celestial-leviathan/gifs/attack-alt.gif",
+      "media/units/celestial-leviathan/gifs/attack.gif",
+      "media/units/celestial-leviathan/gifs/death-alt.gif",
+      "media/units/celestial-leviathan/gifs/death.gif",
+      "media/units/celestial-leviathan/gifs/idle-alt.gif",
+      "media/units/celestial-leviathan/gifs/move-alt.gif",
+      "media/units/celestial-leviathan/gifs/move.gif"
+    ],
+    "doc": "media/units/celestial-leviathan/description.md"
+  },
+  {
+    "id": "chrome-boar",
+    "group": "units",
+    "title": "Хромовый кабан",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/chrome-boar/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/chrome-boar/gifs/motion.gif",
+      "media/units/chrome-boar/gifs/idle.gif",
+      "media/units/chrome-boar/gifs/attack-alt.gif",
+      "media/units/chrome-boar/gifs/attack.gif",
+      "media/units/chrome-boar/gifs/death-alt.gif",
+      "media/units/chrome-boar/gifs/death.gif",
+      "media/units/chrome-boar/gifs/idle-alt.gif",
+      "media/units/chrome-boar/gifs/move-alt.gif",
+      "media/units/chrome-boar/gifs/move.gif"
+    ],
+    "doc": "media/units/chrome-boar/description.md"
+  },
+  {
+    "id": "chrome-brute",
+    "group": "units",
+    "title": "Хромовый громила",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/chrome-brute/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/chrome-brute/gifs/motion.gif",
+      "media/units/chrome-brute/gifs/idle.gif",
+      "media/units/chrome-brute/gifs/attack-alt.gif",
+      "media/units/chrome-brute/gifs/attack.gif",
+      "media/units/chrome-brute/gifs/death-alt.gif",
+      "media/units/chrome-brute/gifs/death.gif",
+      "media/units/chrome-brute/gifs/idle-alt.gif",
+      "media/units/chrome-brute/gifs/move-alt.gif",
+      "media/units/chrome-brute/gifs/move.gif"
+    ],
+    "doc": "media/units/chrome-brute/description.md"
+  },
+  {
+    "id": "chrono-adept",
+    "group": "units",
+    "title": "Хроноадепт",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/chrono-adept/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/chrono-adept/gifs/motion.gif",
+      "media/units/chrono-adept/gifs/idle.gif",
+      "media/units/chrono-adept/gifs/attack-alt.gif",
+      "media/units/chrono-adept/gifs/attack.gif",
+      "media/units/chrono-adept/gifs/death-alt.gif",
+      "media/units/chrono-adept/gifs/death.gif",
+      "media/units/chrono-adept/gifs/idle-alt.gif",
+      "media/units/chrono-adept/gifs/move-alt.gif",
+      "media/units/chrono-adept/gifs/move.gif"
+    ],
+    "doc": "media/units/chrono-adept/description.md"
+  },
+  {
+    "id": "circuit-seraph",
+    "group": "units",
+    "title": "Серафим контура",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/circuit-seraph/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/circuit-seraph/gifs/motion.gif",
+      "media/units/circuit-seraph/gifs/idle.gif",
+      "media/units/circuit-seraph/gifs/attack-alt.gif",
+      "media/units/circuit-seraph/gifs/attack.gif",
+      "media/units/circuit-seraph/gifs/death-alt.gif",
+      "media/units/circuit-seraph/gifs/death.gif",
+      "media/units/circuit-seraph/gifs/idle-alt.gif",
+      "media/units/circuit-seraph/gifs/move-alt.gif",
+      "media/units/circuit-seraph/gifs/move.gif"
+    ],
+    "doc": "media/units/circuit-seraph/description.md"
+  },
+  {
+    "id": "circuit-volkhv",
+    "group": "units",
+    "title": "Волхв-проводник",
+    "info": "Лечение и управление разрядами",
+    "links": [],
+    "pics": [
+      "media/units/circuit-volkhv/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/circuit-volkhv/gifs/motion.gif",
+      "media/units/circuit-volkhv/gifs/idle.gif",
+      "media/units/circuit-volkhv/gifs/attack-alt.gif",
+      "media/units/circuit-volkhv/gifs/attack.gif",
+      "media/units/circuit-volkhv/gifs/cast-alt.gif",
+      "media/units/circuit-volkhv/gifs/cast.gif",
+      "media/units/circuit-volkhv/gifs/death-alt.gif",
+      "media/units/circuit-volkhv/gifs/death.gif",
+      "media/units/circuit-volkhv/gifs/idle-alt.gif",
+      "media/units/circuit-volkhv/gifs/move-alt.gif",
+      "media/units/circuit-volkhv/gifs/move.gif"
+    ],
+    "doc": "media/units/circuit-volkhv/description.md"
+  },
+  {
+    "id": "clockwork-archivist",
+    "group": "units",
+    "title": "Архивариус-механизм",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/clockwork-archivist/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/clockwork-archivist/gifs/motion.gif",
+      "media/units/clockwork-archivist/gifs/idle.gif",
+      "media/units/clockwork-archivist/gifs/attack-alt.gif",
+      "media/units/clockwork-archivist/gifs/attack.gif",
+      "media/units/clockwork-archivist/gifs/death-alt.gif",
+      "media/units/clockwork-archivist/gifs/death.gif",
+      "media/units/clockwork-archivist/gifs/idle-alt.gif",
+      "media/units/clockwork-archivist/gifs/move-alt.gif",
+      "media/units/clockwork-archivist/gifs/move.gif"
+    ],
+    "doc": "media/units/clockwork-archivist/description.md"
+  },
+  {
+    "id": "copper-automaton",
+    "group": "units",
+    "title": "Медный автоматон",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/copper-automaton/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/copper-automaton/gifs/motion.gif",
+      "media/units/copper-automaton/gifs/idle.gif",
+      "media/units/copper-automaton/gifs/attack-alt.gif",
+      "media/units/copper-automaton/gifs/attack.gif",
+      "media/units/copper-automaton/gifs/death-alt.gif",
+      "media/units/copper-automaton/gifs/death.gif",
+      "media/units/copper-automaton/gifs/idle-alt.gif",
+      "media/units/copper-automaton/gifs/move-alt.gif",
+      "media/units/copper-automaton/gifs/move.gif"
+    ],
+    "doc": "media/units/copper-automaton/description.md"
+  },
+  {
+    "id": "crystal-engineer",
+    "group": "units",
+    "title": "Кристальный инженер",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/crystal-engineer/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/crystal-engineer/gifs/motion.gif",
+      "media/units/crystal-engineer/gifs/idle.gif",
+      "media/units/crystal-engineer/gifs/attack-alt.gif",
+      "media/units/crystal-engineer/gifs/attack.gif",
+      "media/units/crystal-engineer/gifs/death-alt.gif",
+      "media/units/crystal-engineer/gifs/death.gif",
+      "media/units/crystal-engineer/gifs/idle-alt.gif",
+      "media/units/crystal-engineer/gifs/move-alt.gif",
+      "media/units/crystal-engineer/gifs/move.gif"
+    ],
+    "doc": "media/units/crystal-engineer/description.md"
+  },
+  {
+    "id": "cyber-bear",
+    "group": "units",
+    "title": "Кибермедведь",
+    "info": "Тяжёлый боец ближнего боя",
+    "links": [],
+    "pics": [
+      "media/units/cyber-bear/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/cyber-bear/gifs/motion.gif",
+      "media/units/cyber-bear/gifs/idle.gif",
+      "media/units/cyber-bear/gifs/attack.gif",
+      "media/units/cyber-bear/gifs/death.gif",
+      "media/units/cyber-bear/gifs/grass.gif",
+      "media/units/cyber-bear/gifs/move.gif",
+      "media/units/cyber-bear/gifs/rot.gif",
+      "media/units/cyber-bear/gifs/views.gif"
+    ],
+    "doc": "media/units/cyber-bear/description.md"
+  },
+  {
+    "id": "cyber-berserker",
+    "group": "units",
+    "title": "Киберберсерк",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/cyber-berserker/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/cyber-berserker/gifs/motion.gif",
+      "media/units/cyber-berserker/gifs/idle.gif",
+      "media/units/cyber-berserker/gifs/attack-alt.gif",
+      "media/units/cyber-berserker/gifs/attack.gif",
+      "media/units/cyber-berserker/gifs/death-alt.gif",
+      "media/units/cyber-berserker/gifs/death.gif",
+      "media/units/cyber-berserker/gifs/idle-alt.gif",
+      "media/units/cyber-berserker/gifs/move-alt.gif",
+      "media/units/cyber-berserker/gifs/move.gif"
+    ],
+    "doc": "media/units/cyber-berserker/description.md"
+  },
+  {
+    "id": "cyber-wolf",
+    "group": "units",
+    "title": "Волк-гончая",
+    "info": "Быстрый преследователь",
+    "links": [],
+    "pics": [
+      "media/units/cyber-wolf/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/cyber-wolf/gifs/motion.gif",
+      "media/units/cyber-wolf/gifs/idle.gif",
+      "media/units/cyber-wolf/gifs/actions-compare.gif",
+      "media/units/cyber-wolf/gifs/actions-slow.gif",
+      "media/units/cyber-wolf/gifs/attack.gif",
+      "media/units/cyber-wolf/gifs/cast.gif",
+      "media/units/cyber-wolf/gifs/death-compare.gif",
+      "media/units/cyber-wolf/gifs/death-slow.gif",
+      "media/units/cyber-wolf/gifs/death.gif",
+      "media/units/cyber-wolf/gifs/move.gif",
+      "media/units/cyber-wolf/gifs/views.gif"
+    ],
+    "doc": "media/units/cyber-wolf/description.md"
+  },
+  {
+    "id": "cyborg-zombie",
+    "group": "units",
+    "title": "Зомби-киборг",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/cyborg-zombie/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/cyborg-zombie/gifs/motion.gif",
+      "media/units/cyborg-zombie/gifs/idle.gif",
+      "media/units/cyborg-zombie/gifs/attack-alt.gif",
+      "media/units/cyborg-zombie/gifs/attack.gif",
+      "media/units/cyborg-zombie/gifs/death-alt.gif",
+      "media/units/cyborg-zombie/gifs/death.gif",
+      "media/units/cyborg-zombie/gifs/idle-alt.gif",
+      "media/units/cyborg-zombie/gifs/move-alt.gif",
+      "media/units/cyborg-zombie/gifs/move.gif"
+    ],
+    "doc": "media/units/cyborg-zombie/description.md"
+  },
+  {
+    "id": "death-knight",
+    "group": "units",
+    "title": "Некрорыцарь",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/death-knight/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/death-knight/gifs/motion.gif",
+      "media/units/death-knight/gifs/idle.gif",
+      "media/units/death-knight/gifs/attack-alt.gif",
+      "media/units/death-knight/gifs/attack.gif",
+      "media/units/death-knight/gifs/death-alt.gif",
+      "media/units/death-knight/gifs/death.gif",
+      "media/units/death-knight/gifs/idle-alt.gif",
+      "media/units/death-knight/gifs/move-alt.gif",
+      "media/units/death-knight/gifs/move.gif"
+    ],
+    "doc": "media/units/death-knight/description.md"
+  },
+  {
+    "id": "druzhinnik",
+    "group": "units",
+    "title": "Дружинник",
+    "info": "Щитоносец передней линии",
+    "links": [],
+    "pics": [
+      "media/units/druzhinnik/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/druzhinnik/gifs/motion.gif",
+      "media/units/druzhinnik/gifs/idle.gif",
+      "media/units/druzhinnik/gifs/attack-alt.gif",
+      "media/units/druzhinnik/gifs/attack.gif",
+      "media/units/druzhinnik/gifs/cast-alt.gif",
+      "media/units/druzhinnik/gifs/cast.gif",
+      "media/units/druzhinnik/gifs/death-alt.gif",
+      "media/units/druzhinnik/gifs/death.gif",
+      "media/units/druzhinnik/gifs/idle-alt.gif",
+      "media/units/druzhinnik/gifs/move-alt.gif",
+      "media/units/druzhinnik/gifs/move.gif"
+    ],
+    "doc": "media/units/druzhinnik/description.md"
+  },
+  {
+    "id": "eclipse-warden",
+    "group": "units",
+    "title": "Хранитель затмения",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/eclipse-warden/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/eclipse-warden/gifs/motion.gif",
+      "media/units/eclipse-warden/gifs/idle.gif",
+      "media/units/eclipse-warden/gifs/attack-alt.gif",
+      "media/units/eclipse-warden/gifs/attack.gif",
+      "media/units/eclipse-warden/gifs/death-alt.gif",
+      "media/units/eclipse-warden/gifs/death.gif",
+      "media/units/eclipse-warden/gifs/idle-alt.gif",
+      "media/units/eclipse-warden/gifs/move-alt.gif",
+      "media/units/eclipse-warden/gifs/move.gif"
+    ],
+    "doc": "media/units/eclipse-warden/description.md"
+  },
+  {
+    "id": "ether-witch",
+    "group": "units",
+    "title": "Эфирная ведьма",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/ether-witch/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/ether-witch/gifs/motion.gif",
+      "media/units/ether-witch/gifs/idle.gif",
+      "media/units/ether-witch/gifs/attack-alt.gif",
+      "media/units/ether-witch/gifs/attack.gif",
+      "media/units/ether-witch/gifs/death-alt.gif",
+      "media/units/ether-witch/gifs/death.gif",
+      "media/units/ether-witch/gifs/idle-alt.gif",
+      "media/units/ether-witch/gifs/move-alt.gif",
+      "media/units/ether-witch/gifs/move.gif"
+    ],
+    "doc": "media/units/ether-witch/description.md"
+  },
+  {
+    "id": "fiber-fox",
+    "group": "units",
+    "title": "Оптоволоконная лиса",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/fiber-fox/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/fiber-fox/gifs/motion.gif",
+      "media/units/fiber-fox/gifs/idle.gif",
+      "media/units/fiber-fox/gifs/attack-alt.gif",
+      "media/units/fiber-fox/gifs/attack.gif",
+      "media/units/fiber-fox/gifs/death-alt.gif",
+      "media/units/fiber-fox/gifs/death.gif",
+      "media/units/fiber-fox/gifs/idle-alt.gif",
+      "media/units/fiber-fox/gifs/move-alt.gif",
+      "media/units/fiber-fox/gifs/move.gif"
+    ],
+    "doc": "media/units/fiber-fox/description.md"
+  },
+  {
+    "id": "firebird",
+    "group": "units",
+    "title": "Жар-птица",
+    "info": "Воздушный разведчик",
+    "links": [],
+    "pics": [
+      "media/units/firebird/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/firebird/gifs/motion.gif",
+      "media/units/firebird/gifs/idle.gif",
+      "media/units/firebird/gifs/actions.gif",
+      "media/units/firebird/gifs/attack.gif",
+      "media/units/firebird/gifs/death.gif",
+      "media/units/firebird/gifs/grass.gif",
+      "media/units/firebird/gifs/move.gif",
+      "media/units/firebird/gifs/orbit.gif",
+      "media/units/firebird/gifs/views.gif"
+    ],
+    "doc": "media/units/firebird/description.md"
+  },
+  {
+    "id": "forge-bogatyr",
+    "group": "units",
+    "title": "Богатырь-кузнец",
+    "info": "Широкий удар по фронту",
+    "links": [],
+    "pics": [
+      "media/units/forge-bogatyr/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/forge-bogatyr/gifs/motion.gif",
+      "media/units/forge-bogatyr/gifs/idle.gif",
+      "media/units/forge-bogatyr/gifs/attack.gif",
+      "media/units/forge-bogatyr/gifs/death.gif",
+      "media/units/forge-bogatyr/gifs/move.gif",
+      "media/units/forge-bogatyr/gifs/views.gif"
+    ],
+    "doc": "media/units/forge-bogatyr/description.md"
+  },
+  {
+    "id": "granite-besieger",
+    "group": "units",
+    "title": "Гранитный осадник",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/granite-besieger/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/granite-besieger/gifs/motion.gif",
+      "media/units/granite-besieger/gifs/idle.gif",
+      "media/units/granite-besieger/gifs/attack-alt.gif",
+      "media/units/granite-besieger/gifs/attack.gif",
+      "media/units/granite-besieger/gifs/death-alt.gif",
+      "media/units/granite-besieger/gifs/death.gif",
+      "media/units/granite-besieger/gifs/idle-alt.gif",
+      "media/units/granite-besieger/gifs/move-alt.gif",
+      "media/units/granite-besieger/gifs/move.gif"
+    ],
+    "doc": "media/units/granite-besieger/description.md"
+  },
+  {
+    "id": "hell-weaver",
+    "group": "units",
+    "title": "Адский ткач",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/hell-weaver/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/hell-weaver/gifs/motion.gif",
+      "media/units/hell-weaver/gifs/idle.gif",
+      "media/units/hell-weaver/gifs/attack-alt.gif",
+      "media/units/hell-weaver/gifs/attack.gif",
+      "media/units/hell-weaver/gifs/death-alt.gif",
+      "media/units/hell-weaver/gifs/death.gif",
+      "media/units/hell-weaver/gifs/idle-alt.gif",
+      "media/units/hell-weaver/gifs/move-alt.gif",
+      "media/units/hell-weaver/gifs/move.gif"
+    ],
+    "doc": "media/units/hell-weaver/description.md"
+  },
+  {
+    "id": "hexapod-sentry",
+    "group": "units",
+    "title": "Часовой-гексапод",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/hexapod-sentry/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/hexapod-sentry/gifs/motion.gif",
+      "media/units/hexapod-sentry/gifs/idle.gif",
+      "media/units/hexapod-sentry/gifs/attack-alt.gif",
+      "media/units/hexapod-sentry/gifs/attack.gif",
+      "media/units/hexapod-sentry/gifs/death-alt.gif",
+      "media/units/hexapod-sentry/gifs/death.gif",
+      "media/units/hexapod-sentry/gifs/idle-alt.gif",
+      "media/units/hexapod-sentry/gifs/move-alt.gif",
+      "media/units/hexapod-sentry/gifs/move.gif"
+    ],
+    "doc": "media/units/hexapod-sentry/description.md"
+  },
+  {
+    "id": "holo-succubus",
+    "group": "units",
+    "title": "Голографический суккуб",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/holo-succubus/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/holo-succubus/gifs/motion.gif",
+      "media/units/holo-succubus/gifs/idle.gif",
+      "media/units/holo-succubus/gifs/attack-alt.gif",
+      "media/units/holo-succubus/gifs/attack.gif",
+      "media/units/holo-succubus/gifs/death-alt.gif",
+      "media/units/holo-succubus/gifs/death.gif",
+      "media/units/holo-succubus/gifs/idle-alt.gif",
+      "media/units/holo-succubus/gifs/move-alt.gif",
+      "media/units/holo-succubus/gifs/move.gif"
+    ],
+    "doc": "media/units/holo-succubus/description.md"
+  },
+  {
+    "id": "horned-cyberguard",
+    "group": "units",
+    "title": "Рогатый киберстраж",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/horned-cyberguard/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/horned-cyberguard/gifs/motion.gif",
+      "media/units/horned-cyberguard/gifs/idle.gif",
+      "media/units/horned-cyberguard/gifs/attack-alt.gif",
+      "media/units/horned-cyberguard/gifs/attack.gif",
+      "media/units/horned-cyberguard/gifs/death-alt.gif",
+      "media/units/horned-cyberguard/gifs/death.gif",
+      "media/units/horned-cyberguard/gifs/idle-alt.gif",
+      "media/units/horned-cyberguard/gifs/move-alt.gif",
+      "media/units/horned-cyberguard/gifs/move.gif"
+    ],
+    "doc": "media/units/horned-cyberguard/description.md"
+  },
+  {
+    "id": "hydraulic-minotaur",
+    "group": "units",
+    "title": "Гидравлический минотавр",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/hydraulic-minotaur/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/hydraulic-minotaur/gifs/motion.gif",
+      "media/units/hydraulic-minotaur/gifs/idle.gif",
+      "media/units/hydraulic-minotaur/gifs/attack-alt.gif",
+      "media/units/hydraulic-minotaur/gifs/attack.gif",
+      "media/units/hydraulic-minotaur/gifs/death-alt.gif",
+      "media/units/hydraulic-minotaur/gifs/death.gif",
+      "media/units/hydraulic-minotaur/gifs/idle-alt.gif",
+      "media/units/hydraulic-minotaur/gifs/move-alt.gif",
+      "media/units/hydraulic-minotaur/gifs/move.gif"
+    ],
+    "doc": "media/units/hydraulic-minotaur/description.md"
+  },
+  {
+    "id": "ice-circuit",
+    "group": "units",
+    "title": "Ледяной контур",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/ice-circuit/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/ice-circuit/gifs/motion.gif",
+      "media/units/ice-circuit/gifs/idle.gif",
+      "media/units/ice-circuit/gifs/attack-alt.gif",
+      "media/units/ice-circuit/gifs/attack.gif",
+      "media/units/ice-circuit/gifs/death-alt.gif",
+      "media/units/ice-circuit/gifs/death.gif",
+      "media/units/ice-circuit/gifs/idle-alt.gif",
+      "media/units/ice-circuit/gifs/move-alt.gif",
+      "media/units/ice-circuit/gifs/move.gif"
+    ],
+    "doc": "media/units/ice-circuit/description.md"
+  },
+  {
+    "id": "implant-alchemist",
+    "group": "units",
+    "title": "Алхимик имплантов",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/implant-alchemist/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/implant-alchemist/gifs/motion.gif",
+      "media/units/implant-alchemist/gifs/idle.gif",
+      "media/units/implant-alchemist/gifs/attack-alt.gif",
+      "media/units/implant-alchemist/gifs/attack.gif",
+      "media/units/implant-alchemist/gifs/death-alt.gif",
+      "media/units/implant-alchemist/gifs/death.gif",
+      "media/units/implant-alchemist/gifs/idle-alt.gif",
+      "media/units/implant-alchemist/gifs/move-alt.gif",
+      "media/units/implant-alchemist/gifs/move.gif"
+    ],
+    "doc": "media/units/implant-alchemist/description.md"
+  },
+  {
+    "id": "iron-boar",
+    "group": "units",
+    "title": "Вепрь-таран",
+    "info": "Прорыв строя",
+    "links": [],
+    "pics": [
+      "media/units/iron-boar/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/iron-boar/gifs/motion.gif",
+      "media/units/iron-boar/gifs/idle.gif",
+      "media/units/iron-boar/gifs/attack-alt.gif",
+      "media/units/iron-boar/gifs/attack.gif",
+      "media/units/iron-boar/gifs/death-alt.gif",
+      "media/units/iron-boar/gifs/death.gif",
+      "media/units/iron-boar/gifs/idle-alt.gif",
+      "media/units/iron-boar/gifs/move-alt.gif",
+      "media/units/iron-boar/gifs/move.gif"
+    ],
+    "doc": "media/units/iron-boar/description.md"
+  },
+  {
+    "id": "kobold-collector",
+    "group": "units",
+    "title": "Кобольд-сборщик",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/kobold-collector/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/kobold-collector/gifs/motion.gif",
+      "media/units/kobold-collector/gifs/idle.gif",
+      "media/units/kobold-collector/gifs/attack-alt.gif",
+      "media/units/kobold-collector/gifs/attack.gif",
+      "media/units/kobold-collector/gifs/death-alt.gif",
+      "media/units/kobold-collector/gifs/death.gif",
+      "media/units/kobold-collector/gifs/idle-alt.gif",
+      "media/units/kobold-collector/gifs/move-alt.gif",
+      "media/units/kobold-collector/gifs/move.gif"
+    ],
+    "doc": "media/units/kobold-collector/description.md"
+  },
+  {
+    "id": "light-acolyte",
+    "group": "units",
+    "title": "Световой аколит",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/light-acolyte/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/light-acolyte/gifs/motion.gif",
+      "media/units/light-acolyte/gifs/idle.gif",
+      "media/units/light-acolyte/gifs/attack-alt.gif",
+      "media/units/light-acolyte/gifs/attack.gif",
+      "media/units/light-acolyte/gifs/death-alt.gif",
+      "media/units/light-acolyte/gifs/death.gif",
+      "media/units/light-acolyte/gifs/idle-alt.gif",
+      "media/units/light-acolyte/gifs/move-alt.gif",
+      "media/units/light-acolyte/gifs/move.gif"
+    ],
+    "doc": "media/units/light-acolyte/description.md"
+  },
+  {
+    "id": "liquid-metal-slime",
+    "group": "units",
+    "title": "Жидкометаллическая слизь",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/liquid-metal-slime/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/liquid-metal-slime/gifs/motion.gif",
+      "media/units/liquid-metal-slime/gifs/idle.gif",
+      "media/units/liquid-metal-slime/gifs/attack-alt.gif",
+      "media/units/liquid-metal-slime/gifs/attack.gif",
+      "media/units/liquid-metal-slime/gifs/death-alt.gif",
+      "media/units/liquid-metal-slime/gifs/death.gif",
+      "media/units/liquid-metal-slime/gifs/idle-alt.gif",
+      "media/units/liquid-metal-slime/gifs/move-alt.gif",
+      "media/units/liquid-metal-slime/gifs/move.gif"
+    ],
+    "doc": "media/units/liquid-metal-slime/description.md"
+  },
+  {
+    "id": "lunar-valkyrie",
+    "group": "units",
+    "title": "Лунная валькирия",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/lunar-valkyrie/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/lunar-valkyrie/gifs/motion.gif",
+      "media/units/lunar-valkyrie/gifs/idle.gif",
+      "media/units/lunar-valkyrie/gifs/attack-alt.gif",
+      "media/units/lunar-valkyrie/gifs/attack.gif",
+      "media/units/lunar-valkyrie/gifs/death-alt.gif",
+      "media/units/lunar-valkyrie/gifs/death.gif",
+      "media/units/lunar-valkyrie/gifs/idle-alt.gif",
+      "media/units/lunar-valkyrie/gifs/move-alt.gif",
+      "media/units/lunar-valkyrie/gifs/move.gif"
+    ],
+    "doc": "media/units/lunar-valkyrie/description.md"
+  },
+  {
+    "id": "magnetic-knight",
+    "group": "units",
+    "title": "Магнитный рыцарь",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/magnetic-knight/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/magnetic-knight/gifs/motion.gif",
+      "media/units/magnetic-knight/gifs/idle.gif",
+      "media/units/magnetic-knight/gifs/attack-alt.gif",
+      "media/units/magnetic-knight/gifs/attack.gif",
+      "media/units/magnetic-knight/gifs/death-alt.gif",
+      "media/units/magnetic-knight/gifs/death.gif",
+      "media/units/magnetic-knight/gifs/idle-alt.gif",
+      "media/units/magnetic-knight/gifs/move-alt.gif",
+      "media/units/magnetic-knight/gifs/move.gif"
+    ],
+    "doc": "media/units/magnetic-knight/description.md"
+  },
+  {
+    "id": "mecha-scorpion",
+    "group": "units",
+    "title": "Механический скорпион",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/mecha-scorpion/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/mecha-scorpion/gifs/motion.gif",
+      "media/units/mecha-scorpion/gifs/idle.gif",
+      "media/units/mecha-scorpion/gifs/attack-alt.gif",
+      "media/units/mecha-scorpion/gifs/attack.gif",
+      "media/units/mecha-scorpion/gifs/death-alt.gif",
+      "media/units/mecha-scorpion/gifs/death.gif",
+      "media/units/mecha-scorpion/gifs/idle-alt.gif",
+      "media/units/mecha-scorpion/gifs/move-alt.gif",
+      "media/units/mecha-scorpion/gifs/move.gif"
+    ],
+    "doc": "media/units/mecha-scorpion/description.md"
+  },
+  {
+    "id": "mercury-double",
+    "group": "units",
+    "title": "Ртутный двойник",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/mercury-double/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/mercury-double/gifs/motion.gif",
+      "media/units/mercury-double/gifs/idle.gif",
+      "media/units/mercury-double/gifs/attack-alt.gif",
+      "media/units/mercury-double/gifs/attack.gif",
+      "media/units/mercury-double/gifs/death-alt.gif",
+      "media/units/mercury-double/gifs/death.gif",
+      "media/units/mercury-double/gifs/idle-alt.gif",
+      "media/units/mercury-double/gifs/move-alt.gif",
+      "media/units/mercury-double/gifs/move.gif"
+    ],
+    "doc": "media/units/mercury-double/description.md"
+  },
+  {
+    "id": "morgath-chrome-king",
+    "group": "units",
+    "title": "Моргат, король хрома",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/morgath-chrome-king/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/morgath-chrome-king/gifs/motion.gif",
+      "media/units/morgath-chrome-king/gifs/idle.gif",
+      "media/units/morgath-chrome-king/gifs/attack-alt.gif",
+      "media/units/morgath-chrome-king/gifs/attack.gif",
+      "media/units/morgath-chrome-king/gifs/death-alt.gif",
+      "media/units/morgath-chrome-king/gifs/death.gif",
+      "media/units/morgath-chrome-king/gifs/idle-alt.gif",
+      "media/units/morgath-chrome-king/gifs/move-alt.gif",
+      "media/units/morgath-chrome-king/gifs/move.gif"
+    ],
+    "doc": "media/units/morgath-chrome-king/description.md"
+  },
+  {
+    "id": "necron-lord-of-the-dead-net",
+    "group": "units",
+    "title": "Некрон, владыка мёртвой сети",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/necron-lord-of-the-dead-net/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/necron-lord-of-the-dead-net/gifs/motion.gif",
+      "media/units/necron-lord-of-the-dead-net/gifs/idle.gif",
+      "media/units/necron-lord-of-the-dead-net/gifs/attack-alt.gif",
+      "media/units/necron-lord-of-the-dead-net/gifs/attack.gif",
+      "media/units/necron-lord-of-the-dead-net/gifs/death-alt.gif",
+      "media/units/necron-lord-of-the-dead-net/gifs/death.gif",
+      "media/units/necron-lord-of-the-dead-net/gifs/idle-alt.gif",
+      "media/units/necron-lord-of-the-dead-net/gifs/move-alt.gif",
+      "media/units/necron-lord-of-the-dead-net/gifs/move.gif"
+    ],
+    "doc": "media/units/necron-lord-of-the-dead-net/description.md"
+  },
+  {
+    "id": "neon-basilisk",
+    "group": "units",
+    "title": "Неоновый василиск",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/neon-basilisk/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/neon-basilisk/gifs/motion.gif",
+      "media/units/neon-basilisk/gifs/idle.gif",
+      "media/units/neon-basilisk/gifs/attack-alt.gif",
+      "media/units/neon-basilisk/gifs/attack.gif",
+      "media/units/neon-basilisk/gifs/death-alt.gif",
+      "media/units/neon-basilisk/gifs/death.gif",
+      "media/units/neon-basilisk/gifs/idle-alt.gif",
+      "media/units/neon-basilisk/gifs/move-alt.gif",
+      "media/units/neon-basilisk/gifs/move.gif"
+    ],
+    "doc": "media/units/neon-basilisk/description.md"
+  },
+  {
+    "id": "neon-goblin",
+    "group": "units",
+    "title": "Неоновый гоблин",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/neon-goblin/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/neon-goblin/gifs/motion.gif",
+      "media/units/neon-goblin/gifs/idle.gif",
+      "media/units/neon-goblin/gifs/attack-alt.gif",
+      "media/units/neon-goblin/gifs/attack.gif",
+      "media/units/neon-goblin/gifs/death-alt.gif",
+      "media/units/neon-goblin/gifs/death.gif",
+      "media/units/neon-goblin/gifs/idle-alt.gif",
+      "media/units/neon-goblin/gifs/move-alt.gif",
+      "media/units/neon-goblin/gifs/move.gif"
+    ],
+    "doc": "media/units/neon-goblin/description.md"
+  },
+  {
+    "id": "net-warlock",
+    "group": "units",
+    "title": "Сетевой ведьмак",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/net-warlock/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/net-warlock/gifs/motion.gif",
+      "media/units/net-warlock/gifs/idle.gif",
+      "media/units/net-warlock/gifs/attack-alt.gif",
+      "media/units/net-warlock/gifs/attack.gif",
+      "media/units/net-warlock/gifs/death-alt.gif",
+      "media/units/net-warlock/gifs/death.gif",
+      "media/units/net-warlock/gifs/idle-alt.gif",
+      "media/units/net-warlock/gifs/move-alt.gif",
+      "media/units/net-warlock/gifs/move.gif"
+    ],
+    "doc": "media/units/net-warlock/description.md"
+  },
+  {
+    "id": "obsidian-automaton",
+    "group": "units",
+    "title": "Обсидиановый автомат",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/obsidian-automaton/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/obsidian-automaton/gifs/motion.gif",
+      "media/units/obsidian-automaton/gifs/idle.gif",
+      "media/units/obsidian-automaton/gifs/attack-alt.gif",
+      "media/units/obsidian-automaton/gifs/attack.gif",
+      "media/units/obsidian-automaton/gifs/death-alt.gif",
+      "media/units/obsidian-automaton/gifs/death.gif",
+      "media/units/obsidian-automaton/gifs/idle-alt.gif",
+      "media/units/obsidian-automaton/gifs/move-alt.gif",
+      "media/units/obsidian-automaton/gifs/move.gif"
+    ],
+    "doc": "media/units/obsidian-automaton/description.md"
+  },
+  {
+    "id": "orc-mercenary",
+    "group": "units",
+    "title": "Орк-наёмник",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/orc-mercenary/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/orc-mercenary/gifs/motion.gif",
+      "media/units/orc-mercenary/gifs/idle.gif",
+      "media/units/orc-mercenary/gifs/attack-alt.gif",
+      "media/units/orc-mercenary/gifs/attack.gif",
+      "media/units/orc-mercenary/gifs/death-alt.gif",
+      "media/units/orc-mercenary/gifs/death.gif",
+      "media/units/orc-mercenary/gifs/idle-alt.gif",
+      "media/units/orc-mercenary/gifs/move-alt.gif",
+      "media/units/orc-mercenary/gifs/move.gif"
+    ],
+    "doc": "media/units/orc-mercenary/description.md"
+  },
+  {
+    "id": "plasma-duelist",
+    "group": "units",
+    "title": "Плазменный дуэлянт",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/plasma-duelist/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/plasma-duelist/gifs/motion.gif",
+      "media/units/plasma-duelist/gifs/idle.gif",
+      "media/units/plasma-duelist/gifs/attack-alt.gif",
+      "media/units/plasma-duelist/gifs/attack.gif",
+      "media/units/plasma-duelist/gifs/death-alt.gif",
+      "media/units/plasma-duelist/gifs/death.gif",
+      "media/units/plasma-duelist/gifs/idle-alt.gif",
+      "media/units/plasma-duelist/gifs/move-alt.gif",
+      "media/units/plasma-duelist/gifs/move.gif"
+    ],
+    "doc": "media/units/plasma-duelist/description.md"
+  },
+  {
+    "id": "plasma-mage",
+    "group": "units",
+    "title": "Плазменный чародей",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/plasma-mage/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/plasma-mage/gifs/motion.gif",
+      "media/units/plasma-mage/gifs/idle.gif",
+      "media/units/plasma-mage/gifs/attack-alt.gif",
+      "media/units/plasma-mage/gifs/attack.gif",
+      "media/units/plasma-mage/gifs/death-alt.gif",
+      "media/units/plasma-mage/gifs/death.gif",
+      "media/units/plasma-mage/gifs/idle-alt.gif",
+      "media/units/plasma-mage/gifs/move-alt.gif",
+      "media/units/plasma-mage/gifs/move.gif"
+    ],
+    "doc": "media/units/plasma-mage/description.md"
+  },
+  {
+    "id": "plasma-vortex",
+    "group": "units",
+    "title": "Плазменный вихрь",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/plasma-vortex/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/plasma-vortex/gifs/motion.gif",
+      "media/units/plasma-vortex/gifs/idle.gif",
+      "media/units/plasma-vortex/gifs/attack-alt.gif",
+      "media/units/plasma-vortex/gifs/attack.gif",
+      "media/units/plasma-vortex/gifs/death-alt.gif",
+      "media/units/plasma-vortex/gifs/death.gif",
+      "media/units/plasma-vortex/gifs/idle-alt.gif",
+      "media/units/plasma-vortex/gifs/move-alt.gif",
+      "media/units/plasma-vortex/gifs/move.gif"
+    ],
+    "doc": "media/units/plasma-vortex/description.md"
+  },
+  {
+    "id": "porcelain-guard",
+    "group": "units",
+    "title": "Фарфоровый страж",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/porcelain-guard/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/porcelain-guard/gifs/motion.gif",
+      "media/units/porcelain-guard/gifs/idle.gif",
+      "media/units/porcelain-guard/gifs/attack-alt.gif",
+      "media/units/porcelain-guard/gifs/attack.gif",
+      "media/units/porcelain-guard/gifs/death-alt.gif",
+      "media/units/porcelain-guard/gifs/death.gif",
+      "media/units/porcelain-guard/gifs/idle-alt.gif",
+      "media/units/porcelain-guard/gifs/move-alt.gif",
+      "media/units/porcelain-guard/gifs/move.gif"
+    ],
+    "doc": "media/units/porcelain-guard/description.md"
+  },
+  {
+    "id": "prism-drone",
+    "group": "units",
+    "title": "Призменный дрон",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/prism-drone/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/prism-drone/gifs/motion.gif",
+      "media/units/prism-drone/gifs/idle.gif",
+      "media/units/prism-drone/gifs/attack-alt.gif",
+      "media/units/prism-drone/gifs/attack.gif",
+      "media/units/prism-drone/gifs/death-alt.gif",
+      "media/units/prism-drone/gifs/death.gif",
+      "media/units/prism-drone/gifs/idle-alt.gif",
+      "media/units/prism-drone/gifs/move-alt.gif",
+      "media/units/prism-drone/gifs/move.gif"
+    ],
+    "doc": "media/units/prism-drone/description.md"
+  },
+  {
+    "id": "protocol-archmage",
+    "group": "units",
+    "title": "Архимаг протоколов",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/protocol-archmage/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/protocol-archmage/gifs/motion.gif",
+      "media/units/protocol-archmage/gifs/idle.gif",
+      "media/units/protocol-archmage/gifs/attack-alt.gif",
+      "media/units/protocol-archmage/gifs/attack.gif",
+      "media/units/protocol-archmage/gifs/death-alt.gif",
+      "media/units/protocol-archmage/gifs/death.gif",
+      "media/units/protocol-archmage/gifs/idle-alt.gif",
+      "media/units/protocol-archmage/gifs/move-alt.gif",
+      "media/units/protocol-archmage/gifs/move.gif"
+    ],
+    "doc": "media/units/protocol-archmage/description.md"
+  },
+  {
+    "id": "quantum-griffin",
+    "group": "units",
+    "title": "Квантовый грифон",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/quantum-griffin/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/quantum-griffin/gifs/motion.gif",
+      "media/units/quantum-griffin/gifs/idle.gif",
+      "media/units/quantum-griffin/gifs/attack-alt.gif",
+      "media/units/quantum-griffin/gifs/attack.gif",
+      "media/units/quantum-griffin/gifs/death-alt.gif",
+      "media/units/quantum-griffin/gifs/death.gif",
+      "media/units/quantum-griffin/gifs/idle-alt.gif",
+      "media/units/quantum-griffin/gifs/move-alt.gif",
+      "media/units/quantum-griffin/gifs/move.gif"
+    ],
+    "doc": "media/units/quantum-griffin/description.md"
+  },
+  {
+    "id": "reactor-demon",
+    "group": "units",
+    "title": "Демон реактора",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/reactor-demon/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/reactor-demon/gifs/motion.gif",
+      "media/units/reactor-demon/gifs/idle.gif",
+      "media/units/reactor-demon/gifs/attack-alt.gif",
+      "media/units/reactor-demon/gifs/attack.gif",
+      "media/units/reactor-demon/gifs/death-alt.gif",
+      "media/units/reactor-demon/gifs/death.gif",
+      "media/units/reactor-demon/gifs/idle-alt.gif",
+      "media/units/reactor-demon/gifs/move-alt.gif",
+      "media/units/reactor-demon/gifs/move.gif"
+    ],
+    "doc": "media/units/reactor-demon/description.md"
+  },
+  {
+    "id": "rift-spawn",
+    "group": "units",
+    "title": "Порождение разлома",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/rift-spawn/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/rift-spawn/gifs/motion.gif",
+      "media/units/rift-spawn/gifs/idle.gif",
+      "media/units/rift-spawn/gifs/attack-alt.gif",
+      "media/units/rift-spawn/gifs/attack.gif",
+      "media/units/rift-spawn/gifs/death-alt.gif",
+      "media/units/rift-spawn/gifs/death.gif",
+      "media/units/rift-spawn/gifs/idle-alt.gif",
+      "media/units/rift-spawn/gifs/move-alt.gif",
+      "media/units/rift-spawn/gifs/move.gif"
+    ],
+    "doc": "media/units/rift-spawn/description.md"
+  },
+  {
+    "id": "root-leshy",
+    "group": "units",
+    "title": "Леший-корневик",
+    "info": "Удержание прохода",
+    "links": [],
+    "pics": [
+      "media/units/root-leshy/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/root-leshy/gifs/motion.gif",
+      "media/units/root-leshy/gifs/idle.gif",
+      "media/units/root-leshy/gifs/attack.gif",
+      "media/units/root-leshy/gifs/cast.gif",
+      "media/units/root-leshy/gifs/death.gif",
+      "media/units/root-leshy/gifs/move.gif"
+    ],
+    "doc": "media/units/root-leshy/description.md"
+  },
+  {
+    "id": "rune-apprentice",
+    "group": "units",
+    "title": "Рунный ученик",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/rune-apprentice/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/rune-apprentice/gifs/motion.gif",
+      "media/units/rune-apprentice/gifs/idle.gif",
+      "media/units/rune-apprentice/gifs/attack-alt.gif",
+      "media/units/rune-apprentice/gifs/attack.gif",
+      "media/units/rune-apprentice/gifs/death-alt.gif",
+      "media/units/rune-apprentice/gifs/death.gif",
+      "media/units/rune-apprentice/gifs/idle-alt.gif",
+      "media/units/rune-apprentice/gifs/move-alt.gif",
+      "media/units/rune-apprentice/gifs/move.gif"
+    ],
+    "doc": "media/units/rune-apprentice/description.md"
+  },
+  {
+    "id": "rune-golem",
+    "group": "units",
+    "title": "Рунный голем",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/rune-golem/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/rune-golem/gifs/motion.gif",
+      "media/units/rune-golem/gifs/idle.gif",
+      "media/units/rune-golem/gifs/attack-alt.gif",
+      "media/units/rune-golem/gifs/attack.gif",
+      "media/units/rune-golem/gifs/death-alt.gif",
+      "media/units/rune-golem/gifs/death.gif",
+      "media/units/rune-golem/gifs/idle-alt.gif",
+      "media/units/rune-golem/gifs/move-alt.gif",
+      "media/units/rune-golem/gifs/move.gif"
+    ],
+    "doc": "media/units/rune-golem/description.md"
+  },
+  {
+    "id": "sand-resonator",
+    "group": "units",
+    "title": "Песчаный резонатор",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/sand-resonator/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/sand-resonator/gifs/motion.gif",
+      "media/units/sand-resonator/gifs/idle.gif",
+      "media/units/sand-resonator/gifs/attack-alt.gif",
+      "media/units/sand-resonator/gifs/attack.gif",
+      "media/units/sand-resonator/gifs/death-alt.gif",
+      "media/units/sand-resonator/gifs/death.gif",
+      "media/units/sand-resonator/gifs/idle-alt.gif",
+      "media/units/sand-resonator/gifs/move-alt.gif",
+      "media/units/sand-resonator/gifs/move.gif"
+    ],
+    "doc": "media/units/sand-resonator/description.md"
+  },
+  {
+    "id": "servo-skeleton",
+    "group": "units",
+    "title": "Скелет с сервоприводом",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/servo-skeleton/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/servo-skeleton/gifs/motion.gif",
+      "media/units/servo-skeleton/gifs/idle.gif",
+      "media/units/servo-skeleton/gifs/attack-alt.gif",
+      "media/units/servo-skeleton/gifs/attack.gif",
+      "media/units/servo-skeleton/gifs/death-alt.gif",
+      "media/units/servo-skeleton/gifs/death.gif",
+      "media/units/servo-skeleton/gifs/idle-alt.gif",
+      "media/units/servo-skeleton/gifs/move-alt.gif",
+      "media/units/servo-skeleton/gifs/move.gif"
+    ],
+    "doc": "media/units/servo-skeleton/description.md"
+  },
+  {
+    "id": "servo-spider",
+    "group": "units",
+    "title": "Сервопаук",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/servo-spider/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/servo-spider/gifs/motion.gif",
+      "media/units/servo-spider/gifs/idle.gif",
+      "media/units/servo-spider/gifs/attack-alt.gif",
+      "media/units/servo-spider/gifs/attack.gif",
+      "media/units/servo-spider/gifs/death-alt.gif",
+      "media/units/servo-spider/gifs/death.gif",
+      "media/units/servo-spider/gifs/idle-alt.gif",
+      "media/units/servo-spider/gifs/move-alt.gif",
+      "media/units/servo-spider/gifs/move.gif"
+    ],
+    "doc": "media/units/servo-spider/description.md"
+  },
+  {
+    "id": "singularity-angel",
+    "group": "units",
+    "title": "Ангел сингулярности",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/singularity-angel/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/singularity-angel/gifs/motion.gif",
+      "media/units/singularity-angel/gifs/idle.gif",
+      "media/units/singularity-angel/gifs/attack-alt.gif",
+      "media/units/singularity-angel/gifs/attack.gif",
+      "media/units/singularity-angel/gifs/death-alt.gif",
+      "media/units/singularity-angel/gifs/death.gif",
+      "media/units/singularity-angel/gifs/idle-alt.gif",
+      "media/units/singularity-angel/gifs/move-alt.gif",
+      "media/units/singularity-angel/gifs/move.gif"
+    ],
+    "doc": "media/units/singularity-angel/description.md"
+  },
+  {
+    "id": "solar-paladin",
+    "group": "units",
+    "title": "Солнечный паладин",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/solar-paladin/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/solar-paladin/gifs/motion.gif",
+      "media/units/solar-paladin/gifs/idle.gif",
+      "media/units/solar-paladin/gifs/attack-alt.gif",
+      "media/units/solar-paladin/gifs/attack.gif",
+      "media/units/solar-paladin/gifs/death-alt.gif",
+      "media/units/solar-paladin/gifs/death.gif",
+      "media/units/solar-paladin/gifs/idle-alt.gif",
+      "media/units/solar-paladin/gifs/move-alt.gif",
+      "media/units/solar-paladin/gifs/move.gif"
+    ],
+    "doc": "media/units/solar-paladin/description.md"
+  },
+  {
+    "id": "spark-elemental",
+    "group": "units",
+    "title": "Искровой элементаль",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/spark-elemental/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/spark-elemental/gifs/motion.gif",
+      "media/units/spark-elemental/gifs/idle.gif",
+      "media/units/spark-elemental/gifs/attack-alt.gif",
+      "media/units/spark-elemental/gifs/attack.gif",
+      "media/units/spark-elemental/gifs/death-alt.gif",
+      "media/units/spark-elemental/gifs/death.gif",
+      "media/units/spark-elemental/gifs/idle-alt.gif",
+      "media/units/spark-elemental/gifs/move-alt.gif",
+      "media/units/spark-elemental/gifs/move.gif"
+    ],
+    "doc": "media/units/spark-elemental/description.md"
+  },
+  {
+    "id": "spectral-banshee",
+    "group": "units",
+    "title": "Спектральная банши",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/spectral-banshee/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/spectral-banshee/gifs/motion.gif",
+      "media/units/spectral-banshee/gifs/idle.gif",
+      "media/units/spectral-banshee/gifs/attack-alt.gif",
+      "media/units/spectral-banshee/gifs/attack.gif",
+      "media/units/spectral-banshee/gifs/death-alt.gif",
+      "media/units/spectral-banshee/gifs/death.gif",
+      "media/units/spectral-banshee/gifs/idle-alt.gif",
+      "media/units/spectral-banshee/gifs/move-alt.gif",
+      "media/units/spectral-banshee/gifs/move.gif"
+    ],
+    "doc": "media/units/spectral-banshee/description.md"
+  },
+  {
+    "id": "star-colossus",
+    "group": "units",
+    "title": "Звёздный колосс",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/star-colossus/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/star-colossus/gifs/motion.gif",
+      "media/units/star-colossus/gifs/idle.gif",
+      "media/units/star-colossus/gifs/attack-alt.gif",
+      "media/units/star-colossus/gifs/attack.gif",
+      "media/units/star-colossus/gifs/death-alt.gif",
+      "media/units/star-colossus/gifs/death.gif",
+      "media/units/star-colossus/gifs/idle-alt.gif",
+      "media/units/star-colossus/gifs/move-alt.gif",
+      "media/units/star-colossus/gifs/move.gif"
+    ],
+    "doc": "media/units/star-colossus/description.md"
+  },
+  {
+    "id": "storm-trooper",
+    "group": "units",
+    "title": "Электрический штормовик",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/storm-trooper/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/storm-trooper/gifs/motion.gif",
+      "media/units/storm-trooper/gifs/idle.gif",
+      "media/units/storm-trooper/gifs/attack-alt.gif",
+      "media/units/storm-trooper/gifs/attack.gif",
+      "media/units/storm-trooper/gifs/death-alt.gif",
+      "media/units/storm-trooper/gifs/death.gif",
+      "media/units/storm-trooper/gifs/idle-alt.gif",
+      "media/units/storm-trooper/gifs/move-alt.gif",
+      "media/units/storm-trooper/gifs/move.gif"
+    ],
+    "doc": "media/units/storm-trooper/description.md"
+  },
+  {
+    "id": "street-shaman",
+    "group": "units",
+    "title": "Уличный шаман",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/street-shaman/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/street-shaman/gifs/motion.gif",
+      "media/units/street-shaman/gifs/idle.gif",
+      "media/units/street-shaman/gifs/attack-alt.gif",
+      "media/units/street-shaman/gifs/attack.gif",
+      "media/units/street-shaman/gifs/death-alt.gif",
+      "media/units/street-shaman/gifs/death.gif",
+      "media/units/street-shaman/gifs/idle-alt.gif",
+      "media/units/street-shaman/gifs/move-alt.gif",
+      "media/units/street-shaman/gifs/move.gif"
+    ],
+    "doc": "media/units/street-shaman/description.md"
+  },
+  {
+    "id": "subway-ratman",
+    "group": "units",
+    "title": "Крысолюд из подземки",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/subway-ratman/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/subway-ratman/gifs/motion.gif",
+      "media/units/subway-ratman/gifs/idle.gif",
+      "media/units/subway-ratman/gifs/attack-alt.gif",
+      "media/units/subway-ratman/gifs/attack.gif",
+      "media/units/subway-ratman/gifs/death-alt.gif",
+      "media/units/subway-ratman/gifs/death.gif",
+      "media/units/subway-ratman/gifs/idle-alt.gif",
+      "media/units/subway-ratman/gifs/move-alt.gif",
+      "media/units/subway-ratman/gifs/move.gif"
+    ],
+    "doc": "media/units/subway-ratman/description.md"
+  },
+  {
+    "id": "synthetic-oracle",
+    "group": "units",
+    "title": "Синтетический оракул",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/synthetic-oracle/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/synthetic-oracle/gifs/motion.gif",
+      "media/units/synthetic-oracle/gifs/idle.gif",
+      "media/units/synthetic-oracle/gifs/attack-alt.gif",
+      "media/units/synthetic-oracle/gifs/attack.gif",
+      "media/units/synthetic-oracle/gifs/death-alt.gif",
+      "media/units/synthetic-oracle/gifs/death.gif",
+      "media/units/synthetic-oracle/gifs/idle-alt.gif",
+      "media/units/synthetic-oracle/gifs/move-alt.gif",
+      "media/units/synthetic-oracle/gifs/move.gif"
+    ],
+    "doc": "media/units/synthetic-oracle/description.md"
+  },
+  {
+    "id": "tarrax-reactor-dragon",
+    "group": "units",
+    "title": "Тарракс, дракон реактора",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/tarrax-reactor-dragon/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/tarrax-reactor-dragon/gifs/motion.gif",
+      "media/units/tarrax-reactor-dragon/gifs/idle.gif",
+      "media/units/tarrax-reactor-dragon/gifs/attack-alt.gif",
+      "media/units/tarrax-reactor-dragon/gifs/attack.gif",
+      "media/units/tarrax-reactor-dragon/gifs/death-alt.gif",
+      "media/units/tarrax-reactor-dragon/gifs/death.gif",
+      "media/units/tarrax-reactor-dragon/gifs/idle-alt.gif",
+      "media/units/tarrax-reactor-dragon/gifs/move-alt.gif",
+      "media/units/tarrax-reactor-dragon/gifs/move.gif"
+    ],
+    "doc": "media/units/tarrax-reactor-dragon/description.md"
+  },
+  {
+    "id": "technodruid",
+    "group": "units",
+    "title": "Технодруид",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/technodruid/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/technodruid/gifs/motion.gif",
+      "media/units/technodruid/gifs/idle.gif",
+      "media/units/technodruid/gifs/attack-alt.gif",
+      "media/units/technodruid/gifs/attack.gif",
+      "media/units/technodruid/gifs/death-alt.gif",
+      "media/units/technodruid/gifs/death.gif",
+      "media/units/technodruid/gifs/idle-alt.gif",
+      "media/units/technodruid/gifs/move-alt.gif",
+      "media/units/technodruid/gifs/move.gif"
+    ],
+    "doc": "media/units/technodruid/description.md"
+  },
+  {
+    "id": "threefold-drake",
+    "group": "units",
+    "title": "Змей Горыныч",
+    "info": "Трёхголовый осадный зверь",
+    "links": [],
+    "pics": [
+      "media/units/threefold-drake/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/threefold-drake/gifs/motion.gif",
+      "media/units/threefold-drake/gifs/idle.gif",
+      "media/units/threefold-drake/gifs/attack.gif",
+      "media/units/threefold-drake/gifs/death.gif",
+      "media/units/threefold-drake/gifs/move.gif"
+    ],
+    "doc": "media/units/threefold-drake/description.md"
+  },
+  {
+    "id": "toxic-spore",
+    "group": "units",
+    "title": "Токсичный споровик",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/toxic-spore/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/toxic-spore/gifs/motion.gif",
+      "media/units/toxic-spore/gifs/idle.gif",
+      "media/units/toxic-spore/gifs/attack-alt.gif",
+      "media/units/toxic-spore/gifs/attack.gif",
+      "media/units/toxic-spore/gifs/death-alt.gif",
+      "media/units/toxic-spore/gifs/death.gif",
+      "media/units/toxic-spore/gifs/idle-alt.gif",
+      "media/units/toxic-spore/gifs/move-alt.gif",
+      "media/units/toxic-spore/gifs/move.gif"
+    ],
+    "doc": "media/units/toxic-spore/description.md"
+  },
+  {
+    "id": "veil-lynx",
+    "group": "units",
+    "title": "Рысь в мороке",
+    "info": "Скрытный разведчик",
+    "links": [],
+    "pics": [
+      "media/units/veil-lynx/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/veil-lynx/gifs/motion.gif",
+      "media/units/veil-lynx/gifs/idle.gif",
+      "media/units/veil-lynx/gifs/attack-alt.gif",
+      "media/units/veil-lynx/gifs/attack.gif",
+      "media/units/veil-lynx/gifs/cast-alt.gif",
+      "media/units/veil-lynx/gifs/cast.gif",
+      "media/units/veil-lynx/gifs/death-alt.gif",
+      "media/units/veil-lynx/gifs/death.gif",
+      "media/units/veil-lynx/gifs/idle-alt.gif",
+      "media/units/veil-lynx/gifs/move-alt.gif",
+      "media/units/veil-lynx/gifs/move.gif"
+    ],
+    "doc": "media/units/veil-lynx/description.md"
+  },
+  {
+    "id": "vespera-digital-swarm-queen",
+    "group": "units",
+    "title": "Веспера, королева цифрового роя",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/vespera-digital-swarm-queen/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/vespera-digital-swarm-queen/gifs/motion.gif",
+      "media/units/vespera-digital-swarm-queen/gifs/idle.gif",
+      "media/units/vespera-digital-swarm-queen/gifs/attack-alt.gif",
+      "media/units/vespera-digital-swarm-queen/gifs/attack.gif",
+      "media/units/vespera-digital-swarm-queen/gifs/death-alt.gif",
+      "media/units/vespera-digital-swarm-queen/gifs/death.gif",
+      "media/units/vespera-digital-swarm-queen/gifs/idle-alt.gif",
+      "media/units/vespera-digital-swarm-queen/gifs/move-alt.gif",
+      "media/units/vespera-digital-swarm-queen/gifs/move.gif"
+    ],
+    "doc": "media/units/vespera-digital-swarm-queen/description.md"
+  },
+  {
+    "id": "void-crystal",
+    "group": "units",
+    "title": "Кристалл пустоты",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/void-crystal/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/void-crystal/gifs/motion.gif",
+      "media/units/void-crystal/gifs/idle.gif",
+      "media/units/void-crystal/gifs/attack-alt.gif",
+      "media/units/void-crystal/gifs/attack.gif",
+      "media/units/void-crystal/gifs/death-alt.gif",
+      "media/units/void-crystal/gifs/death.gif",
+      "media/units/void-crystal/gifs/idle-alt.gif",
+      "media/units/void-crystal/gifs/move-alt.gif",
+      "media/units/void-crystal/gifs/move.gif"
+    ],
+    "doc": "media/units/void-crystal/description.md"
+  },
+  {
+    "id": "void-ghoul",
+    "group": "units",
+    "title": "Пустотный упырь",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/void-ghoul/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/void-ghoul/gifs/motion.gif",
+      "media/units/void-ghoul/gifs/idle.gif",
+      "media/units/void-ghoul/gifs/attack-alt.gif",
+      "media/units/void-ghoul/gifs/attack.gif",
+      "media/units/void-ghoul/gifs/death-alt.gif",
+      "media/units/void-ghoul/gifs/death.gif",
+      "media/units/void-ghoul/gifs/idle-alt.gif",
+      "media/units/void-ghoul/gifs/move-alt.gif",
+      "media/units/void-ghoul/gifs/move.gif"
+    ],
+    "doc": "media/units/void-ghoul/description.md"
+  },
+  {
+    "id": "winged-archdemon",
+    "group": "units",
+    "title": "Крылатый архидемон",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/winged-archdemon/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/winged-archdemon/gifs/motion.gif",
+      "media/units/winged-archdemon/gifs/idle.gif",
+      "media/units/winged-archdemon/gifs/attack-alt.gif",
+      "media/units/winged-archdemon/gifs/attack.gif",
+      "media/units/winged-archdemon/gifs/death-alt.gif",
+      "media/units/winged-archdemon/gifs/death.gif",
+      "media/units/winged-archdemon/gifs/idle-alt.gif",
+      "media/units/winged-archdemon/gifs/move-alt.gif",
+      "media/units/winged-archdemon/gifs/move.gif"
+    ],
+    "doc": "media/units/winged-archdemon/description.md"
+  },
+  {
+    "id": "wired-wolf",
+    "group": "units",
+    "title": "Проводной волк",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/wired-wolf/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/wired-wolf/gifs/motion.gif",
+      "media/units/wired-wolf/gifs/idle.gif",
+      "media/units/wired-wolf/gifs/attack-alt.gif",
+      "media/units/wired-wolf/gifs/attack.gif",
+      "media/units/wired-wolf/gifs/death-alt.gif",
+      "media/units/wired-wolf/gifs/death.gif",
+      "media/units/wired-wolf/gifs/idle-alt.gif",
+      "media/units/wired-wolf/gifs/move-alt.gif",
+      "media/units/wired-wolf/gifs/move.gif"
+    ],
+    "doc": "media/units/wired-wolf/description.md"
+  },
+  {
+    "id": "apotheosis",
+    "group": "buildings",
+    "title": "Апофеоз",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/apotheosis/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/apotheosis/gifs/motion.gif",
+      "media/buildings/apotheosis/gifs/idle.gif",
+      "media/buildings/apotheosis/gifs/attack.gif",
+      "media/buildings/apotheosis/gifs/damage.gif",
+      "media/buildings/apotheosis/gifs/destroy.gif",
+      "media/buildings/apotheosis/gifs/restore.gif",
+      "media/buildings/apotheosis/gifs/ruin-destroy.gif",
+      "media/buildings/apotheosis/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/apotheosis/description.md"
+  },
+  {
+    "id": "archer-tower",
+    "group": "buildings",
+    "title": "Стрелковая вышка",
+    "info": "Дальний залп",
+    "links": [],
+    "pics": [],
+    "movies": [
+      "media/scenarios/15 Ливень стрел.gif"
+    ],
+    "doc": "media/buildings/archer-tower/description.md",
+    "poster": "buildings-archer-tower.png"
+  },
+  {
+    "id": "archmage-coil",
+    "group": "buildings",
+    "title": "Катушка архимага",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/archmage-coil/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/archmage-coil/gifs/motion.gif",
+      "media/buildings/archmage-coil/gifs/idle.gif",
+      "media/buildings/archmage-coil/gifs/attack.gif",
+      "media/buildings/archmage-coil/gifs/damage.gif",
+      "media/buildings/archmage-coil/gifs/destroy.gif",
+      "media/buildings/archmage-coil/gifs/restore.gif",
+      "media/buildings/archmage-coil/gifs/ruin-destroy.gif",
+      "media/buildings/archmage-coil/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/archmage-coil/description.md"
+  },
+  {
+    "id": "armor-shredder",
+    "group": "buildings",
+    "title": "Дезинтегратор брони",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/armor-shredder/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/armor-shredder/gifs/motion.gif",
+      "media/buildings/armor-shredder/gifs/idle.gif",
+      "media/buildings/armor-shredder/gifs/activate.gif",
+      "media/buildings/armor-shredder/gifs/damage.gif",
+      "media/buildings/armor-shredder/gifs/destroy.gif",
+      "media/buildings/armor-shredder/gifs/restore.gif",
+      "media/buildings/armor-shredder/gifs/ruin-destroy.gif",
+      "media/buildings/armor-shredder/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/armor-shredder/description.md"
+  },
+  {
+    "id": "arrow-splitter",
+    "group": "buildings",
+    "title": "Расщепитель стрел",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/arrow-splitter/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/arrow-splitter/gifs/motion.gif",
+      "media/buildings/arrow-splitter/gifs/idle.gif",
+      "media/buildings/arrow-splitter/gifs/attack.gif",
+      "media/buildings/arrow-splitter/gifs/damage.gif",
+      "media/buildings/arrow-splitter/gifs/destroy.gif",
+      "media/buildings/arrow-splitter/gifs/restore.gif",
+      "media/buildings/arrow-splitter/gifs/ruin-destroy.gif",
+      "media/buildings/arrow-splitter/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/arrow-splitter/description.md"
+  },
+  {
+    "id": "ballista",
+    "group": "buildings",
+    "title": "Механическая баллиста",
+    "info": "Пробивающий выстрел",
+    "links": [],
+    "pics": [],
+    "movies": [
+      "media/scenarios/21 Бронебойный болт.gif"
+    ],
+    "doc": "media/buildings/ballista/description.md",
+    "poster": "buildings-ballista.png"
+  },
+  {
+    "id": "cataclysm-cannon",
+    "group": "buildings",
+    "title": "Пушка катаклизма",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/cataclysm-cannon/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/cataclysm-cannon/gifs/motion.gif",
+      "media/buildings/cataclysm-cannon/gifs/idle.gif",
+      "media/buildings/cataclysm-cannon/gifs/attack.gif",
+      "media/buildings/cataclysm-cannon/gifs/damage.gif",
+      "media/buildings/cataclysm-cannon/gifs/destroy.gif",
+      "media/buildings/cataclysm-cannon/gifs/restore.gif",
+      "media/buildings/cataclysm-cannon/gifs/ruin-destroy.gif",
+      "media/buildings/cataclysm-cannon/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/cataclysm-cannon/description.md"
+  },
+  {
+    "id": "centipede-needler",
+    "group": "buildings",
+    "title": "Игломёт «Сколопендра»",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/centipede-needler/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/centipede-needler/gifs/motion.gif",
+      "media/buildings/centipede-needler/gifs/idle.gif",
+      "media/buildings/centipede-needler/gifs/attack.gif",
+      "media/buildings/centipede-needler/gifs/damage.gif",
+      "media/buildings/centipede-needler/gifs/destroy.gif",
+      "media/buildings/centipede-needler/gifs/restore.gif",
+      "media/buildings/centipede-needler/gifs/ruin-destroy.gif",
+      "media/buildings/centipede-needler/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/centipede-needler/description.md"
+  },
+  {
+    "id": "chaos-crucible",
+    "group": "buildings",
+    "title": "Горнило хаоса",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/chaos-crucible/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/chaos-crucible/gifs/motion.gif",
+      "media/buildings/chaos-crucible/gifs/idle.gif",
+      "media/buildings/chaos-crucible/gifs/attack.gif",
+      "media/buildings/chaos-crucible/gifs/damage.gif",
+      "media/buildings/chaos-crucible/gifs/destroy.gif",
+      "media/buildings/chaos-crucible/gifs/restore.gif",
+      "media/buildings/chaos-crucible/gifs/ruin-destroy.gif",
+      "media/buildings/chaos-crucible/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/chaos-crucible/description.md"
+  },
+  {
+    "id": "choir-of-light",
+    "group": "buildings",
+    "title": "Световой хор",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/choir-of-light/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/choir-of-light/gifs/motion.gif",
+      "media/buildings/choir-of-light/gifs/idle.gif",
+      "media/buildings/choir-of-light/gifs/attack.gif",
+      "media/buildings/choir-of-light/gifs/damage.gif",
+      "media/buildings/choir-of-light/gifs/destroy.gif",
+      "media/buildings/choir-of-light/gifs/restore.gif",
+      "media/buildings/choir-of-light/gifs/ruin-destroy.gif",
+      "media/buildings/choir-of-light/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/choir-of-light/description.md"
+  },
+  {
+    "id": "chrome-barrage",
+    "group": "buildings",
+    "title": "Шквал хрома",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/chrome-barrage/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/chrome-barrage/gifs/motion.gif",
+      "media/buildings/chrome-barrage/gifs/idle.gif",
+      "media/buildings/chrome-barrage/gifs/attack.gif",
+      "media/buildings/chrome-barrage/gifs/damage.gif",
+      "media/buildings/chrome-barrage/gifs/destroy.gif",
+      "media/buildings/chrome-barrage/gifs/restore.gif",
+      "media/buildings/chrome-barrage/gifs/ruin-destroy.gif",
+      "media/buildings/chrome-barrage/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/chrome-barrage/description.md"
+  },
+  {
+    "id": "corona-beam",
+    "group": "buildings",
+    "title": "Коронный луч",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/corona-beam/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/corona-beam/gifs/motion.gif",
+      "media/buildings/corona-beam/gifs/idle.gif",
+      "media/buildings/corona-beam/gifs/attack.gif",
+      "media/buildings/corona-beam/gifs/damage.gif",
+      "media/buildings/corona-beam/gifs/destroy.gif",
+      "media/buildings/corona-beam/gifs/restore.gif",
+      "media/buildings/corona-beam/gifs/ruin-destroy.gif",
+      "media/buildings/corona-beam/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/corona-beam/description.md"
+  },
+  {
+    "id": "cryo-obelisk",
+    "group": "buildings",
+    "title": "Криогенный обелиск",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/cryo-obelisk/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/cryo-obelisk/gifs/motion.gif",
+      "media/buildings/cryo-obelisk/gifs/idle.gif",
+      "media/buildings/cryo-obelisk/gifs/activate.gif",
+      "media/buildings/cryo-obelisk/gifs/damage.gif",
+      "media/buildings/cryo-obelisk/gifs/destroy.gif",
+      "media/buildings/cryo-obelisk/gifs/restore.gif",
+      "media/buildings/cryo-obelisk/gifs/ruin-destroy.gif",
+      "media/buildings/cryo-obelisk/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/cryo-obelisk/description.md"
+  },
+  {
+    "id": "cryo-pylon",
+    "group": "buildings",
+    "title": "Криогенный пилон",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/cryo-pylon/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/cryo-pylon/gifs/motion.gif",
+      "media/buildings/cryo-pylon/gifs/idle.gif",
+      "media/buildings/cryo-pylon/gifs/activate.gif",
+      "media/buildings/cryo-pylon/gifs/damage.gif",
+      "media/buildings/cryo-pylon/gifs/destroy.gif",
+      "media/buildings/cryo-pylon/gifs/restore.gif",
+      "media/buildings/cryo-pylon/gifs/ruin-destroy.gif",
+      "media/buildings/cryo-pylon/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/cryo-pylon/description.md"
+  },
+  {
+    "id": "crystal-core",
+    "group": "buildings",
+    "title": "Кристальное ядро",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/crystal-core/references/master.png"
+    ],
+    "movies": [],
+    "doc": "media/buildings/crystal-core/description.md"
+  },
+  {
+    "id": "drain-seal",
+    "group": "buildings",
+    "title": "Печать истощения",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/drain-seal/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/drain-seal/gifs/motion.gif",
+      "media/buildings/drain-seal/gifs/idle.gif",
+      "media/buildings/drain-seal/gifs/attack.gif",
+      "media/buildings/drain-seal/gifs/damage.gif",
+      "media/buildings/drain-seal/gifs/destroy.gif",
+      "media/buildings/drain-seal/gifs/restore.gif",
+      "media/buildings/drain-seal/gifs/ruin-destroy.gif",
+      "media/buildings/drain-seal/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/drain-seal/description.md"
+  },
+  {
+    "id": "emerald-ballista",
+    "group": "buildings",
+    "title": "Изумрудная баллиста",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/emerald-ballista/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/emerald-ballista/gifs/motion.gif",
+      "media/buildings/emerald-ballista/gifs/idle.gif",
+      "media/buildings/emerald-ballista/gifs/attack.gif",
+      "media/buildings/emerald-ballista/gifs/damage.gif",
+      "media/buildings/emerald-ballista/gifs/destroy.gif",
+      "media/buildings/emerald-ballista/gifs/restore.gif",
+      "media/buildings/emerald-ballista/gifs/ruin-destroy.gif",
+      "media/buildings/emerald-ballista/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/emerald-ballista/description.md"
+  },
+  {
+    "id": "emerald-cryo-pylon",
+    "group": "buildings",
+    "title": "Изумрудный криопилон",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/emerald-cryo-pylon/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/emerald-cryo-pylon/gifs/motion.gif",
+      "media/buildings/emerald-cryo-pylon/gifs/idle.gif",
+      "media/buildings/emerald-cryo-pylon/gifs/activate.gif",
+      "media/buildings/emerald-cryo-pylon/gifs/damage.gif",
+      "media/buildings/emerald-cryo-pylon/gifs/destroy.gif",
+      "media/buildings/emerald-cryo-pylon/gifs/restore.gif",
+      "media/buildings/emerald-cryo-pylon/gifs/ruin-destroy.gif",
+      "media/buildings/emerald-cryo-pylon/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/emerald-cryo-pylon/description.md"
+  },
+  {
+    "id": "emerald-mortar",
+    "group": "buildings",
+    "title": "Изумрудная мортира",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/emerald-mortar/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/emerald-mortar/gifs/motion.gif",
+      "media/buildings/emerald-mortar/gifs/idle.gif",
+      "media/buildings/emerald-mortar/gifs/attack.gif",
+      "media/buildings/emerald-mortar/gifs/damage.gif",
+      "media/buildings/emerald-mortar/gifs/destroy.gif",
+      "media/buildings/emerald-mortar/gifs/restore.gif",
+      "media/buildings/emerald-mortar/gifs/ruin-destroy.gif",
+      "media/buildings/emerald-mortar/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/emerald-mortar/description.md"
+  },
+  {
+    "id": "energy-kremlin",
+    "group": "buildings",
+    "title": "Сердце детинца",
+    "info": "Центр обороны и источник энергии",
+    "links": [],
+    "pics": [],
+    "movies": [
+      "media/scenarios/18 Пульс детинца.gif"
+    ],
+    "doc": "media/buildings/energy-kremlin/description.md",
+    "poster": "buildings-energy-kremlin.png"
+  },
+  {
+    "id": "eternal-orb",
+    "group": "buildings",
+    "title": "Сфера вечности",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/eternal-orb/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/eternal-orb/gifs/motion.gif",
+      "media/buildings/eternal-orb/gifs/idle.gif",
+      "media/buildings/eternal-orb/gifs/attack.gif",
+      "media/buildings/eternal-orb/gifs/damage.gif",
+      "media/buildings/eternal-orb/gifs/destroy.gif",
+      "media/buildings/eternal-orb/gifs/restore.gif",
+      "media/buildings/eternal-orb/gifs/ruin-destroy.gif",
+      "media/buildings/eternal-orb/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/eternal-orb/description.md"
+  },
+  {
+    "id": "eternal-storm",
+    "group": "buildings",
+    "title": "Вечная гроза",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/eternal-storm/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/eternal-storm/gifs/motion.gif",
+      "media/buildings/eternal-storm/gifs/idle.gif",
+      "media/buildings/eternal-storm/gifs/attack.gif",
+      "media/buildings/eternal-storm/gifs/damage.gif",
+      "media/buildings/eternal-storm/gifs/destroy.gif",
+      "media/buildings/eternal-storm/gifs/restore.gif",
+      "media/buildings/eternal-storm/gifs/ruin-destroy.gif",
+      "media/buildings/eternal-storm/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/eternal-storm/description.md"
+  },
+  {
+    "id": "ether-chain",
+    "group": "buildings",
+    "title": "Цепь эфира",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/ether-chain/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/ether-chain/gifs/motion.gif",
+      "media/buildings/ether-chain/gifs/idle.gif",
+      "media/buildings/ether-chain/gifs/attack.gif",
+      "media/buildings/ether-chain/gifs/damage.gif",
+      "media/buildings/ether-chain/gifs/destroy.gif",
+      "media/buildings/ether-chain/gifs/restore.gif",
+      "media/buildings/ether-chain/gifs/ruin-destroy.gif",
+      "media/buildings/ether-chain/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/ether-chain/description.md"
+  },
+  {
+    "id": "fire-rift",
+    "group": "buildings",
+    "title": "Огненный разлом",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/fire-rift/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/fire-rift/gifs/motion.gif",
+      "media/buildings/fire-rift/gifs/idle.gif",
+      "media/buildings/fire-rift/gifs/attack.gif",
+      "media/buildings/fire-rift/gifs/damage.gif",
+      "media/buildings/fire-rift/gifs/destroy.gif",
+      "media/buildings/fire-rift/gifs/restore.gif",
+      "media/buildings/fire-rift/gifs/ruin-destroy.gif",
+      "media/buildings/fire-rift/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/fire-rift/description.md"
+  },
+  {
+    "id": "fire-shrine",
+    "group": "buildings",
+    "title": "Огненное капище",
+    "info": "Выброс раскалённых углей",
+    "links": [],
+    "pics": [],
+    "movies": [
+      "media/scenarios/16 Угольное поле.gif"
+    ],
+    "doc": "media/buildings/fire-shrine/description.md",
+    "poster": "buildings-fire-shrine.png"
+  },
+  {
+    "id": "frost-obelisk",
+    "group": "buildings",
+    "title": "Обелиск стужи",
+    "info": "Круговая заморозка",
+    "links": [],
+    "pics": [],
+    "movies": [
+      "media/scenarios/17 Глубокая заморозка.gif"
+    ],
+    "doc": "media/buildings/frost-obelisk/description.md",
+    "poster": "buildings-frost-obelisk.png"
+  },
+  {
+    "id": "frost-seal",
+    "group": "buildings",
+    "title": "Печать мороза",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/frost-seal/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/frost-seal/gifs/motion.gif",
+      "media/buildings/frost-seal/gifs/idle.gif",
+      "media/buildings/frost-seal/gifs/attack.gif",
+      "media/buildings/frost-seal/gifs/damage.gif",
+      "media/buildings/frost-seal/gifs/destroy.gif",
+      "media/buildings/frost-seal/gifs/restore.gif",
+      "media/buildings/frost-seal/gifs/ruin-destroy.gif",
+      "media/buildings/frost-seal/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/frost-seal/description.md"
+  },
+  {
+    "id": "gate",
+    "group": "buildings",
+    "title": "Подъёмные ворота",
+    "info": "Перекрытие прохода",
+    "links": [],
+    "pics": [],
+    "movies": [
+      "media/scenarios/20 Запор ворот.gif"
+    ],
+    "doc": "media/buildings/gate/description.md",
+    "poster": "buildings-gate.png"
+  },
+  {
+    "id": "gatling-totem",
+    "group": "buildings",
+    "title": "Пулемётный тотем",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/gatling-totem/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/gatling-totem/gifs/motion.gif",
+      "media/buildings/gatling-totem/gifs/idle.gif",
+      "media/buildings/gatling-totem/gifs/attack.gif",
+      "media/buildings/gatling-totem/gifs/damage.gif",
+      "media/buildings/gatling-totem/gifs/destroy.gif",
+      "media/buildings/gatling-totem/gifs/restore.gif",
+      "media/buildings/gatling-totem/gifs/ruin-destroy.gif",
+      "media/buildings/gatling-totem/gifs/rust.gif",
+      "media/buildings/gatling-totem/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/gatling-totem/description.md"
+  },
+  {
+    "id": "godslayer",
+    "group": "buildings",
+    "title": "Низвергатель богов",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/godslayer/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/godslayer/gifs/motion.gif",
+      "media/buildings/godslayer/gifs/idle.gif",
+      "media/buildings/godslayer/gifs/attack.gif",
+      "media/buildings/godslayer/gifs/damage.gif",
+      "media/buildings/godslayer/gifs/destroy.gif",
+      "media/buildings/godslayer/gifs/restore.gif",
+      "media/buildings/godslayer/gifs/ruin-destroy.gif",
+      "media/buildings/godslayer/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/godslayer/description.md"
+  },
+  {
+    "id": "heart-of-hell",
+    "group": "buildings",
+    "title": "Сердце преисподней",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/heart-of-hell/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/heart-of-hell/gifs/motion.gif",
+      "media/buildings/heart-of-hell/gifs/idle.gif",
+      "media/buildings/heart-of-hell/gifs/attack.gif",
+      "media/buildings/heart-of-hell/gifs/damage.gif",
+      "media/buildings/heart-of-hell/gifs/destroy.gif",
+      "media/buildings/heart-of-hell/gifs/restore.gif",
+      "media/buildings/heart-of-hell/gifs/ruin-destroy.gif",
+      "media/buildings/heart-of-hell/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/heart-of-hell/description.md"
+  },
+  {
+    "id": "hearth-hall",
+    "group": "buildings",
+    "title": "Терем ядра",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/hearth-hall/master.png"
+    ],
+    "movies": [],
+    "doc": "media/buildings/hearth-hall/description.md"
+  },
+  {
+    "id": "heaven-s-spear",
+    "group": "buildings",
+    "title": "Копьё небес",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/heaven-s-spear/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/heaven-s-spear/gifs/motion.gif",
+      "media/buildings/heaven-s-spear/gifs/idle.gif",
+      "media/buildings/heaven-s-spear/gifs/attack.gif",
+      "media/buildings/heaven-s-spear/gifs/damage.gif",
+      "media/buildings/heaven-s-spear/gifs/destroy.gif",
+      "media/buildings/heaven-s-spear/gifs/restore.gif",
+      "media/buildings/heaven-s-spear/gifs/ruin-destroy.gif",
+      "media/buildings/heaven-s-spear/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/heaven-s-spear/description.md"
+  },
+  {
+    "id": "heavy-ballista",
+    "group": "buildings",
+    "title": "Усиленная баллиста",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/heavy-ballista/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/heavy-ballista/gifs/motion.gif",
+      "media/buildings/heavy-ballista/gifs/idle.gif",
+      "media/buildings/heavy-ballista/gifs/attack.gif",
+      "media/buildings/heavy-ballista/gifs/damage.gif",
+      "media/buildings/heavy-ballista/gifs/destroy.gif",
+      "media/buildings/heavy-ballista/gifs/restore.gif",
+      "media/buildings/heavy-ballista/gifs/ruin-destroy.gif",
+      "media/buildings/heavy-ballista/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/heavy-ballista/description.md"
+  },
+  {
+    "id": "hell-reactor",
+    "group": "buildings",
+    "title": "Адский реактор",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/hell-reactor/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/hell-reactor/gifs/motion.gif",
+      "media/buildings/hell-reactor/gifs/idle.gif",
+      "media/buildings/hell-reactor/gifs/attack.gif",
+      "media/buildings/hell-reactor/gifs/damage.gif",
+      "media/buildings/hell-reactor/gifs/destroy.gif",
+      "media/buildings/hell-reactor/gifs/restore.gif",
+      "media/buildings/hell-reactor/gifs/ruin-destroy.gif",
+      "media/buildings/hell-reactor/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/hell-reactor/description.md"
+  },
+  {
+    "id": "hive-cannon",
+    "group": "buildings",
+    "title": "Орудие улья",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/hive-cannon/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/hive-cannon/gifs/motion.gif",
+      "media/buildings/hive-cannon/gifs/idle.gif",
+      "media/buildings/hive-cannon/gifs/attack.gif",
+      "media/buildings/hive-cannon/gifs/damage.gif",
+      "media/buildings/hive-cannon/gifs/destroy.gif",
+      "media/buildings/hive-cannon/gifs/restore.gif",
+      "media/buildings/hive-cannon/gifs/ruin-destroy.gif",
+      "media/buildings/hive-cannon/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/hive-cannon/description.md"
+  },
+  {
+    "id": "lamp",
+    "group": "buildings",
+    "title": "Фонарь",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/lamp/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/lamp/gifs/motion.gif",
+      "media/buildings/lamp/gifs/idle.gif",
+      "media/buildings/lamp/gifs/attack.gif",
+      "media/buildings/lamp/gifs/damage.gif",
+      "media/buildings/lamp/gifs/destroy.gif",
+      "media/buildings/lamp/gifs/restore.gif",
+      "media/buildings/lamp/gifs/ruin-destroy.gif",
+      "media/buildings/lamp/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/lamp/description.md"
+  },
+  {
+    "id": "needle-hurricane",
+    "group": "buildings",
+    "title": "Игловой ураган",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/needle-hurricane/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/needle-hurricane/gifs/motion.gif",
+      "media/buildings/needle-hurricane/gifs/idle.gif",
+      "media/buildings/needle-hurricane/gifs/attack.gif",
+      "media/buildings/needle-hurricane/gifs/damage.gif",
+      "media/buildings/needle-hurricane/gifs/destroy.gif",
+      "media/buildings/needle-hurricane/gifs/restore.gif",
+      "media/buildings/needle-hurricane/gifs/ruin-destroy.gif",
+      "media/buildings/needle-hurricane/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/needle-hurricane/description.md"
+  },
+  {
+    "id": "neon-ballista",
+    "group": "buildings",
+    "title": "Неоновая баллиста",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/neon-ballista/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/neon-ballista/gifs/motion.gif",
+      "media/buildings/neon-ballista/gifs/idle.gif",
+      "media/buildings/neon-ballista/gifs/attack-damage.gif",
+      "media/buildings/neon-ballista/gifs/attack.gif",
+      "media/buildings/neon-ballista/gifs/damage.gif",
+      "media/buildings/neon-ballista/gifs/destroy.gif",
+      "media/buildings/neon-ballista/gifs/restore.gif",
+      "media/buildings/neon-ballista/gifs/ruin-destroy.gif",
+      "media/buildings/neon-ballista/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/neon-ballista/description.md"
+  },
+  {
+    "id": "outpost-turret",
+    "group": "buildings",
+    "title": "Турель",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/outpost-turret/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/outpost-turret/gifs/motion.gif",
+      "media/buildings/outpost-turret/gifs/idle.gif",
+      "media/buildings/outpost-turret/gifs/attack.gif",
+      "media/buildings/outpost-turret/gifs/damage.gif",
+      "media/buildings/outpost-turret/gifs/destroy.gif",
+      "media/buildings/outpost-turret/gifs/restore.gif",
+      "media/buildings/outpost-turret/gifs/ruin-destroy.gif",
+      "media/buildings/outpost-turret/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/outpost-turret/description.md"
+  },
+  {
+    "id": "plasma-carpet",
+    "group": "buildings",
+    "title": "Ковёр плазмы",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/plasma-carpet/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/plasma-carpet/gifs/motion.gif",
+      "media/buildings/plasma-carpet/gifs/idle.gif",
+      "media/buildings/plasma-carpet/gifs/attack.gif",
+      "media/buildings/plasma-carpet/gifs/damage.gif",
+      "media/buildings/plasma-carpet/gifs/destroy.gif",
+      "media/buildings/plasma-carpet/gifs/restore.gif",
+      "media/buildings/plasma-carpet/gifs/ruin-destroy.gif",
+      "media/buildings/plasma-carpet/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/plasma-carpet/description.md"
+  },
+  {
+    "id": "plasma-launcher",
+    "group": "buildings",
+    "title": "Плазменный бомбомёт",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/plasma-launcher/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/plasma-launcher/gifs/motion.gif",
+      "media/buildings/plasma-launcher/gifs/idle.gif",
+      "media/buildings/plasma-launcher/gifs/attack.gif",
+      "media/buildings/plasma-launcher/gifs/damage.gif",
+      "media/buildings/plasma-launcher/gifs/destroy.gif",
+      "media/buildings/plasma-launcher/gifs/restore.gif",
+      "media/buildings/plasma-launcher/gifs/ruin-destroy.gif",
+      "media/buildings/plasma-launcher/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/plasma-launcher/description.md"
+  },
+  {
+    "id": "plasma-mortar",
+    "group": "buildings",
+    "title": "Плазменная мортира",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/plasma-mortar/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/plasma-mortar/gifs/motion.gif",
+      "media/buildings/plasma-mortar/gifs/idle.gif",
+      "media/buildings/plasma-mortar/gifs/attack.gif",
+      "media/buildings/plasma-mortar/gifs/damage.gif",
+      "media/buildings/plasma-mortar/gifs/destroy.gif",
+      "media/buildings/plasma-mortar/gifs/restore.gif",
+      "media/buildings/plasma-mortar/gifs/ruin-destroy.gif",
+      "media/buildings/plasma-mortar/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/plasma-mortar/description.md"
+  },
+  {
+    "id": "pulse-bastion",
+    "group": "buildings",
+    "title": "Импульсный бастион",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/pulse-bastion/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/pulse-bastion/gifs/motion.gif",
+      "media/buildings/pulse-bastion/gifs/idle.gif",
+      "media/buildings/pulse-bastion/gifs/attack.gif",
+      "media/buildings/pulse-bastion/gifs/damage.gif",
+      "media/buildings/pulse-bastion/gifs/destroy.gif",
+      "media/buildings/pulse-bastion/gifs/restore.gif",
+      "media/buildings/pulse-bastion/gifs/ruin-destroy.gif",
+      "media/buildings/pulse-bastion/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/pulse-bastion/description.md"
+  },
+  {
+    "id": "pulse-booster",
+    "group": "buildings",
+    "title": "Ускоритель импульсов",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/pulse-booster/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/pulse-booster/gifs/motion.gif",
+      "media/buildings/pulse-booster/gifs/idle.gif",
+      "media/buildings/pulse-booster/gifs/activate.gif",
+      "media/buildings/pulse-booster/gifs/damage.gif",
+      "media/buildings/pulse-booster/gifs/destroy.gif",
+      "media/buildings/pulse-booster/gifs/restore.gif",
+      "media/buildings/pulse-booster/gifs/ruin-destroy.gif",
+      "media/buildings/pulse-booster/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/pulse-booster/description.md"
+  },
+  {
+    "id": "pulse-focus",
+    "group": "buildings",
+    "title": "Концентратор импульсов",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/pulse-focus/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/pulse-focus/gifs/motion.gif",
+      "media/buildings/pulse-focus/gifs/idle.gif",
+      "media/buildings/pulse-focus/gifs/activate.gif",
+      "media/buildings/pulse-focus/gifs/damage.gif",
+      "media/buildings/pulse-focus/gifs/destroy.gif",
+      "media/buildings/pulse-focus/gifs/restore.gif",
+      "media/buildings/pulse-focus/gifs/ruin-destroy.gif",
+      "media/buildings/pulse-focus/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/pulse-focus/description.md"
+  },
+  {
+    "id": "pulse-relay",
+    "group": "buildings",
+    "title": "Ретранслятор импульсов",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/pulse-relay/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/pulse-relay/gifs/motion.gif",
+      "media/buildings/pulse-relay/gifs/idle.gif",
+      "media/buildings/pulse-relay/gifs/activate.gif",
+      "media/buildings/pulse-relay/gifs/damage.gif",
+      "media/buildings/pulse-relay/gifs/destroy.gif",
+      "media/buildings/pulse-relay/gifs/restore.gif",
+      "media/buildings/pulse-relay/gifs/ruin-destroy.gif",
+      "media/buildings/pulse-relay/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/pulse-relay/description.md"
+  },
+  {
+    "id": "resonant-arc",
+    "group": "buildings",
+    "title": "Резонансная дуга",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/resonant-arc/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/resonant-arc/gifs/motion.gif",
+      "media/buildings/resonant-arc/gifs/idle.gif",
+      "media/buildings/resonant-arc/gifs/attack.gif",
+      "media/buildings/resonant-arc/gifs/damage.gif",
+      "media/buildings/resonant-arc/gifs/destroy.gif",
+      "media/buildings/resonant-arc/gifs/restore.gif",
+      "media/buildings/resonant-arc/gifs/ruin-destroy.gif",
+      "media/buildings/resonant-arc/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/resonant-arc/description.md"
+  },
+  {
+    "id": "rift-bomber",
+    "group": "buildings",
+    "title": "Разломный бомбардир",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/rift-bomber/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/rift-bomber/gifs/motion.gif",
+      "media/buildings/rift-bomber/gifs/idle.gif",
+      "media/buildings/rift-bomber/gifs/attack.gif",
+      "media/buildings/rift-bomber/gifs/damage.gif",
+      "media/buildings/rift-bomber/gifs/destroy.gif",
+      "media/buildings/rift-bomber/gifs/restore.gif",
+      "media/buildings/rift-bomber/gifs/ruin-destroy.gif",
+      "media/buildings/rift-bomber/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/rift-bomber/description.md"
+  },
+  {
+    "id": "ruined-pass",
+    "group": "buildings",
+    "title": "Руины заставы",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/ruined-pass/references/master.png"
+    ],
+    "movies": [],
+    "doc": "media/buildings/ruined-pass/description.md"
+  },
+  {
+    "id": "rune-monolith",
+    "group": "buildings",
+    "title": "Рунный монолит",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/rune-monolith/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/rune-monolith/gifs/motion.gif",
+      "media/buildings/rune-monolith/gifs/idle.gif",
+      "media/buildings/rune-monolith/gifs/attack.gif",
+      "media/buildings/rune-monolith/gifs/damage.gif",
+      "media/buildings/rune-monolith/gifs/destroy.gif",
+      "media/buildings/rune-monolith/gifs/restore.gif",
+      "media/buildings/rune-monolith/gifs/ruin-destroy.gif",
+      "media/buildings/rune-monolith/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/rune-monolith/description.md"
+  },
+  {
+    "id": "rune-obelisk",
+    "group": "buildings",
+    "title": "Рунный обелиск",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/rune-obelisk/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/rune-obelisk/gifs/motion.gif",
+      "media/buildings/rune-obelisk/gifs/idle.gif",
+      "media/buildings/rune-obelisk/gifs/attack.gif",
+      "media/buildings/rune-obelisk/gifs/damage.gif",
+      "media/buildings/rune-obelisk/gifs/destroy.gif",
+      "media/buildings/rune-obelisk/gifs/restore.gif",
+      "media/buildings/rune-obelisk/gifs/ruin-destroy.gif",
+      "media/buildings/rune-obelisk/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/rune-obelisk/description.md"
+  },
+  {
+    "id": "seal-obelisk",
+    "group": "buildings",
+    "title": "Обелиск печатей",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/seal-obelisk/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/seal-obelisk/gifs/motion.gif",
+      "media/buildings/seal-obelisk/gifs/idle.gif",
+      "media/buildings/seal-obelisk/gifs/attack.gif",
+      "media/buildings/seal-obelisk/gifs/damage.gif",
+      "media/buildings/seal-obelisk/gifs/destroy.gif",
+      "media/buildings/seal-obelisk/gifs/restore.gif",
+      "media/buildings/seal-obelisk/gifs/ruin-destroy.gif",
+      "media/buildings/seal-obelisk/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/seal-obelisk/description.md"
+  },
+  {
+    "id": "signal-corner",
+    "group": "buildings",
+    "title": "Сигнальный угол",
+    "info": "Поворот стены и подача сигнала",
+    "links": [],
+    "pics": [],
+    "movies": [
+      "media/scenarios/22 Сигнальный огонь.gif"
+    ],
+    "doc": "media/buildings/signal-corner/description.md",
+    "poster": "buildings-signal-corner.png"
+  },
+  {
+    "id": "sniper-prism",
+    "group": "buildings",
+    "title": "Снайперская призма",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/sniper-prism/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/sniper-prism/gifs/motion.gif",
+      "media/buildings/sniper-prism/gifs/idle.gif",
+      "media/buildings/sniper-prism/gifs/attack.gif",
+      "media/buildings/sniper-prism/gifs/damage.gif",
+      "media/buildings/sniper-prism/gifs/destroy.gif",
+      "media/buildings/sniper-prism/gifs/restore.gif",
+      "media/buildings/sniper-prism/gifs/ruin-destroy.gif",
+      "media/buildings/sniper-prism/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/sniper-prism/description.md"
+  },
+  {
+    "id": "solar-prism",
+    "group": "buildings",
+    "title": "Солнечная призма",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/solar-prism/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/solar-prism/gifs/motion.gif",
+      "media/buildings/solar-prism/gifs/idle.gif",
+      "media/buildings/solar-prism/gifs/attack.gif",
+      "media/buildings/solar-prism/gifs/damage.gif",
+      "media/buildings/solar-prism/gifs/destroy.gif",
+      "media/buildings/solar-prism/gifs/restore.gif",
+      "media/buildings/solar-prism/gifs/ruin-destroy.gif",
+      "media/buildings/solar-prism/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/solar-prism/description.md"
+  },
+  {
+    "id": "solar-spire",
+    "group": "buildings",
+    "title": "Солнечный шпиль",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/solar-spire/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/solar-spire/gifs/motion.gif",
+      "media/buildings/solar-spire/gifs/idle.gif",
+      "media/buildings/solar-spire/gifs/attack.gif",
+      "media/buildings/solar-spire/gifs/damage.gif",
+      "media/buildings/solar-spire/gifs/destroy.gif",
+      "media/buildings/solar-spire/gifs/restore.gif",
+      "media/buildings/solar-spire/gifs/ruin-destroy.gif",
+      "media/buildings/solar-spire/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/solar-spire/description.md"
+  },
+  {
+    "id": "spear-fan",
+    "group": "buildings",
+    "title": "Веер копий",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/spear-fan/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/spear-fan/gifs/motion.gif",
+      "media/buildings/spear-fan/gifs/idle.gif",
+      "media/buildings/spear-fan/gifs/attack.gif",
+      "media/buildings/spear-fan/gifs/damage.gif",
+      "media/buildings/spear-fan/gifs/destroy.gif",
+      "media/buildings/spear-fan/gifs/restore.gif",
+      "media/buildings/spear-fan/gifs/ruin-destroy.gif",
+      "media/buildings/spear-fan/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/spear-fan/description.md"
+  },
+  {
+    "id": "splitting-prism",
+    "group": "buildings",
+    "title": "Призма рассечения",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/splitting-prism/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/splitting-prism/gifs/motion.gif",
+      "media/buildings/splitting-prism/gifs/idle.gif",
+      "media/buildings/splitting-prism/gifs/attack.gif",
+      "media/buildings/splitting-prism/gifs/damage.gif",
+      "media/buildings/splitting-prism/gifs/destroy.gif",
+      "media/buildings/splitting-prism/gifs/restore.gif",
+      "media/buildings/splitting-prism/gifs/ruin-destroy.gif",
+      "media/buildings/splitting-prism/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/splitting-prism/description.md"
+  },
+  {
+    "id": "star-piercer",
+    "group": "buildings",
+    "title": "Пронзатель звёзд",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/star-piercer/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/star-piercer/gifs/motion.gif",
+      "media/buildings/star-piercer/gifs/idle.gif",
+      "media/buildings/star-piercer/gifs/attack.gif",
+      "media/buildings/star-piercer/gifs/damage.gif",
+      "media/buildings/star-piercer/gifs/destroy.gif",
+      "media/buildings/star-piercer/gifs/restore.gif",
+      "media/buildings/star-piercer/gifs/ruin-destroy.gif",
+      "media/buildings/star-piercer/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/star-piercer/description.md"
+  },
+  {
+    "id": "stasis-seal",
+    "group": "buildings",
+    "title": "Печать стазиса",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/stasis-seal/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/stasis-seal/gifs/motion.gif",
+      "media/buildings/stasis-seal/gifs/idle.gif",
+      "media/buildings/stasis-seal/gifs/attack.gif",
+      "media/buildings/stasis-seal/gifs/damage.gif",
+      "media/buildings/stasis-seal/gifs/destroy.gif",
+      "media/buildings/stasis-seal/gifs/restore.gif",
+      "media/buildings/stasis-seal/gifs/ruin-destroy.gif",
+      "media/buildings/stasis-seal/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/stasis-seal/description.md"
+  },
+  {
+    "id": "storm-node",
+    "group": "buildings",
+    "title": "Штормовой узел",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/storm-node/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/storm-node/gifs/motion.gif",
+      "media/buildings/storm-node/gifs/idle.gif",
+      "media/buildings/storm-node/gifs/attack.gif",
+      "media/buildings/storm-node/gifs/damage.gif",
+      "media/buildings/storm-node/gifs/destroy.gif",
+      "media/buildings/storm-node/gifs/restore.gif",
+      "media/buildings/storm-node/gifs/ruin-destroy.gif",
+      "media/buildings/storm-node/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/storm-node/description.md"
+  },
+  {
+    "id": "thermobaric-obelisk",
+    "group": "buildings",
+    "title": "Термобарический обелиск",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/thermobaric-obelisk/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/thermobaric-obelisk/gifs/motion.gif",
+      "media/buildings/thermobaric-obelisk/gifs/idle.gif",
+      "media/buildings/thermobaric-obelisk/gifs/attack.gif",
+      "media/buildings/thermobaric-obelisk/gifs/damage.gif",
+      "media/buildings/thermobaric-obelisk/gifs/destroy.gif",
+      "media/buildings/thermobaric-obelisk/gifs/restore.gif",
+      "media/buildings/thermobaric-obelisk/gifs/ruin-destroy.gif",
+      "media/buildings/thermobaric-obelisk/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/thermobaric-obelisk/description.md"
+  },
+  {
+    "id": "throne-of-light",
+    "group": "buildings",
+    "title": "Трон света",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/throne-of-light/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/throne-of-light/gifs/motion.gif",
+      "media/buildings/throne-of-light/gifs/idle.gif",
+      "media/buildings/throne-of-light/gifs/attack.gif",
+      "media/buildings/throne-of-light/gifs/damage.gif",
+      "media/buildings/throne-of-light/gifs/destroy.gif",
+      "media/buildings/throne-of-light/gifs/restore.gif",
+      "media/buildings/throne-of-light/gifs/ruin-destroy.gif",
+      "media/buildings/throne-of-light/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/throne-of-light/description.md"
+  },
+  {
+    "id": "thunder-tower",
+    "group": "buildings",
+    "title": "Громовая башня",
+    "info": "Передача разряда на цель",
+    "links": [],
+    "pics": [],
+    "movies": [
+      "media/scenarios/23 Небесный разряд.gif"
+    ],
+    "doc": "media/buildings/thunder-tower/description.md",
+    "poster": "buildings-thunder-tower.png"
+  },
+  {
+    "id": "titan-siege-spear",
+    "group": "buildings",
+    "title": "Осадное копьё титана",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/titan-siege-spear/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/titan-siege-spear/gifs/motion.gif",
+      "media/buildings/titan-siege-spear/gifs/idle.gif",
+      "media/buildings/titan-siege-spear/gifs/attack.gif",
+      "media/buildings/titan-siege-spear/gifs/damage.gif",
+      "media/buildings/titan-siege-spear/gifs/destroy.gif",
+      "media/buildings/titan-siege-spear/gifs/restore.gif",
+      "media/buildings/titan-siege-spear/gifs/ruin-destroy.gif",
+      "media/buildings/titan-siege-spear/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/titan-siege-spear/description.md"
+  },
+  {
+    "id": "venom-swarm",
+    "group": "buildings",
+    "title": "Ядовитый рой",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/buildings/venom-swarm/review/collection/master.png"
+    ],
+    "movies": [
+      "media/buildings/venom-swarm/gifs/motion.gif",
+      "media/buildings/venom-swarm/gifs/idle.gif",
+      "media/buildings/venom-swarm/gifs/attack.gif",
+      "media/buildings/venom-swarm/gifs/damage.gif",
+      "media/buildings/venom-swarm/gifs/destroy.gif",
+      "media/buildings/venom-swarm/gifs/restore.gif",
+      "media/buildings/venom-swarm/gifs/ruin-destroy.gif",
+      "media/buildings/venom-swarm/gifs/spawn.gif"
+    ],
+    "doc": "media/buildings/venom-swarm/description.md"
+  },
+  {
+    "id": "wall",
+    "group": "buildings",
+    "title": "Пролёт стены",
+    "info": "Прямой участок укрепления",
+    "links": [],
+    "pics": [],
+    "movies": [
+      "media/scenarios/19 Железная стяжка.gif"
+    ],
+    "doc": "media/buildings/wall/description.md",
+    "poster": "buildings-wall.png"
+  },
+  {
+    "id": "ward-belfry",
+    "group": "buildings",
+    "title": "Обережная звонница",
+    "info": "Защитное поле",
+    "links": [],
+    "pics": [],
+    "movies": [
+      "media/scenarios/24 Обережный звон.gif"
+    ],
+    "doc": "media/buildings/ward-belfry/description.md",
+    "poster": "buildings-ward-belfry.png"
+  },
+  {
+    "id": "bank-reeds",
+    "group": "environment",
+    "title": "Береговой камыш",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/environment/bank-reeds/scene/master.png",
+      "media/environment/bank-reeds/scene/single.png"
+    ],
+    "movies": [],
+    "doc": "media/environment/bank-reeds/description.md"
+  },
+  {
+    "id": "bridge-piles",
+    "group": "environment",
+    "title": "Мостовые сваи",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/environment/bridge-piles/scene/master.png",
+      "media/environment/bridge-piles/scene/vertical.png"
+    ],
+    "movies": [],
+    "doc": "media/environment/bridge-piles/description.md"
+  },
+  {
+    "id": "crystal-fan",
+    "group": "environment",
+    "title": "Звенящие кристаллы",
+    "info": "",
+    "links": [
+      "frost-obelisk"
+    ],
+    "pics": [
+      "media/environment/crystal-fan/scene/master.png"
+    ],
+    "movies": [],
+    "doc": "media/environment/crystal-fan/description.md"
+  },
+  {
+    "id": "dead-tree",
+    "group": "environment",
+    "title": "Сухое дерево",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/environment/dead-tree/scene/master.png",
+      "media/environment/dead-tree/scene/right.png"
+    ],
+    "movies": [],
+    "doc": "media/environment/dead-tree/description.md"
+  },
+  {
+    "id": "earth-rampart",
+    "group": "environment",
+    "title": "Земляной вал",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/environment/earth-rampart/scene/master.png",
+      "media/environment/earth-rampart/scene/corner.png",
+      "media/environment/earth-rampart/scene/end.png"
+    ],
+    "movies": [],
+    "doc": "media/environment/earth-rampart/description.md"
+  },
+  {
+    "id": "exposed-root",
+    "group": "environment",
+    "title": "Выступающий корень",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/environment/exposed-root/scene/master.png",
+      "media/environment/exposed-root/scene/straight.png"
+    ],
+    "movies": [],
+    "doc": "media/environment/exposed-root/description.md"
+  },
+  {
+    "id": "fallen-trunk",
+    "group": "environment",
+    "title": "Поваленный ствол",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/environment/fallen-trunk/scene/master.png",
+      "media/environment/fallen-trunk/scene/reverse.png"
+    ],
+    "movies": [],
+    "doc": "media/environment/fallen-trunk/description.md"
+  },
+  {
+    "id": "forest-spruce",
+    "group": "environment",
+    "title": "Лесная ель",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/environment/forest-spruce/scene/master.png",
+      "media/environment/forest-spruce/scene/trimmed.png"
+    ],
+    "movies": [
+      "media/environment/forest-spruce/gifs/motion.gif",
+      "media/environment/forest-spruce/gifs/idle.gif",
+      "media/environment/forest-spruce/gifs/grove.gif",
+      "media/environment/forest-spruce/gifs/gust.gif",
+      "media/environment/forest-spruce/gifs/stabilization.gif",
+      "media/environment/forest-spruce/gifs/strong-gust.gif"
+    ],
+    "doc": "media/environment/forest-spruce/description.md"
+  },
+  {
+    "id": "frontier",
+    "group": "environment",
+    "title": "За границей поля",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/environment/frontier/scene/aqueduct.png",
+      "media/environment/frontier/scene/arch.png",
+      "media/environment/frontier/scene/bastion.png",
+      "media/environment/frontier/scene/birch.png",
+      "media/environment/frontier/scene/bloom.png",
+      "media/environment/frontier/scene/breach.png",
+      "media/environment/frontier/scene/cart.png",
+      "media/environment/frontier/scene/cavity.png",
+      "media/environment/frontier/scene/colonnette.png",
+      "media/environment/frontier/scene/cradle.png",
+      "media/environment/frontier/scene/crane.png",
+      "media/environment/frontier/scene/drum.png",
+      "media/environment/frontier/scene/fountain.png",
+      "media/environment/frontier/scene/geode.png",
+      "media/environment/frontier/scene/guardian.png",
+      "media/environment/frontier/scene/hut.png",
+      "media/environment/frontier/scene/kiln.png",
+      "media/environment/frontier/scene/lancet.png",
+      "media/environment/frontier/scene/ledge.png",
+      "media/environment/frontier/scene/log.png",
+      "media/environment/frontier/scene/mine.png",
+      "media/environment/frontier/scene/mosaic.png",
+      "media/environment/frontier/scene/ore.png",
+      "media/environment/frontier/scene/pier.png",
+      "media/environment/frontier/scene/pillar.png",
+      "media/environment/frontier/scene/pools.png",
+      "media/environment/frontier/scene/prism.png",
+      "media/environment/frontier/scene/rune.png",
+      "media/environment/frontier/scene/saplings.png",
+      "media/environment/frontier/scene/seam.png",
+      "media/environment/frontier/scene/skiff.png",
+      "media/environment/frontier/scene/snag.png",
+      "media/environment/frontier/scene/spire.png",
+      "media/environment/frontier/scene/splinters.png",
+      "media/environment/frontier/scene/stairs.png",
+      "media/environment/frontier/scene/tomb.png",
+      "media/environment/frontier/scene/trap.png",
+      "media/environment/frontier/scene/well.png",
+      "media/environment/frontier/scene/wheel.png",
+      "media/environment/frontier/scene/willow.png"
+    ],
+    "movies": [],
+    "doc": "media/environment/frontier/description.md"
+  },
+  {
+    "id": "gate-post",
+    "group": "environment",
+    "title": "Каменный устой",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/environment/gate-post/scene/master.png",
+      "media/environment/gate-post/scene/closed.png"
+    ],
+    "movies": [],
+    "doc": "media/environment/gate-post/description.md"
+  },
+  {
+    "id": "granite-ridge",
+    "group": "environment",
+    "title": "Гранитная гряда",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/environment/granite-ridge/scene/master.png"
+    ],
+    "movies": [],
+    "doc": "media/environment/granite-ridge/description.md"
+  },
+  {
+    "id": "hanging-lantern",
+    "group": "environment",
+    "title": "Подвесной фонарь",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/environment/hanging-lantern/scene/master.png"
+    ],
+    "movies": [
+      "media/environment/hanging-lantern/gifs/idle.gif"
+    ],
+    "doc": "media/environment/hanging-lantern/description.md"
+  },
+  {
+    "id": "hazel-bush",
+    "group": "environment",
+    "title": "Куст орешника",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/environment/hazel-bush/scene/master.png",
+      "media/environment/hazel-bush/scene/short.png"
+    ],
+    "movies": [],
+    "doc": "media/environment/hazel-bush/description.md"
+  },
+  {
+    "id": "lamp-post",
+    "group": "environment",
+    "title": "Стойка фонаря",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/environment/lamp-post/scene/master.png",
+      "media/environment/lamp-post/scene/left.png"
+    ],
+    "movies": [],
+    "doc": "media/environment/lamp-post/description.md"
+  },
+  {
+    "id": "maze-column",
+    "group": "environment",
+    "title": "Каменная опора",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/environment/maze-column/scene/master.png"
+    ],
+    "movies": [],
+    "doc": "media/environment/maze-column/description.md"
+  },
+  {
+    "id": "maze-wall",
+    "group": "environment",
+    "title": "Каменная стена карты",
+    "info": "",
+    "links": [
+      "wall"
+    ],
+    "pics": [
+      "media/environment/maze-wall/scene/master.png"
+    ],
+    "movies": [],
+    "doc": "media/environment/maze-wall/description.md"
+  },
+  {
+    "id": "moss-boulder",
+    "group": "environment",
+    "title": "Замшелый валун",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/environment/moss-boulder/scene/master.png",
+      "media/environment/moss-boulder/scene/short.png"
+    ],
+    "movies": [],
+    "doc": "media/environment/moss-boulder/description.md"
+  },
+  {
+    "id": "oak-barrel",
+    "group": "environment",
+    "title": "Дубовая бочка",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/environment/oak-barrel/scene/master.png",
+      "media/environment/oak-barrel/scene/stain.png"
+    ],
+    "movies": [],
+    "doc": "media/environment/oak-barrel/description.md"
+  },
+  {
+    "id": "palisade",
+    "group": "environment",
+    "title": "Частокол",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/environment/palisade/scene/master.png",
+      "media/environment/palisade/scene/end.png",
+      "media/environment/palisade/scene/stagger.png"
+    ],
+    "movies": [],
+    "doc": "media/environment/palisade/description.md"
+  },
+  {
+    "id": "pennant",
+    "group": "environment",
+    "title": "Полотняный вымпел",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/environment/pennant/scene/master.png"
+    ],
+    "movies": [],
+    "doc": "media/environment/pennant/description.md"
+  },
+  {
+    "id": "pine-stump",
+    "group": "environment",
+    "title": "Сосновый пень",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/environment/pine-stump/scene/master.png",
+      "media/environment/pine-stump/scene/old.png"
+    ],
+    "movies": [],
+    "doc": "media/environment/pine-stump/description.md"
+  },
+  {
+    "id": "rail-fence",
+    "group": "environment",
+    "title": "Жердяная ограда",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/environment/rail-fence/scene/master.png",
+      "media/environment/rail-fence/scene/broken.png",
+      "media/environment/rail-fence/scene/corner.png",
+      "media/environment/rail-fence/scene/post.png",
+      "media/environment/rail-fence/scene/rail.png"
+    ],
+    "movies": [],
+    "doc": "media/environment/rail-fence/description.md"
+  },
+  {
+    "id": "resin-grove",
+    "group": "environment",
+    "title": "Смоляной ельник",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/environment/resin-grove/scene/master.png",
+      "media/environment/resin-grove/scene/short.png"
+    ],
+    "movies": [],
+    "doc": "media/environment/resin-grove/description.md"
+  },
+  {
+    "id": "slag-ridge",
+    "group": "environment",
+    "title": "Шлаковая гряда",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/environment/slag-ridge/scene/master.png",
+      "media/environment/slag-ridge/scene/step.png"
+    ],
+    "movies": [],
+    "doc": "media/environment/slag-ridge/description.md"
+  },
+  {
+    "id": "woodpile",
+    "group": "environment",
+    "title": "Поленница",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/environment/woodpile/scene/master.png",
+      "media/environment/woodpile/scene/short.png"
+    ],
+    "movies": [],
+    "doc": "media/environment/woodpile/description.md"
+  },
+  {
+    "id": "anti-heal",
+    "group": "effects",
+    "title": "Запрет лечения",
+    "info": "Сломанный зелёный лист накрыт раскалённой косой скобой. Слегка высветлить насечку, при снятии отвести скобу и развести половины листа.",
+    "links": [],
+    "pics": [
+      "media/abilities/anti-heal/master.png"
+    ],
+    "movies": [
+      "media/scenarios/25 Запрет лечения.gif",
+      "media/abilities/anti-heal/gifs/preview.gif",
+      "media/abilities/anti-heal/animations/128/expire.png",
+      "media/abilities/anti-heal/animations/128/persistent.png"
+    ],
+    "doc": "media/abilities/anti-heal/description.md",
+    "poster": "effects-anti-heal.png"
+  },
+  {
+    "id": "arrow-rain",
+    "group": "abilities",
+    "title": "Ливень стрел",
+    "info": "Три экземпляра по одному на стрелу. На каждой одна белая лопасть пера и две короткие обвязки, игольное остриё вдоль полёта. В конце от кончика веером вылетает лёгкая щепа.",
+    "links": [
+      "archer-tower"
+    ],
+    "pics": [
+      "media/abilities/arrow-rain/master.png"
+    ],
+    "movies": [
+      "media/scenarios/15 Ливень стрел.gif",
+      "media/abilities/arrow-rain/gifs/preview.gif",
+      "media/abilities/arrow-rain/animations/128/impact.png",
+      "media/abilities/arrow-rain/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/arrow-rain/description.md",
+    "poster": "abilities-arrow-rain.png"
+  },
+  {
+    "id": "axe-sweep",
+    "group": "abilities",
+    "title": "Размашистый удар",
+    "info": "Пустой серп вслед за кромкой топора, утолщение и две короткие щербины со стороны лезвия. Конец догоняет носок и рассыпается в три медные искры у цели.",
+    "links": [
+      "forge-bogatyr"
+    ],
+    "pics": [
+      "media/abilities/axe-sweep/master.png"
+    ],
+    "movies": [
+      "media/scenarios/01 Размашистый удар.gif",
+      "media/abilities/axe-sweep/gifs/preview.gif",
+      "media/abilities/axe-sweep/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/axe-sweep/description.md",
+    "poster": "abilities-axe-sweep.png"
+  },
+  {
+    "id": "burn",
+    "group": "effects",
+    "title": "Горение",
+    "info": "Три уголька на разных высотах вспыхивают по очереди. Над каждым короткий язык пламени, между ними чистый силуэт носителя. Снятие оставляет остывающую искру.",
+    "links": [],
+    "pics": [
+      "media/abilities/burn/master.png"
+    ],
+    "movies": [
+      "media/scenarios/26 Горение.gif",
+      "media/abilities/burn/gifs/preview.gif",
+      "media/abilities/burn/animations/128/expire.png",
+      "media/abilities/burn/animations/128/persistent.png"
+    ],
+    "doc": "media/abilities/burn/description.md",
+    "poster": "effects-burn.png"
+  },
+  {
+    "id": "chain-arc",
+    "group": "abilities",
+    "title": "Цепной разряд",
+    "info": "На каждом отрезке три излома и короткая обратная ветвь. Смещать только внутренние вершины. В точке смены цели свернуть искру в узел. Следующее звено рисовать по команде боя.",
+    "links": [
+      "circuit-volkhv"
+    ],
+    "pics": [
+      "media/abilities/chain-arc/master.png"
+    ],
+    "movies": [
+      "media/scenarios/02 Цепной разряд.gif",
+      "media/abilities/chain-arc/gifs/preview.gif",
+      "media/abilities/chain-arc/animations/128/impact.png",
+      "media/abilities/chain-arc/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/chain-arc/description.md",
+    "poster": "abilities-chain-arc.png"
+  },
+  {
+    "id": "coal-bed",
+    "group": "abilities",
+    "title": "Угольное поле",
+    "info": "В точке удара на земле раздвинуть обугленные плиты. По трём трещинам медленно бежит жар с разными пиками. При снятии последней угасает нижняя щель.",
+    "links": [
+      "fire-shrine"
+    ],
+    "pics": [
+      "media/abilities/coal-bed/master.png"
+    ],
+    "movies": [
+      "media/scenarios/16 Угольное поле.gif",
+      "media/abilities/coal-bed/gifs/preview.gif",
+      "media/abilities/coal-bed/animations/128/expire.png",
+      "media/abilities/coal-bed/animations/128/impact.png",
+      "media/abilities/coal-bed/animations/128/persistent.png"
+    ],
+    "doc": "media/abilities/coal-bed/description.md",
+    "poster": "abilities-coal-bed.png"
+  },
+  {
+    "id": "critical",
+    "group": "effects",
+    "title": "Критическое попадание",
+    "info": "Один рубленый золотой крест с длинным диагональным зубцом. Верхний зубец отделяется, остальные крошатся к основанию.",
+    "links": [],
+    "pics": [
+      "media/abilities/critical/master.png"
+    ],
+    "movies": [
+      "media/scenarios/27 Критическое попадание.gif",
+      "media/abilities/critical/gifs/preview.gif",
+      "media/abilities/critical/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/critical/description.md",
+    "poster": "effects-critical.png"
+  },
+  {
+    "id": "deep-freeze",
+    "group": "abilities",
+    "title": "Глубокая заморозка",
+    "info": "Холодный фронт идёт по земле к краю радиуса. На остановленной цели остаются две низкие ледяные скобы, свет перемещается по фаскам. Скобы крошатся вниз.",
+    "links": [
+      "frost-obelisk"
+    ],
+    "pics": [
+      "media/abilities/deep-freeze/master.png"
+    ],
+    "movies": [
+      "media/scenarios/17 Глубокая заморозка.gif",
+      "media/abilities/deep-freeze/gifs/preview.gif",
+      "media/abilities/deep-freeze/animations/128/expire.png",
+      "media/abilities/deep-freeze/animations/128/impact.png",
+      "media/abilities/deep-freeze/animations/128/persistent.png"
+    ],
+    "doc": "media/abilities/deep-freeze/description.md",
+    "poster": "abilities-deep-freeze.png"
+  },
+  {
+    "id": "dodge",
+    "group": "effects",
+    "title": "Уклонение",
+    "info": "Два следа из смещённых серпов. Сначала тонкий дальний, затем ближний широкий. Растянуть по касательной без вспышки урона.",
+    "links": [],
+    "pics": [
+      "media/abilities/dodge/master.png"
+    ],
+    "movies": [
+      "media/scenarios/28 Уклонение.gif",
+      "media/abilities/dodge/gifs/preview.gif",
+      "media/abilities/dodge/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/dodge/description.md",
+    "poster": "effects-dodge.png"
+  },
+  {
+    "id": "ember-return",
+    "group": "abilities",
+    "title": "Возрождение из искры",
+    "info": "Только при подтверждённом возврате. Из одной искры над местом падения поднять два крыла из трёх перьев. Свести их в тонкую вертикальную черту и отпустить при возврате птицы.",
+    "links": [
+      "firebird"
+    ],
+    "pics": [
+      "media/abilities/ember-return/master.png"
+    ],
+    "movies": [
+      "media/scenarios/03 Возрождение из искры.gif",
+      "media/abilities/ember-return/gifs/preview.gif",
+      "media/abilities/ember-return/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/ember-return/description.md",
+    "poster": "abilities-ember-return.png"
+  },
+  {
+    "id": "frost-fang",
+    "group": "abilities",
+    "title": "Ледяной клык",
+    "info": "У места укуса встречаются две белые дуги с вытянутыми клыками. Зажать тёмную щель, выпустить две крупинки инея по бокам, погасить челюсти.",
+    "links": [
+      "cyber-wolf"
+    ],
+    "pics": [
+      "media/abilities/frost-fang/master.png"
+    ],
+    "movies": [
+      "media/scenarios/04 Ледяной клык.gif",
+      "media/abilities/frost-fang/gifs/preview.gif",
+      "media/abilities/frost-fang/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/frost-fang/description.md",
+    "poster": "abilities-frost-fang.png"
+  },
+  {
+    "id": "heal",
+    "group": "effects",
+    "title": "Восстановление",
+    "info": "Две листовые скобки поднимаются от пояса к плечам и раскрываются у светлого ростка. Убирать кромку снизу вверх.",
+    "links": [],
+    "pics": [
+      "media/abilities/heal/master.png"
+    ],
+    "movies": [
+      "media/scenarios/29 Восстановление.gif",
+      "media/abilities/heal/gifs/preview.gif",
+      "media/abilities/heal/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/heal/description.md",
+    "poster": "effects-heal.png"
+  },
+  {
+    "id": "heart-pulse",
+    "group": "abilities",
+    "title": "Пульс детинца",
+    "info": "На земле под ядром сложить четыре гранёных луча в полый ромб. Рёбра расходятся к постройкам, на углах на миг остаются четыре светлых узла.",
+    "links": [
+      "energy-kremlin"
+    ],
+    "pics": [
+      "media/abilities/heart-pulse/master.png"
+    ],
+    "movies": [
+      "media/scenarios/18 Пульс детинца.gif",
+      "media/abilities/heart-pulse/gifs/preview.gif",
+      "media/abilities/heart-pulse/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/heart-pulse/description.md",
+    "poster": "abilities-heart-pulse.png"
+  },
+  {
+    "id": "hunters-eye",
+    "group": "abilities",
+    "title": "Око охотника",
+    "info": "Над отмеченной добычей разомкнутый ромб с горизонтальным зрачком. По одному разу медленно сужать зрачок. При снятии половинки знака съезжают в стороны.",
+    "links": [
+      "veil-lynx"
+    ],
+    "pics": [
+      "media/abilities/hunters-eye/master.png"
+    ],
+    "movies": [
+      "media/scenarios/05 Око охотника.gif",
+      "media/abilities/hunters-eye/gifs/preview.gif",
+      "media/abilities/hunters-eye/animations/128/expire.png",
+      "media/abilities/hunters-eye/animations/128/persistent.png"
+    ],
+    "doc": "media/abilities/hunters-eye/description.md",
+    "poster": "abilities-hunters-eye.png"
+  },
+  {
+    "id": "iron-brace",
+    "group": "abilities",
+    "title": "Железная стяжка",
+    "info": "Над местом стяжки сдвинуть две заклёпки к ромбовидной накладке. По верхней фаске бежит блик. После фиксации погасить рисунок в обратном порядке.",
+    "links": [
+      "wall"
+    ],
+    "pics": [
+      "media/abilities/iron-brace/master.png"
+    ],
+    "movies": [
+      "media/scenarios/19 Железная стяжка.gif",
+      "media/abilities/iron-brace/gifs/preview.gif",
+      "media/abilities/iron-brace/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/iron-brace/description.md",
+    "poster": "abilities-iron-brace.png"
+  },
+  {
+    "id": "iron-hide",
+    "group": "abilities",
+    "title": "Бронешкура",
+    "info": "По каждому предплечью проходит пара защёлок, за ними широкая полоска света по заклёпкам. Две половины смыкаются, гаснут от локтя к лапе.",
+    "links": [
+      "cyber-bear"
+    ],
+    "pics": [
+      "media/abilities/iron-hide/master.png"
+    ],
+    "movies": [
+      "media/scenarios/06 Бронешкура.gif",
+      "media/abilities/iron-hide/gifs/preview.gif",
+      "media/abilities/iron-hide/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/iron-hide/description.md",
+    "poster": "abilities-iron-hide.png"
+  },
+  {
+    "id": "living-knot",
+    "group": "abilities",
+    "title": "Узел жизни",
+    "info": "Над ладонью завязать зелёный узел из двух переплетённых шестигранных петель со светлыми ромбами в просветах. На вылеченной цели расплести его в два поднимающихся листа, оставив просвет для головы.",
+    "links": [
+      "circuit-volkhv"
+    ],
+    "pics": [
+      "media/abilities/living-knot/master.png"
+    ],
+    "movies": [
+      "media/scenarios/07 Узел жизни.gif",
+      "media/abilities/living-knot/gifs/preview.gif",
+      "media/abilities/living-knot/animations/128/cast.png",
+      "media/abilities/living-knot/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/living-knot/description.md",
+    "poster": "abilities-living-knot.png"
+  },
+  {
+    "id": "lockdown",
+    "group": "abilities",
+    "title": "Запор ворот",
+    "info": "После запирания над серединой ворот держать горизонтальный засов с двумя проушинами. Блик перескакивает с левой скобы на правую. При открытии штырь уходит влево.",
+    "links": [
+      "gate"
+    ],
+    "pics": [
+      "media/abilities/lockdown/master.png"
+    ],
+    "movies": [
+      "media/scenarios/20 Запор ворот.gif",
+      "media/abilities/lockdown/gifs/preview.gif",
+      "media/abilities/lockdown/animations/128/expire.png",
+      "media/abilities/lockdown/animations/128/persistent.png"
+    ],
+    "doc": "media/abilities/lockdown/description.md",
+    "poster": "abilities-lockdown.png"
+  },
+  {
+    "id": "mark",
+    "group": "effects",
+    "title": "Метка уязвимости",
+    "info": "Два сходящихся угла с короткой риской сверху. Раз в цикл смыкать скобки вокруг пустого ромба. При снятии развести углы вверх.",
+    "links": [],
+    "pics": [
+      "media/abilities/mark/master.png"
+    ],
+    "movies": [
+      "media/scenarios/30 Метка уязвимости.gif",
+      "media/abilities/mark/gifs/preview.gif",
+      "media/abilities/mark/animations/128/expire.png",
+      "media/abilities/mark/animations/128/persistent.png"
+    ],
+    "doc": "media/abilities/mark/description.md",
+    "poster": "effects-mark.png"
+  },
+  {
+    "id": "miss",
+    "group": "effects",
+    "title": "Промах",
+    "info": "Два бледных боковых штриха с разрывом между ними проскальзывают вперёд и укорачиваются. Оставить середину пустой.",
+    "links": [],
+    "pics": [
+      "media/abilities/miss/master.png"
+    ],
+    "movies": [
+      "media/scenarios/31 Промах.gif",
+      "media/abilities/miss/gifs/preview.gif",
+      "media/abilities/miss/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/miss/description.md",
+    "poster": "effects-miss.png"
+  },
+  {
+    "id": "mist-veil",
+    "group": "abilities",
+    "title": "Покров морока",
+    "info": "Две лиловые створки открываются над линзами, полосы морока расходятся по бокам и медленно меняются местами, затем сворачиваются. Прозрачность самой рыси задаёт игра.",
+    "links": [
+      "veil-lynx"
+    ],
+    "pics": [
+      "media/abilities/mist-veil/master.png"
+    ],
+    "movies": [
+      "media/scenarios/08 Покров морока.gif",
+      "media/abilities/mist-veil/gifs/preview.gif",
+      "media/abilities/mist-veil/animations/128/cast.png",
+      "media/abilities/mist-veil/animations/128/expire.png",
+      "media/abilities/mist-veil/animations/128/persistent.png"
+    ],
+    "doc": "media/abilities/mist-veil/description.md",
+    "poster": "abilities-mist-veil.png"
+  },
+  {
+    "id": "muzzle",
+    "group": "effects",
+    "title": "Пороховая вспышка",
+    "info": "Яркий короткий язык между двумя боковыми лепестками, затем раздвоенный хвост и две тусклые крупинки. При очереди гасить предыдущую вспышку.",
+    "links": [],
+    "pics": [
+      "media/abilities/muzzle/master.png"
+    ],
+    "movies": [
+      "media/scenarios/32 Пороховая вспышка.gif",
+      "media/abilities/muzzle/gifs/preview.gif",
+      "media/abilities/muzzle/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/muzzle/description.md",
+    "poster": "effects-muzzle.png"
+  },
+  {
+    "id": "pack-call",
+    "group": "abilities",
+    "title": "Зов стаи",
+    "info": "У морды волка две ломаные звуковые дуги с разрывом внизу. Вторая появляется с задержкой, первая теряет края. Погасить обе до полного опускания головы.",
+    "links": [
+      "cyber-wolf"
+    ],
+    "pics": [
+      "media/abilities/pack-call/master.png"
+    ],
+    "movies": [
+      "media/scenarios/09 Зов стаи.gif",
+      "media/abilities/pack-call/gifs/preview.gif",
+      "media/abilities/pack-call/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/pack-call/description.md",
+    "poster": "abilities-pack-call.png"
+  },
+  {
+    "id": "paw-quake",
+    "group": "abilities",
+    "title": "Медвежий удар",
+    "info": "В месте удара три широкие борозды в грунте, средняя длиннее. Выбросить комья впереди пальцев и осадить короткий пылевой вал. Лапу оставить видимой.",
+    "links": [
+      "cyber-bear"
+    ],
+    "pics": [
+      "media/abilities/paw-quake/master.png"
+    ],
+    "movies": [
+      "media/scenarios/10 Медвежий удар.gif",
+      "media/abilities/paw-quake/gifs/preview.gif",
+      "media/abilities/paw-quake/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/paw-quake/description.md",
+    "poster": "abilities-paw-quake.png"
+  },
+  {
+    "id": "piercing-bolt",
+    "group": "abilities",
+    "title": "Бронебойный болт",
+    "info": "Кованый четырёхгранник с двойным воротником, тёмное древко с коротким оперением. Два скола разлетаются поперёк движения. При пробитии продолжать полёт по событию игры.",
+    "links": [
+      "ballista"
+    ],
+    "pics": [
+      "media/abilities/piercing-bolt/master.png"
+    ],
+    "movies": [
+      "media/scenarios/21 Бронебойный болт.gif",
+      "media/abilities/piercing-bolt/gifs/preview.gif",
+      "media/abilities/piercing-bolt/animations/128/impact.png",
+      "media/abilities/piercing-bolt/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/piercing-bolt/description.md",
+    "poster": "abilities-piercing-bolt.png"
+  },
+  {
+    "id": "poison",
+    "group": "effects",
+    "title": "Отравление",
+    "info": "Зелёная капля стекает с тёмного жала. Под ней лопаются два полых пузыря разного размера. При снятии погасить нижнюю каплю.",
+    "links": [],
+    "pics": [
+      "media/abilities/poison/master.png"
+    ],
+    "movies": [
+      "media/scenarios/33 Отравление.gif",
+      "media/abilities/poison/gifs/preview.gif",
+      "media/abilities/poison/animations/128/expire.png",
+      "media/abilities/poison/animations/128/persistent.png"
+    ],
+    "doc": "media/abilities/poison/description.md",
+    "poster": "effects-poison.png"
+  },
+  {
+    "id": "pulse",
+    "group": "effects",
+    "title": "Тормозящий импульс",
+    "info": "Короткие ледяные спицы расходятся от центра, каждая вторая останавливается раньше. На краю остаются редкие зубцы, гаснущие попарно.",
+    "links": [],
+    "pics": [
+      "media/abilities/pulse/master.png"
+    ],
+    "movies": [
+      "media/scenarios/34 Тормозящий импульс.gif",
+      "media/abilities/pulse/gifs/preview.gif",
+      "media/abilities/pulse/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/pulse/description.md",
+    "poster": "effects-pulse.png"
+  },
+  {
+    "id": "rebirth",
+    "group": "effects",
+    "title": "Возвращение",
+    "info": "Четыре разомкнутые ступени сходятся к центру. Из них поднимается один короткий росток с двойной верхушкой. К моменту появления тела земля чиста.",
+    "links": [],
+    "pics": [
+      "media/abilities/rebirth/master.png"
+    ],
+    "movies": [
+      "media/scenarios/35 Возвращение.gif",
+      "media/abilities/rebirth/gifs/preview.gif",
+      "media/abilities/rebirth/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/rebirth/description.md",
+    "poster": "effects-rebirth.png"
+  },
+  {
+    "id": "release",
+    "group": "effects",
+    "title": "Выход заряда",
+    "info": "Разомкнутые скобы стягиваются к белому зерну, короткая игла уходит вправо. Не оставлять световой шар у башни.",
+    "links": [],
+    "pics": [
+      "media/abilities/release/master.png"
+    ],
+    "movies": [
+      "media/scenarios/36 Выход заряда.gif",
+      "media/abilities/release/gifs/preview.gif",
+      "media/abilities/release/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/release/description.md",
+    "poster": "effects-release.png"
+  },
+  {
+    "id": "root-snare",
+    "group": "abilities",
+    "title": "Корневой захват",
+    "info": "Из-под цели встают два зубчатых корня. На опоре они сходятся в узел с парой листьев и слегка натягиваются. При освобождении один распрямляется, второй уходит в землю.",
+    "links": [
+      "root-leshy"
+    ],
+    "pics": [
+      "media/abilities/root-snare/master.png"
+    ],
+    "movies": [
+      "media/scenarios/11 Корневой захват.gif",
+      "media/abilities/root-snare/gifs/preview.gif",
+      "media/abilities/root-snare/animations/128/expire.png",
+      "media/abilities/root-snare/animations/128/impact.png",
+      "media/abilities/root-snare/animations/128/persistent.png"
+    ],
+    "doc": "media/abilities/root-snare/description.md",
+    "poster": "abilities-root-snare.png"
+  },
+  {
+    "id": "shell-break",
+    "group": "effects",
+    "title": "Скол брони",
+    "info": "Сломать одну шестиугольную пластину по косому шву. Левый осколок отлетает раньше правого, заклёпка падает между ними.",
+    "links": [],
+    "pics": [
+      "media/abilities/shell-break/master.png"
+    ],
+    "movies": [
+      "media/scenarios/37 Скол брони.gif",
+      "media/abilities/shell-break/gifs/preview.gif",
+      "media/abilities/shell-break/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/shell-break/description.md",
+    "poster": "effects-shell-break.png"
+  },
+  {
+    "id": "shield-hit",
+    "group": "effects",
+    "title": "Попадание в щит",
+    "info": "Короткая выгнутая пластина принимает удар. По ней на один шаг расходятся две соты. В центре гаснет ромб, затем уходит кромка.",
+    "links": [],
+    "pics": [
+      "media/abilities/shield-hit/master.png"
+    ],
+    "movies": [
+      "media/scenarios/38 Попадание в щит.gif",
+      "media/abilities/shield-hit/gifs/preview.gif",
+      "media/abilities/shield-hit/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/shield-hit/description.md",
+    "poster": "effects-shield-hit.png"
+  },
+  {
+    "id": "shield-wall",
+    "group": "abilities",
+    "title": "Стена щитов",
+    "info": "Перед щитом зажечь ромб умбона и две боковые петли. Низкие охранные дуги держатся на уровне обода. Медный кант светлеет с боков к центру, затем размыкается.",
+    "links": [
+      "druzhinnik"
+    ],
+    "pics": [
+      "media/abilities/shield-wall/master.png"
+    ],
+    "movies": [
+      "media/scenarios/12 Стена щитов.gif",
+      "media/abilities/shield-wall/gifs/preview.gif",
+      "media/abilities/shield-wall/animations/128/cast.png",
+      "media/abilities/shield-wall/animations/128/expire.png",
+      "media/abilities/shield-wall/animations/128/persistent.png"
+    ],
+    "doc": "media/abilities/shield-wall/description.md",
+    "poster": "abilities-shield-wall.png"
+  },
+  {
+    "id": "shot-arc",
+    "group": "shots",
+    "title": "Цепная дуга",
+    "info": "Бирюзовая молния из трёх колен с коротким боковым ответвлением. Вершины меняют высоту, концы неподвижны. Отрезок стыкуется сам с собой по горизонтали. Сохранять высоту оси.",
+    "links": [
+      "archmage-coil",
+      "ether-chain",
+      "storm-node",
+      "eternal-storm",
+      "resonant-arc"
+    ],
+    "pics": [
+      "media/abilities/shot-arc/master.png"
+    ],
+    "movies": [
+      "media/scenarios/42 Цепная дуга.gif",
+      "media/abilities/shot-arc/gifs/preview.gif",
+      "media/abilities/shot-arc/animations/128/impact.png",
+      "media/abilities/shot-arc/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-arc/description.md",
+    "poster": "shots-shot-arc.png"
+  },
+  {
+    "id": "shot-bolt",
+    "group": "shots",
+    "title": "Кованый болт",
+    "info": "Длинное тёмное древко, светлая обмотка, два пера и широкий треугольный наконечник с ребром. В полёте сохранять форму. Поворот и перенос задаёт игра.",
+    "links": [
+      "neon-ballista",
+      "heavy-ballista"
+    ],
+    "pics": [
+      "media/abilities/shot-bolt/master.png"
+    ],
+    "movies": [
+      "media/scenarios/43 Кованый болт.gif",
+      "media/abilities/shot-bolt/gifs/preview.gif",
+      "media/abilities/shot-bolt/animations/128/impact.png",
+      "media/abilities/shot-bolt/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-bolt/description.md",
+    "poster": "shots-shot-bolt.png"
+  },
+  {
+    "id": "shot-bomb",
+    "group": "shots",
+    "title": "Калёное ядро",
+    "info": "Железный шар в широкой клёпаной полосе. Свет пробегает по трещине, фитиль оставляет искру. Центр и ведущий край остаются на месте в кадре.",
+    "links": [
+      "plasma-mortar",
+      "plasma-launcher",
+      "thermobaric-obelisk",
+      "cataclysm-cannon"
+    ],
+    "pics": [
+      "media/abilities/shot-bomb/master.png"
+    ],
+    "movies": [
+      "media/scenarios/44 Калёное ядро.gif",
+      "media/abilities/shot-bomb/gifs/preview.gif",
+      "media/abilities/shot-bomb/animations/128/impact.png",
+      "media/abilities/shot-bomb/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-bomb/description.md",
+    "poster": "shots-shot-bomb.png"
+  },
+  {
+    "id": "shot-drain",
+    "group": "shots",
+    "title": "Печать истощения",
+    "info": "Серповидный крюк с узкой полой сердцевиной. Мелкие фрагменты втягиваются с носа к хвосту. Центр и ведущий край остаются на месте в кадре.",
+    "links": [
+      "drain-seal"
+    ],
+    "pics": [
+      "media/abilities/shot-drain/master.png"
+    ],
+    "movies": [
+      "media/scenarios/45 Печать истощения.gif",
+      "media/abilities/shot-drain/gifs/preview.gif",
+      "media/abilities/shot-drain/animations/128/impact.png",
+      "media/abilities/shot-drain/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-drain/description.md",
+    "poster": "shots-shot-drain.png"
+  },
+  {
+    "id": "shot-eclipse",
+    "group": "shots",
+    "title": "Затмение",
+    "info": "Две лиловые жилы огибают чёрный диск с узким золотым серпом. Волны поочерёдно идут сверху и снизу. Отрезок стыкуется сам с собой по горизонтали. Сохранять высоту оси.",
+    "links": [
+      "godslayer"
+    ],
+    "pics": [
+      "media/abilities/shot-eclipse/master.png"
+    ],
+    "movies": [
+      "media/scenarios/46 Затмение.gif",
+      "media/abilities/shot-eclipse/gifs/preview.gif",
+      "media/abilities/shot-eclipse/animations/128/impact.png",
+      "media/abilities/shot-eclipse/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-eclipse/description.md",
+    "poster": "shots-shot-eclipse.png"
+  },
+  {
+    "id": "shot-emerald",
+    "group": "shots",
+    "title": "Малахитовый болт",
+    "info": "Зелёная листовидная грань на коротком древке. Блик проходит по верхней фаске к острию. Центр и ведущий край остаются на месте в кадре.",
+    "links": [
+      "emerald-ballista"
+    ],
+    "pics": [
+      "media/abilities/shot-emerald/master.png"
+    ],
+    "movies": [
+      "media/scenarios/47 Малахитовый болт.gif",
+      "media/abilities/shot-emerald/gifs/preview.gif",
+      "media/abilities/shot-emerald/animations/128/impact.png",
+      "media/abilities/shot-emerald/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-emerald/description.md",
+    "poster": "shots-shot-emerald.png"
+  },
+  {
+    "id": "shot-flame",
+    "group": "shots",
+    "title": "Язык пламени",
+    "info": "Широкая капля огня с белым семенем и раздвоенным рваным хвостом. Языки меняются местами. Центр и ведущий край остаются на месте в кадре.",
+    "links": [
+      "hell-reactor",
+      "chaos-crucible"
+    ],
+    "pics": [
+      "media/abilities/shot-flame/master.png"
+    ],
+    "movies": [
+      "media/scenarios/48 Язык пламени.gif",
+      "media/abilities/shot-flame/gifs/preview.gif",
+      "media/abilities/shot-flame/animations/128/impact.png",
+      "media/abilities/shot-flame/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-flame/description.md",
+    "poster": "shots-shot-flame.png"
+  },
+  {
+    "id": "shot-focus",
+    "group": "shots",
+    "title": "Фокусирующая нить",
+    "info": "Тончайшая белая нить между двумя встречными фиолетовыми линзами. Линзы сужают просвет и отходят. Отрезок стыкуется сам с собой по горизонтали. Сохранять высоту оси.",
+    "links": [
+      "sniper-prism"
+    ],
+    "pics": [
+      "media/abilities/shot-focus/master.png"
+    ],
+    "movies": [
+      "media/scenarios/49 Фокусирующая нить.gif",
+      "media/abilities/shot-focus/gifs/preview.gif",
+      "media/abilities/shot-focus/animations/128/impact.png",
+      "media/abilities/shot-focus/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-focus/description.md",
+    "poster": "shots-shot-focus.png"
+  },
+  {
+    "id": "shot-fork",
+    "group": "shots",
+    "title": "Раздвоенная стрела",
+    "info": "Один стержень оканчивается двумя разведёнными железными зубцами. Между ними виден фон. В полёте сохранять форму. Поворот и перенос задаёт игра.",
+    "links": [
+      "arrow-splitter",
+      "spear-fan"
+    ],
+    "pics": [
+      "media/abilities/shot-fork/master.png"
+    ],
+    "movies": [
+      "media/scenarios/50 Раздвоенная стрела.gif",
+      "media/abilities/shot-fork/gifs/preview.gif",
+      "media/abilities/shot-fork/animations/128/impact.png",
+      "media/abilities/shot-fork/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-fork/description.md",
+    "poster": "shots-shot-fork.png"
+  },
+  {
+    "id": "shot-frost",
+    "group": "shots",
+    "title": "Осколок стазиса",
+    "info": "Асимметричный ледяной клин со ступенчатым сколом. Короткая искра перескакивает по ребру. Центр и ведущий край остаются на месте в кадре.",
+    "links": [
+      "frost-seal",
+      "stasis-seal"
+    ],
+    "pics": [
+      "media/abilities/shot-frost/master.png"
+    ],
+    "movies": [
+      "media/scenarios/51 Осколок стазиса.gif",
+      "media/abilities/shot-frost/gifs/preview.gif",
+      "media/abilities/shot-frost/animations/128/impact.png",
+      "media/abilities/shot-frost/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-frost/description.md",
+    "poster": "shots-shot-frost.png"
+  },
+  {
+    "id": "shot-gear",
+    "group": "shots",
+    "title": "Разжим брони",
+    "info": "Два зубчатых полукольца расходятся с заметным просветом у разлома. Сначала сомкнуть зубья, затем сорвать наружу два медных зубца.",
+    "links": [
+      "armor-shredder"
+    ],
+    "pics": [
+      "media/abilities/shot-gear/master.png"
+    ],
+    "movies": [
+      "media/scenarios/52 Разжим брони.gif",
+      "media/abilities/shot-gear/gifs/preview.gif",
+      "media/abilities/shot-gear/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/shot-gear/description.md",
+    "poster": "shots-shot-gear.png"
+  },
+  {
+    "id": "shot-haste",
+    "group": "shots",
+    "title": "Импульс ускорителя",
+    "info": "Пары коротких золотых шевронов на двух сторонах эллипса. Развести шевроны по касательной, следом погасить медные дуги.",
+    "links": [
+      "pulse-booster",
+      "pulse-relay",
+      "pulse-focus"
+    ],
+    "pics": [
+      "media/abilities/shot-haste/master.png"
+    ],
+    "movies": [
+      "media/scenarios/53 Импульс ускорителя.gif",
+      "media/abilities/shot-haste/gifs/preview.gif",
+      "media/abilities/shot-haste/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/shot-haste/description.md",
+    "poster": "shots-shot-haste.png"
+  },
+  {
+    "id": "shot-heart",
+    "group": "shots",
+    "title": "Огненное сердце",
+    "info": "Два раскалённых полушария в тёмном ребристом обруче. Щель дважды расширяется за цикл. Центр и ведущий край остаются на месте в кадре.",
+    "links": [
+      "heart-of-hell"
+    ],
+    "pics": [
+      "media/abilities/shot-heart/master.png"
+    ],
+    "movies": [
+      "media/scenarios/54 Огненное сердце.gif",
+      "media/abilities/shot-heart/gifs/preview.gif",
+      "media/abilities/shot-heart/animations/128/impact.png",
+      "media/abilities/shot-heart/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-heart/description.md",
+    "poster": "shots-shot-heart.png"
+  },
+  {
+    "id": "shot-ice",
+    "group": "shots",
+    "title": "Волна инея",
+    "info": "Две разорванные дуги по земле с тонкими пиками льда. От центра бежит кромка. Пики вырастают у края и крошатся.",
+    "links": [
+      "cryo-pylon",
+      "cryo-obelisk"
+    ],
+    "pics": [
+      "media/abilities/shot-ice/master.png"
+    ],
+    "movies": [
+      "media/scenarios/55 Волна инея.gif",
+      "media/abilities/shot-ice/gifs/preview.gif",
+      "media/abilities/shot-ice/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/shot-ice/description.md",
+    "poster": "shots-shot-ice.png"
+  },
+  {
+    "id": "shot-jade",
+    "group": "shots",
+    "title": "Нефритовая волна",
+    "info": "Четыре изогнутых кристаллических листа с полым ромбом между каждой парой. Листья раскрываются по диагонали, наружный кант рассыпается инеем.",
+    "links": [
+      "emerald-cryo-pylon"
+    ],
+    "pics": [
+      "media/abilities/shot-jade/master.png"
+    ],
+    "movies": [
+      "media/scenarios/56 Нефритовая волна.gif",
+      "media/abilities/shot-jade/gifs/preview.gif",
+      "media/abilities/shot-jade/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/shot-jade/description.md",
+    "poster": "shots-shot-jade.png"
+  },
+  {
+    "id": "shot-lance",
+    "group": "shots",
+    "title": "Звёздная пика",
+    "info": "Длинное гранёное остриё с прорезью, две крошечные звёздочки вдоль хвоста поочерёдно гаснут. Центр и ведущий край остаются на месте в кадре.",
+    "links": [
+      "star-piercer"
+    ],
+    "pics": [
+      "media/abilities/shot-lance/master.png"
+    ],
+    "movies": [
+      "media/scenarios/57 Звёздная пика.gif",
+      "media/abilities/shot-lance/gifs/preview.gif",
+      "media/abilities/shot-lance/animations/128/impact.png",
+      "media/abilities/shot-lance/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-lance/description.md",
+    "poster": "shots-shot-lance.png"
+  },
+  {
+    "id": "shot-lantern",
+    "group": "shots",
+    "title": "Луч фонаря",
+    "info": "Мягкий янтарный луч с пунктиром в форме квадратных угольков. Свет медленно переходит между угольками. Отрезок стыкуется сам с собой по горизонтали. Сохранять высоту оси.",
+    "links": [
+      "lamp"
+    ],
+    "pics": [
+      "media/abilities/shot-lantern/master.png"
+    ],
+    "movies": [
+      "media/scenarios/58 Луч фонаря.gif",
+      "media/abilities/shot-lantern/gifs/preview.gif",
+      "media/abilities/shot-lantern/animations/128/impact.png",
+      "media/abilities/shot-lantern/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-lantern/description.md",
+    "poster": "shots-shot-lantern.png"
+  },
+  {
+    "id": "shot-needle",
+    "group": "shots",
+    "title": "Закалённая игла",
+    "info": "Очень тонкая серебряная игла с боковой бородкой и бирюзовой обоймой на пятке. В полёте сохранять форму. Поворот и перенос задаёт игра.",
+    "links": [
+      "centipede-needler",
+      "needle-hurricane"
+    ],
+    "pics": [
+      "media/abilities/shot-needle/master.png"
+    ],
+    "movies": [
+      "media/scenarios/59 Закалённая игла.gif",
+      "media/abilities/shot-needle/gifs/preview.gif",
+      "media/abilities/shot-needle/animations/128/impact.png",
+      "media/abilities/shot-needle/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-needle/description.md",
+    "poster": "shots-shot-needle.png"
+  },
+  {
+    "id": "shot-orb",
+    "group": "shots",
+    "title": "Сфера вечности",
+    "info": "Тёмная бусина под двойной орбитой. Ближняя и дальняя дужки меняются толщиной при вращении. Центр и ведущий край остаются на месте в кадре.",
+    "links": [
+      "eternal-orb"
+    ],
+    "pics": [
+      "media/abilities/shot-orb/master.png"
+    ],
+    "movies": [
+      "media/scenarios/60 Сфера вечности.gif",
+      "media/abilities/shot-orb/gifs/preview.gif",
+      "media/abilities/shot-orb/animations/128/impact.png",
+      "media/abilities/shot-orb/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-orb/description.md",
+    "poster": "shots-shot-orb.png"
+  },
+  {
+    "id": "shot-plasma",
+    "group": "shots",
+    "title": "Изумрудная плазма",
+    "info": "Капля под двумя прерывистыми дугами, задний край вытягивается и подбирается к белому ядру. Центр и ведущий край остаются на месте в кадре.",
+    "links": [
+      "emerald-mortar"
+    ],
+    "pics": [
+      "media/abilities/shot-plasma/master.png"
+    ],
+    "movies": [
+      "media/scenarios/61 Изумрудная плазма.gif",
+      "media/abilities/shot-plasma/gifs/preview.gif",
+      "media/abilities/shot-plasma/animations/128/impact.png",
+      "media/abilities/shot-plasma/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-plasma/description.md",
+    "poster": "shots-shot-plasma.png"
+  },
+  {
+    "id": "shot-ray",
+    "group": "shots",
+    "title": "Копьё света",
+    "info": "Прямая бело-золотая ось, по ней скользят попарные шевроны в сторону цели. Отрезок стыкуется сам с собой по горизонтали. Сохранять высоту оси.",
+    "links": [
+      "heaven-s-spear"
+    ],
+    "pics": [
+      "media/abilities/shot-ray/master.png"
+    ],
+    "movies": [
+      "media/scenarios/62 Копьё света.gif",
+      "media/abilities/shot-ray/gifs/preview.gif",
+      "media/abilities/shot-ray/animations/128/impact.png",
+      "media/abilities/shot-ray/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-ray/description.md",
+    "poster": "shots-shot-ray.png"
+  },
+  {
+    "id": "shot-rift",
+    "group": "shots",
+    "title": "Осколок разлома",
+    "info": "Косой чёрный сланцевый клин с оранжевой щелью. Фиолетовый след раздваивается по излому. Центр и ведущий край остаются на месте в кадре.",
+    "links": [
+      "fire-rift"
+    ],
+    "pics": [
+      "media/abilities/shot-rift/master.png"
+    ],
+    "movies": [
+      "media/scenarios/63 Осколок разлома.gif",
+      "media/abilities/shot-rift/gifs/preview.gif",
+      "media/abilities/shot-rift/animations/128/impact.png",
+      "media/abilities/shot-rift/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-rift/description.md",
+    "poster": "shots-shot-rift.png"
+  },
+  {
+    "id": "shot-rune",
+    "group": "shots",
+    "title": "Летящая руна",
+    "info": "Полый косой ромб, засечка у заднего угла. Подсветка переходит с грани на грань. Центр и ведущий край остаются на месте в кадре.",
+    "links": [
+      "rune-obelisk",
+      "seal-obelisk",
+      "rune-monolith"
+    ],
+    "pics": [
+      "media/abilities/shot-rune/master.png"
+    ],
+    "movies": [
+      "media/scenarios/64 Летящая руна.gif",
+      "media/abilities/shot-rune/gifs/preview.gif",
+      "media/abilities/shot-rune/animations/128/impact.png",
+      "media/abilities/shot-rune/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-rune/description.md",
+    "poster": "shots-shot-rune.png"
+  },
+  {
+    "id": "shot-shock",
+    "group": "shots",
+    "title": "Ударный сердечник",
+    "info": "Квадратный боёк с медными плечами. От одной клеммы к другой перебегает поперечная скоба разряда. Центр и ведущий край остаются на месте в кадре.",
+    "links": [
+      "pulse-bastion"
+    ],
+    "pics": [
+      "media/abilities/shot-shock/master.png"
+    ],
+    "movies": [
+      "media/scenarios/65 Ударный сердечник.gif",
+      "media/abilities/shot-shock/gifs/preview.gif",
+      "media/abilities/shot-shock/animations/128/impact.png",
+      "media/abilities/shot-shock/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-shock/description.md",
+    "poster": "shots-shot-shock.png"
+  },
+  {
+    "id": "shot-slug",
+    "group": "shots",
+    "title": "Латунная пуля",
+    "info": "Короткий цилиндр с выпуклым носом, тёмная проточка перед медным пояском. Три зубца огня у среза. В полёте сохранять форму. Поворот и перенос задаёт игра.",
+    "links": [
+      "gatling-totem",
+      "chrome-barrage",
+      "hive-cannon",
+      "outpost-turret"
+    ],
+    "pics": [
+      "media/abilities/shot-slug/master.png"
+    ],
+    "movies": [
+      "media/scenarios/66 Латунная пуля.gif",
+      "media/abilities/shot-slug/gifs/preview.gif",
+      "media/abilities/shot-slug/animations/128/impact.png",
+      "media/abilities/shot-slug/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-slug/description.md",
+    "poster": "shots-shot-slug.png"
+  },
+  {
+    "id": "shot-spear",
+    "group": "shots",
+    "title": "Осадное копьё",
+    "info": "Тяжёлая стальная стрела с четырёхгранной головой и парой обратных крюков на толстой втулке. В полёте сохранять форму. Поворот и перенос задаёт игра.",
+    "links": [
+      "titan-siege-spear"
+    ],
+    "pics": [
+      "media/abilities/shot-spear/master.png"
+    ],
+    "movies": [
+      "media/scenarios/67 Осадное копьё.gif",
+      "media/abilities/shot-spear/gifs/preview.gif",
+      "media/abilities/shot-spear/animations/128/impact.png",
+      "media/abilities/shot-spear/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-spear/description.md",
+    "poster": "shots-shot-spear.png"
+  },
+  {
+    "id": "shot-split",
+    "group": "shots",
+    "title": "Расщеплённый луч",
+    "info": "Две световые жилы расходятся и снова сходятся в ромб. В просвете проходит бирюзовый отблеск. Отрезок стыкуется сам с собой по горизонтали. Сохранять высоту оси.",
+    "links": [
+      "splitting-prism",
+      "choir-of-light"
+    ],
+    "pics": [
+      "media/abilities/shot-split/master.png"
+    ],
+    "movies": [
+      "media/scenarios/68 Расщеплённый луч.gif",
+      "media/abilities/shot-split/gifs/preview.gif",
+      "media/abilities/shot-split/animations/128/impact.png",
+      "media/abilities/shot-split/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-split/description.md",
+    "poster": "shots-shot-split.png"
+  },
+  {
+    "id": "shot-sun",
+    "group": "shots",
+    "title": "Солнечная связка",
+    "info": "Золотая нить с широкой центральной ромбической линзой и двумя малыми. Блик движется вдоль граней. Отрезок стыкуется сам с собой по горизонтали. Сохранять высоту оси.",
+    "links": [
+      "solar-spire",
+      "solar-prism",
+      "corona-beam",
+      "throne-of-light",
+      "apotheosis"
+    ],
+    "pics": [
+      "media/abilities/shot-sun/master.png"
+    ],
+    "movies": [
+      "media/scenarios/69 Солнечная связка.gif",
+      "media/abilities/shot-sun/gifs/preview.gif",
+      "media/abilities/shot-sun/animations/128/impact.png",
+      "media/abilities/shot-sun/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-sun/description.md",
+    "poster": "shots-shot-sun.png"
+  },
+  {
+    "id": "shot-twin",
+    "group": "shots",
+    "title": "Парный заряд",
+    "info": "Две небольшие капсулы со смещением по диагонали. На ведущей и ведомой по очереди горит запал. Центр и ведущий край остаются на месте в кадре.",
+    "links": [
+      "rift-bomber"
+    ],
+    "pics": [
+      "media/abilities/shot-twin/master.png"
+    ],
+    "movies": [
+      "media/scenarios/70 Парный заряд.gif",
+      "media/abilities/shot-twin/gifs/preview.gif",
+      "media/abilities/shot-twin/animations/128/impact.png",
+      "media/abilities/shot-twin/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-twin/description.md",
+    "poster": "shots-shot-twin.png"
+  },
+  {
+    "id": "shot-venom",
+    "group": "shots",
+    "title": "Ядовитое жало",
+    "info": "Изогнутое чёрное жало с зелёной колбой и висячей каплей. Капля меняет длину у кончика. Центр и ведущий край остаются на месте в кадре.",
+    "links": [
+      "venom-swarm"
+    ],
+    "pics": [
+      "media/abilities/shot-venom/master.png"
+    ],
+    "movies": [
+      "media/scenarios/71 Ядовитое жало.gif",
+      "media/abilities/shot-venom/gifs/preview.gif",
+      "media/abilities/shot-venom/animations/128/impact.png",
+      "media/abilities/shot-venom/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-venom/description.md",
+    "poster": "shots-shot-venom.png"
+  },
+  {
+    "id": "shot-volley",
+    "group": "shots",
+    "title": "Кассета мортиры",
+    "info": "Три угловатых запала в шахматном порядке, один впереди. Короткие хвосты пульсируют волной. Центр и ведущий край остаются на месте в кадре.",
+    "links": [
+      "plasma-carpet"
+    ],
+    "pics": [
+      "media/abilities/shot-volley/master.png"
+    ],
+    "movies": [
+      "media/scenarios/72 Кассета мортиры.gif",
+      "media/abilities/shot-volley/gifs/preview.gif",
+      "media/abilities/shot-volley/animations/128/impact.png",
+      "media/abilities/shot-volley/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/shot-volley/description.md",
+    "poster": "shots-shot-volley.png"
+  },
+  {
+    "id": "signal-fire",
+    "group": "abilities",
+    "title": "Сигнальный огонь",
+    "info": "В окне узкий высокий огонь с двумя языками, поочерёдно отрывается одна искра. После выключения уменьшить языки к фитилю. Свет на окружении оставляет игра.",
+    "links": [
+      "signal-corner"
+    ],
+    "pics": [
+      "media/abilities/signal-fire/master.png"
+    ],
+    "movies": [
+      "media/scenarios/22 Сигнальный огонь.gif",
+      "media/abilities/signal-fire/gifs/preview.gif",
+      "media/abilities/signal-fire/animations/128/expire.png",
+      "media/abilities/signal-fire/animations/128/persistent.png"
+    ],
+    "doc": "media/abilities/signal-fire/description.md",
+    "poster": "abilities-signal-fire.png"
+  },
+  {
+    "id": "sky-strike",
+    "group": "abilities",
+    "title": "Небесный разряд",
+    "info": "В зазоре раздвоенная молния из двух жил разной толщины. Узлы смещаются навстречу при неподвижных концах. У цели светлый крестообразный разряд прерывается в центре.",
+    "links": [
+      "thunder-tower"
+    ],
+    "pics": [
+      "media/abilities/sky-strike/master.png"
+    ],
+    "movies": [
+      "media/scenarios/23 Небесный разряд.gif",
+      "media/abilities/sky-strike/gifs/preview.gif",
+      "media/abilities/sky-strike/animations/128/impact.png",
+      "media/abilities/sky-strike/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/sky-strike/description.md",
+    "poster": "abilities-sky-strike.png"
+  },
+  {
+    "id": "splash",
+    "group": "effects",
+    "title": "Удар по площади",
+    "info": "Поднять у основания два уступа земли и три угловатых куска породы. Вал разорван со стороны камеры, крошка оседает на дальнем краю.",
+    "links": [],
+    "pics": [
+      "media/abilities/splash/master.png"
+    ],
+    "movies": [
+      "media/scenarios/39 Удар по площади.gif",
+      "media/abilities/splash/gifs/preview.gif",
+      "media/abilities/splash/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/splash/description.md",
+    "poster": "effects-splash.png"
+  },
+  {
+    "id": "stun",
+    "group": "effects",
+    "title": "Оглушение",
+    "info": "Две неравные четырёхлучевые звёздочки меняются местами по плоскому овалу, задняя тусклее. При снятии обе падают за плечи.",
+    "links": [],
+    "pics": [
+      "media/abilities/stun/master.png"
+    ],
+    "movies": [
+      "media/scenarios/40 Оглушение.gif",
+      "media/abilities/stun/gifs/preview.gif",
+      "media/abilities/stun/animations/128/expire.png",
+      "media/abilities/stun/animations/128/persistent.png"
+    ],
+    "doc": "media/abilities/stun/description.md",
+    "poster": "effects-stun.png"
+  },
+  {
+    "id": "triple-breath",
+    "group": "abilities",
+    "title": "Тройное дыхание",
+    "info": "По одному языку из каждой пасти в направлении своей цели. На огненном клине три зубца перетекают друг в друга. Жар оседает у цели короткой волной с тёмной сердцевиной.",
+    "links": [
+      "threefold-drake"
+    ],
+    "pics": [
+      "media/abilities/triple-breath/master.png"
+    ],
+    "movies": [
+      "media/scenarios/13 Тройное дыхание.gif",
+      "media/abilities/triple-breath/gifs/preview.gif",
+      "media/abilities/triple-breath/animations/128/impact.png",
+      "media/abilities/triple-breath/animations/128/projectile.png"
+    ],
+    "doc": "media/abilities/triple-breath/description.md",
+    "poster": "abilities-triple-breath.png"
+  },
+  {
+    "id": "tusk-ram",
+    "group": "abilities",
+    "title": "Клыковый таран",
+    "info": "На линии подброса два восходящих штриха с тупым основанием и бивневой кромкой, в разрыве ком земли. Раскрыть дуги вверх, затем дать крошке осыпаться.",
+    "links": [
+      "iron-boar"
+    ],
+    "pics": [
+      "media/abilities/tusk-ram/master.png"
+    ],
+    "movies": [
+      "media/scenarios/14 Клыковый таран.gif",
+      "media/abilities/tusk-ram/gifs/preview.gif",
+      "media/abilities/tusk-ram/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/tusk-ram/description.md",
+    "poster": "abilities-tusk-ram.png"
+  },
+  {
+    "id": "volley",
+    "group": "effects",
+    "title": "Осадный залп",
+    "info": "Три косых полосы сходятся сверху. Последовательно поднять три группы камней, сначала дальнюю. В конце оседает пыль, центр свободен.",
+    "links": [],
+    "pics": [
+      "media/abilities/volley/master.png"
+    ],
+    "movies": [
+      "media/scenarios/41 Осадный залп.gif",
+      "media/abilities/volley/gifs/preview.gif",
+      "media/abilities/volley/animations/128/impact.png"
+    ],
+    "doc": "media/abilities/volley/description.md",
+    "poster": "effects-volley.png"
+  },
+  {
+    "id": "ward-bell",
+    "group": "abilities",
+    "title": "Обережный звон",
+    "info": "От языка колокола идёт низкая волна. Над защищённым союзником проявляются три ребра тонкого купола. Блик проходит по одному ребру за раз. На снятии свести рёбра к ногам.",
+    "links": [
+      "ward-belfry"
+    ],
+    "pics": [
+      "media/abilities/ward-bell/master.png"
+    ],
+    "movies": [
+      "media/scenarios/24 Обережный звон.gif",
+      "media/abilities/ward-bell/gifs/preview.gif",
+      "media/abilities/ward-bell/animations/128/expire.png",
+      "media/abilities/ward-bell/animations/128/impact.png",
+      "media/abilities/ward-bell/animations/128/persistent.png"
+    ],
+    "doc": "media/abilities/ward-bell/description.md",
+    "poster": "abilities-ward-bell.png"
+  },
+  {
+    "id": "armor",
+    "group": "auras",
+    "title": "Стойкость",
+    "info": "Три скреплённые железные чешуйки в каждой из двух дуг. Медный блик перескакивает между крайними заклёпками. При снятии разомкнуть хомут.",
+    "links": [],
+    "pics": [
+      "media/auras/armor/master.png"
+    ],
+    "movies": [
+      "media/auras/armor/gifs/preview.gif",
+      "media/auras/armor/animations/128/expire.png",
+      "media/auras/armor/animations/128/persistent.png"
+    ],
+    "doc": "media/auras/armor/description.md"
+  },
+  {
+    "id": "barrier",
+    "group": "auras",
+    "title": "Фазовая защита",
+    "info": "Сдвоенные плоские дуги с чередующимися короткими и длинными штрихами. Просветы проходят навстречу. В финале внутреннее кольцо складывается.",
+    "links": [],
+    "pics": [
+      "media/auras/barrier/master.png"
+    ],
+    "movies": [
+      "media/auras/barrier/gifs/preview.gif",
+      "media/auras/barrier/animations/128/expire.png",
+      "media/auras/barrier/animations/128/persistent.png"
+    ],
+    "doc": "media/auras/barrier/description.md"
+  },
+  {
+    "id": "expose",
+    "group": "auras",
+    "title": "Поле уязвимости",
+    "info": "Разорванная броневая лента с двумя сколами. Заклёпки по бокам расходятся от трещины на один шаг и возвращаются. Сначала гаснут зубья.",
+    "links": [],
+    "pics": [
+      "media/auras/expose/master.png"
+    ],
+    "movies": [
+      "media/auras/expose/gifs/preview.gif",
+      "media/auras/expose/animations/128/expire.png",
+      "media/auras/expose/animations/128/persistent.png"
+    ],
+    "doc": "media/auras/expose/description.md"
+  },
+  {
+    "id": "guard",
+    "group": "auras",
+    "title": "Щит носителя",
+    "info": "Три широких щитка с плоской вершиной и нижним остриём. На них последовательно вспыхивают ромбы. При потере защиты щитки раскалываются из середины.",
+    "links": [],
+    "pics": [
+      "media/auras/guard/master.png"
+    ],
+    "movies": [
+      "media/auras/guard/gifs/preview.gif",
+      "media/auras/guard/animations/128/expire.png",
+      "media/auras/guard/animations/128/persistent.png"
+    ],
+    "doc": "media/auras/guard/description.md"
+  },
+  {
+    "id": "haste",
+    "group": "auras",
+    "title": "Ускорение башен",
+    "info": "Плоская золотая передача с двумя парами стрелок, идущих по касательной. На каждом шаге темнеет прошедшая пара, в конце распадаются дуги.",
+    "links": [],
+    "pics": [
+      "media/auras/haste/master.png"
+    ],
+    "movies": [
+      "media/auras/haste/gifs/preview.gif",
+      "media/auras/haste/animations/128/expire.png",
+      "media/auras/haste/animations/128/persistent.png"
+    ],
+    "doc": "media/auras/haste/description.md"
+  },
+  {
+    "id": "jam",
+    "group": "auras",
+    "title": "Подавление",
+    "info": "Угловатый обрыв провода по обе стороны от центра. Ломаная волна доходит до разрыва и возвращается, концы тускнеют по очереди.",
+    "links": [],
+    "pics": [
+      "media/auras/jam/master.png"
+    ],
+    "movies": [
+      "media/auras/jam/gifs/preview.gif",
+      "media/auras/jam/animations/128/expire.png",
+      "media/auras/jam/animations/128/persistent.png"
+    ],
+    "doc": "media/auras/jam/description.md"
+  },
+  {
+    "id": "regen",
+    "group": "auras",
+    "title": "Восстановление сил",
+    "info": "Четыре плетёных узла и две пары листьев. Поднять один лист, затем соседний. Узлы держат контур. В финале рисунок сворачивается к ближней дуге.",
+    "links": [],
+    "pics": [
+      "media/auras/regen/master.png"
+    ],
+    "movies": [
+      "media/auras/regen/gifs/preview.gif",
+      "media/auras/regen/animations/128/expire.png",
+      "media/auras/regen/animations/128/persistent.png"
+    ],
+    "doc": "media/auras/regen/description.md"
+  },
+  {
+    "id": "rush",
+    "group": "auras",
+    "title": "Рывок",
+    "info": "Две встречные группы крылатых засечек под опорой. Передние риски длиннее, задние укорачиваются и пропадают. После остановки след сразу сходит.",
+    "links": [],
+    "pics": [
+      "media/auras/rush/master.png"
+    ],
+    "movies": [
+      "media/auras/rush/gifs/preview.gif",
+      "media/auras/rush/animations/128/expire.png",
+      "media/auras/rush/animations/128/persistent.png"
+    ],
+    "doc": "media/auras/rush/description.md"
+  },
+  {
+    "id": "slow",
+    "group": "auras",
+    "title": "Поле холода",
+    "info": "Два прерывистых ряда инея, по три ледяных зубца с каждой стороны. Тонкий блик бежит к центру. При снятии зубцы оседают.",
+    "links": [],
+    "pics": [
+      "media/auras/slow/master.png"
+    ],
+    "movies": [
+      "media/auras/slow/gifs/preview.gif",
+      "media/auras/slow/animations/128/expire.png",
+      "media/auras/slow/animations/128/persistent.png"
+    ],
+    "doc": "media/auras/slow/description.md"
+  },
+  {
+    "id": "arrow-rain",
+    "group": "icons",
+    "title": "Ливень стрел",
+    "info": "",
+    "links": [
+      "archer-tower"
+    ],
+    "pics": [
+      "media/icons/abilities/arrow-rain/icon.svg"
+    ],
+    "movies": [],
+    "doc": "media/icons/abilities/arrow-rain/description.md"
+  },
+  {
+    "id": "axe-sweep",
+    "group": "icons",
+    "title": "Размашистый удар",
+    "info": "",
+    "links": [
+      "forge-bogatyr"
+    ],
+    "pics": [
+      "media/icons/abilities/axe-sweep/icon.svg"
+    ],
+    "movies": [],
+    "doc": "media/icons/abilities/axe-sweep/description.md"
+  },
+  {
+    "id": "chain-arc",
+    "group": "icons",
+    "title": "Цепной разряд",
+    "info": "",
+    "links": [
+      "circuit-volkhv"
+    ],
+    "pics": [
+      "media/icons/abilities/chain-arc/icon.svg"
+    ],
+    "movies": [],
+    "doc": "media/icons/abilities/chain-arc/description.md"
+  },
+  {
+    "id": "coal-bed",
+    "group": "icons",
+    "title": "Угольное поле",
+    "info": "",
+    "links": [
+      "fire-shrine"
+    ],
+    "pics": [
+      "media/icons/abilities/coal-bed/icon.svg"
+    ],
+    "movies": [],
+    "doc": "media/icons/abilities/coal-bed/description.md"
+  },
+  {
+    "id": "deep-freeze",
+    "group": "icons",
+    "title": "Глубокая заморозка",
+    "info": "",
+    "links": [
+      "frost-obelisk"
+    ],
+    "pics": [
+      "media/icons/abilities/deep-freeze/icon.svg"
+    ],
+    "movies": [],
+    "doc": "media/icons/abilities/deep-freeze/description.md"
+  },
+  {
+    "id": "ember-return",
+    "group": "icons",
+    "title": "Возрождение из искры",
+    "info": "",
+    "links": [
+      "firebird"
+    ],
+    "pics": [
+      "media/icons/abilities/ember-return/icon.svg"
+    ],
+    "movies": [],
+    "doc": "media/icons/abilities/ember-return/description.md"
+  },
+  {
+    "id": "frost-fang",
+    "group": "icons",
+    "title": "Ледяной клык",
+    "info": "",
+    "links": [
+      "cyber-wolf"
+    ],
+    "pics": [
+      "media/icons/abilities/frost-fang/icon.svg"
+    ],
+    "movies": [],
+    "doc": "media/icons/abilities/frost-fang/description.md"
+  },
+  {
+    "id": "heart-pulse",
+    "group": "icons",
+    "title": "Пульс детинца",
+    "info": "",
+    "links": [
+      "energy-kremlin"
+    ],
+    "pics": [
+      "media/icons/abilities/heart-pulse/icon.svg"
+    ],
+    "movies": [],
+    "doc": "media/icons/abilities/heart-pulse/description.md"
+  },
+  {
+    "id": "hunters-eye",
+    "group": "icons",
+    "title": "Око охотника",
+    "info": "",
+    "links": [
+      "veil-lynx"
+    ],
+    "pics": [
+      "media/icons/abilities/hunters-eye/icon.svg"
+    ],
+    "movies": [],
+    "doc": "media/icons/abilities/hunters-eye/description.md"
+  },
+  {
+    "id": "iron-brace",
+    "group": "icons",
+    "title": "Железная стяжка",
+    "info": "",
+    "links": [
+      "wall"
+    ],
+    "pics": [
+      "media/icons/abilities/iron-brace/icon.svg"
+    ],
+    "movies": [],
+    "doc": "media/icons/abilities/iron-brace/description.md"
+  },
+  {
+    "id": "iron-hide",
+    "group": "icons",
+    "title": "Бронешкура",
+    "info": "",
+    "links": [
+      "cyber-bear"
+    ],
+    "pics": [
+      "media/icons/abilities/iron-hide/icon.svg"
+    ],
+    "movies": [],
+    "doc": "media/icons/abilities/iron-hide/description.md"
+  },
+  {
+    "id": "living-knot",
+    "group": "icons",
+    "title": "Узел жизни",
+    "info": "",
+    "links": [
+      "circuit-volkhv"
+    ],
+    "pics": [
+      "media/icons/abilities/living-knot/icon.svg"
+    ],
+    "movies": [],
+    "doc": "media/icons/abilities/living-knot/description.md"
+  },
+  {
+    "id": "lockdown",
+    "group": "icons",
+    "title": "Запор ворот",
+    "info": "",
+    "links": [
+      "gate"
+    ],
+    "pics": [
+      "media/icons/abilities/lockdown/icon.svg"
+    ],
+    "movies": [],
+    "doc": "media/icons/abilities/lockdown/description.md"
+  },
+  {
+    "id": "mist-veil",
+    "group": "icons",
+    "title": "Покров морока",
+    "info": "",
+    "links": [
+      "veil-lynx"
+    ],
+    "pics": [
+      "media/icons/abilities/mist-veil/icon.svg"
+    ],
+    "movies": [],
+    "doc": "media/icons/abilities/mist-veil/description.md"
+  },
+  {
+    "id": "pack-call",
+    "group": "icons",
+    "title": "Зов стаи",
+    "info": "",
+    "links": [
+      "cyber-wolf"
+    ],
+    "pics": [
+      "media/icons/abilities/pack-call/icon.svg"
+    ],
+    "movies": [],
+    "doc": "media/icons/abilities/pack-call/description.md"
+  },
+  {
+    "id": "paw-quake",
+    "group": "icons",
+    "title": "Медвежий удар",
+    "info": "",
+    "links": [
+      "cyber-bear"
+    ],
+    "pics": [
+      "media/icons/abilities/paw-quake/icon.svg"
+    ],
+    "movies": [],
+    "doc": "media/icons/abilities/paw-quake/description.md"
+  },
+  {
+    "id": "piercing-bolt",
+    "group": "icons",
+    "title": "Бронебойный болт",
+    "info": "",
+    "links": [
+      "ballista"
+    ],
+    "pics": [
+      "media/icons/abilities/piercing-bolt/icon.svg"
+    ],
+    "movies": [],
+    "doc": "media/icons/abilities/piercing-bolt/description.md"
+  },
+  {
+    "id": "root-snare",
+    "group": "icons",
+    "title": "Корневой захват",
+    "info": "",
+    "links": [
+      "root-leshy"
+    ],
+    "pics": [
+      "media/icons/abilities/root-snare/icon.svg"
+    ],
+    "movies": [],
+    "doc": "media/icons/abilities/root-snare/description.md"
+  },
+  {
+    "id": "shield-wall",
+    "group": "icons",
+    "title": "Стена щитов",
+    "info": "",
+    "links": [
+      "druzhinnik"
+    ],
+    "pics": [
+      "media/icons/abilities/shield-wall/icon.svg"
+    ],
+    "movies": [],
+    "doc": "media/icons/abilities/shield-wall/description.md"
+  },
+  {
+    "id": "signal-fire",
+    "group": "icons",
+    "title": "Сигнальный огонь",
+    "info": "",
+    "links": [
+      "signal-corner"
+    ],
+    "pics": [
+      "media/icons/abilities/signal-fire/icon.svg"
+    ],
+    "movies": [],
+    "doc": "media/icons/abilities/signal-fire/description.md"
+  },
+  {
+    "id": "sky-strike",
+    "group": "icons",
+    "title": "Небесный разряд",
+    "info": "",
+    "links": [
+      "thunder-tower"
+    ],
+    "pics": [
+      "media/icons/abilities/sky-strike/icon.svg"
+    ],
+    "movies": [],
+    "doc": "media/icons/abilities/sky-strike/description.md"
+  },
+  {
+    "id": "triple-breath",
+    "group": "icons",
+    "title": "Тройное дыхание",
+    "info": "",
+    "links": [
+      "threefold-drake"
+    ],
+    "pics": [
+      "media/icons/abilities/triple-breath/icon.svg"
+    ],
+    "movies": [],
+    "doc": "media/icons/abilities/triple-breath/description.md"
+  },
+  {
+    "id": "tusk-ram",
+    "group": "icons",
+    "title": "Клыковый таран",
+    "info": "",
+    "links": [
+      "iron-boar"
+    ],
+    "pics": [
+      "media/icons/abilities/tusk-ram/icon.svg"
+    ],
+    "movies": [],
+    "doc": "media/icons/abilities/tusk-ram/description.md"
+  },
+  {
+    "id": "ward-bell",
+    "group": "icons",
+    "title": "Обережный звон",
+    "info": "",
+    "links": [
+      "ward-belfry"
+    ],
+    "pics": [
+      "media/icons/abilities/ward-bell/icon.svg"
+    ],
+    "movies": [],
+    "doc": "media/icons/abilities/ward-bell/description.md"
+  },
+  {
+    "id": "black-water",
+    "group": "textures",
+    "title": "Чёрная вода",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/black-water/scene/base.png",
+      "media/textures/black-water/scene/deep.png",
+      "media/textures/black-water/scene/shear.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/black-water/description.md"
+  },
+  {
+    "id": "bridge-deck",
+    "group": "textures",
+    "title": "Мостовой настил",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/bridge-deck/scene/entry.png",
+      "media/textures/bridge-deck/scene/exit.png",
+      "media/textures/bridge-deck/scene/span.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/bridge-deck/description.md"
+  },
+  {
+    "id": "cliff-face",
+    "group": "textures",
+    "title": "Скол скалы",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/cliff-face/cliff-face-baseColor-shelf.png",
+      "media/textures/cliff-face/cliff-face-baseColor-vein.png",
+      "media/textures/cliff-face/cliff-face-baseColor.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/cliff-face/description.md"
+  },
+  {
+    "id": "copper-channel",
+    "group": "textures",
+    "title": "Медная дорожка",
+    "info": "",
+    "links": [
+      "energy-kremlin"
+    ],
+    "pics": [
+      "media/textures/copper-channel/copper-channel-baseColor.png",
+      "media/textures/copper-channel/copper-channel-emissive.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/copper-channel/description.md"
+  },
+  {
+    "id": "core-paving",
+    "group": "textures",
+    "title": "Кладка ядра",
+    "info": "",
+    "links": [
+      "crystal-core"
+    ],
+    "pics": [
+      "media/textures/core-paving/master.png",
+      "media/textures/core-paving/master.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/core-paving/description.md"
+  },
+  {
+    "id": "court-ring",
+    "group": "textures",
+    "title": "Круговая кладка Детинца",
+    "info": "",
+    "links": [
+      "energy-kremlin"
+    ],
+    "pics": [
+      "media/textures/court-ring/court-ring-baseColor.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/court-ring/description.md"
+  },
+  {
+    "id": "crystal-bed",
+    "group": "textures",
+    "title": "Цоколь кристаллов",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/crystal-bed/crystal-bed-baseColor.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/crystal-bed/description.md"
+  },
+  {
+    "id": "fallen-leaves",
+    "group": "textures",
+    "title": "Сухие листья",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/fallen-leaves/scene/base.png",
+      "media/textures/fallen-leaves/scene/drift.png",
+      "media/textures/fallen-leaves/scene/pair.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/fallen-leaves/description.md"
+  },
+  {
+    "id": "field-edge",
+    "group": "textures",
+    "title": "Граница игрового поля",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/field-edge/scene/base.png",
+      "media/textures/field-edge/scene/inner.png",
+      "media/textures/field-edge/scene/outer.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/field-edge/description.md"
+  },
+  {
+    "id": "field-grass",
+    "group": "textures",
+    "title": "Луговая трава",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/field-grass/scene/base.png",
+      "media/textures/field-grass/scene/clover.png",
+      "media/textures/field-grass/scene/dry.png",
+      "media/textures/field-grass/scene/soft.png",
+      "media/textures/field-grass/scene/sweep.png",
+      "media/textures/field-grass/scene/thin.png",
+      "media/textures/field-grass/scene/worn.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/field-grass/description.md"
+  },
+  {
+    "id": "forest-ground",
+    "group": "textures",
+    "title": "Лесной грунт",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/forest-ground/scene/base.png",
+      "media/textures/forest-ground/scene/chips.png",
+      "media/textures/forest-ground/scene/clay.png",
+      "media/textures/forest-ground/scene/crumbs.png",
+      "media/textures/forest-ground/scene/packed.png",
+      "media/textures/forest-ground/scene/roots.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/forest-ground/description.md"
+  },
+  {
+    "id": "forest-moss",
+    "group": "textures",
+    "title": "Лесной мох",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/forest-moss/scene/base.png",
+      "media/textures/forest-moss/scene/carpet.png",
+      "media/textures/forest-moss/scene/channel.png",
+      "media/textures/forest-moss/scene/tips.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/forest-moss/description.md"
+  },
+  {
+    "id": "granite-top",
+    "group": "textures",
+    "title": "Верх гранитной гряды",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/granite-top/granite-top-baseColor-shelf.png",
+      "media/textures/granite-top/granite-top-baseColor-vein.png",
+      "media/textures/granite-top/granite-top-baseColor.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/granite-top/description.md"
+  },
+  {
+    "id": "grass-edge",
+    "group": "textures",
+    "title": "Трава → грунт",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/grass-edge/scene/base.png",
+      "media/textures/grass-edge/scene/fork.png",
+      "media/textures/grass-edge/scene/inner.png",
+      "media/textures/grass-edge/scene/outer.png",
+      "media/textures/grass-edge/scene/porous.png",
+      "media/textures/grass-edge/scene/sparse.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/grass-edge/description.md"
+  },
+  {
+    "id": "ground-scatter",
+    "group": "textures",
+    "title": "Мелочи на земле",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/ground-scatter/scene/bark.png",
+      "media/textures/ground-scatter/scene/cone.png",
+      "media/textures/ground-scatter/scene/patina.png",
+      "media/textures/ground-scatter/scene/pebbles.png",
+      "media/textures/ground-scatter/scene/pit.png",
+      "media/textures/ground-scatter/scene/shavings.png",
+      "media/textures/ground-scatter/scene/silt.png",
+      "media/textures/ground-scatter/scene/slag.png",
+      "media/textures/ground-scatter/scene/sorrel.png",
+      "media/textures/ground-scatter/scene/twig.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/ground-scatter/description.md"
+  },
+  {
+    "id": "hammered-iron",
+    "group": "textures",
+    "title": "Кованое железо",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/hammered-iron/hammered-iron-baseColor.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/hammered-iron/description.md"
+  },
+  {
+    "id": "log-wall",
+    "group": "textures",
+    "title": "Дубовый сруб",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/log-wall/scene/base.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/log-wall/description.md"
+  },
+  {
+    "id": "meadow-tuft",
+    "group": "textures",
+    "title": "Пучки травы",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/meadow-tuft/scene/base.png",
+      "media/textures/meadow-tuft/scene/flowers.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/meadow-tuft/description.md"
+  },
+  {
+    "id": "moss-edge",
+    "group": "textures",
+    "title": "Мох → камень",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/moss-edge/moss-edge-mask.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/moss-edge/description.md"
+  },
+  {
+    "id": "oak-planks",
+    "group": "textures",
+    "title": "Тёсаный настил",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/oak-planks/oak-planks-baseColor.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/oak-planks/description.md"
+  },
+  {
+    "id": "pine-litter",
+    "group": "textures",
+    "title": "Хвойная подстилка",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/pine-litter/scene/base.png",
+      "media/textures/pine-litter/scene/bank.png",
+      "media/textures/pine-litter/scene/fan.png",
+      "media/textures/pine-litter/scene/sparse.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/pine-litter/description.md"
+  },
+  {
+    "id": "road-edge",
+    "group": "textures",
+    "title": "Мостовая → грунт",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/road-edge/scene/base.png",
+      "media/textures/road-edge/scene/inner.png",
+      "media/textures/road-edge/scene/outer.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/road-edge/description.md"
+  },
+  {
+    "id": "roof-shingles",
+    "group": "textures",
+    "title": "Деревянная кровля",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/roof-shingles/roof-shingles-baseColor.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/roof-shingles/description.md"
+  },
+  {
+    "id": "ruin-floor",
+    "group": "textures",
+    "title": "След разрушенной башни",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/ruin-floor/ruin-floor-baseColor.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/ruin-floor/description.md"
+  },
+  {
+    "id": "scorched-paving",
+    "group": "textures",
+    "title": "Обожжённая мостовая",
+    "info": "",
+    "links": [
+      "ruined-pass"
+    ],
+    "pics": [
+      "media/textures/scorched-paving/master.png",
+      "media/textures/scorched-paving/master.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/scorched-paving/description.md"
+  },
+  {
+    "id": "slag-crust",
+    "group": "textures",
+    "title": "Застывший шлак",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/slag-crust/scene/base.png",
+      "media/textures/slag-crust/scene/shift.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/slag-crust/description.md"
+  },
+  {
+    "id": "split-stone",
+    "group": "textures",
+    "title": "Трещина в камне",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/split-stone/scene/base.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/split-stone/description.md"
+  },
+  {
+    "id": "stone-chips",
+    "group": "textures",
+    "title": "Россыпь сколов",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/stone-chips/scene/base.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/stone-chips/description.md"
+  },
+  {
+    "id": "stone-road",
+    "group": "textures",
+    "title": "Каменная мостовая",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/stone-road/scene/base.png",
+      "media/textures/stone-road/scene/chipped.png",
+      "media/textures/stone-road/scene/dust.png",
+      "media/textures/stone-road/scene/polished.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/stone-road/description.md"
+  },
+  {
+    "id": "tower-pad",
+    "group": "textures",
+    "title": "Основание башни",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/tower-pad/tower-pad-baseColor.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/tower-pad/description.md"
+  },
+  {
+    "id": "wall-cap",
+    "group": "textures",
+    "title": "Накрывные плиты",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/wall-cap/wall-cap-baseColor-middle.png",
+      "media/textures/wall-cap/wall-cap-baseColor-nick.png",
+      "media/textures/wall-cap/wall-cap-baseColor.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/wall-cap/description.md"
+  },
+  {
+    "id": "wall-stone",
+    "group": "textures",
+    "title": "Кладка стены",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/wall-stone/wall-stone-baseColor-joint.png",
+      "media/textures/wall-stone/wall-stone-baseColor-wear.png",
+      "media/textures/wall-stone/wall-stone-baseColor.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/wall-stone/description.md"
+  },
+  {
+    "id": "water-edge",
+    "group": "textures",
+    "title": "Берег воды",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/water-edge/scene/base.png",
+      "media/textures/water-edge/scene/inner.png",
+      "media/textures/water-edge/scene/outer.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/water-edge/description.md"
+  },
+  {
+    "id": "water-ripple",
+    "group": "textures",
+    "title": "Блики воды",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/water-ripple/scene/flow.png",
+      "media/textures/water-ripple/scene/rings.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/water-ripple/description.md"
+  },
+  {
+    "id": "water-scatter",
+    "group": "textures",
+    "title": "Мелочи на воде",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/water-scatter/scene/duckweed.png",
+      "media/textures/water-scatter/scene/leaf.png",
+      "media/textures/water-scatter/scene/pollen.png",
+      "media/textures/water-scatter/scene/reed.png",
+      "media/textures/water-scatter/scene/shallows.png",
+      "media/textures/water-scatter/scene/snag.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/water-scatter/description.md"
+  },
+  {
+    "id": "wet-mud",
+    "group": "textures",
+    "title": "Вязкая грязь",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/textures/wet-mud/scene/base.png",
+      "media/textures/wet-mud/scene/damp-1.png",
+      "media/textures/wet-mud/scene/damp-2.png",
+      "media/textures/wet-mud/scene/damp-3.png",
+      "media/textures/wet-mud/scene/damp.png",
+      "media/textures/wet-mud/scene/edge.png",
+      "media/textures/wet-mud/scene/pool.png"
+    ],
+    "movies": [],
+    "doc": "media/textures/wet-mud/description.md"
+  },
+  {
+    "id": "combat",
+    "group": "effects",
+    "title": "Боевые эффекты",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/effects/field.png",
+      "media/effects/sheet.png"
+    ],
+    "movies": [
+      "media/effects/gifs/motion.gif"
+    ],
+    "doc": "media/effects/readme.md"
+  }
+]

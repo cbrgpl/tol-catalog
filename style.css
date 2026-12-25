@@ -1,0 +1,69 @@
+:root{color-scheme:dark;--line:#2c3944;--mint:#76e0bf;--gold:#ffd182;background:#10161c;color:#f2f4f3;font:16px/1.45 system-ui,sans-serif}
+*{box-sizing:border-box}
+body,h1,h2{margin:0}
+button,input,select,a{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-decoration:none}
+button,select,input,footer a{border-radius:7px;min-height:44px;padding:9px 13px}
+button:hover,footer a:hover,nav a:hover{color:var(--mint);background:#202e37}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+header,nav,main,#top,#controls,footer{display:flex;align-items:center;gap:16px}
+header{border-bottom:1px solid var(--line);padding:0 4vw;background:#141d25}
+strong{color:var(--gold);font-size:19px;letter-spacing:-.4px}
+nav{margin-left:4vw;color:#a8bac9;gap:8px}
+nav a{padding:23px 16px;border-bottom:3px solid transparent;font-weight:600}
+[aria-current]{color:var(--mint);border-color:currentColor}
+select,input,#controls button{background:#1c2731;border:1px solid #344451}
+select,#close{margin-left:auto}
+main{align-items:flex-start;margin:32px 4vw;gap:3vw}
+aside{width:210px;position:sticky;top:24px;display:grid;gap:5px}
+aside button{display:flex;justify-content:space-between;align-items:center;color:#c6d1d9;gap:12px}
+aside span,small{font-size:13px;color:#a2b5c3}
+[aria-pressed=true]{background:#1c3937;color:var(--mint)}
+[aria-pressed=true] span{color:inherit}
+section{flex:1;min-width:0}
+#top{justify-content:space-between;margin-bottom:24px}
+h1,h2{font-size:clamp(22px,2vw,32px);letter-spacing:-.6px}
+input{width:min(40%,320px);cursor:text}
+input::placeholder{color:#9eb0bd}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(192px,1fr));gap:16px}
+#grid button{background:#19232c;border:1px solid var(--line);padding:0 0 13px;overflow:hidden;display:flex;flex-direction:column;text-align:left;align-items:flex-start;text-indent:0;font-weight:600;border-radius:11px}
+#grid button:hover{border-color:var(--mint)}
+#grid button>div,#stage{background:radial-gradient(ellipse at 50% 58%,#344553,#1d2934 80%);display:grid;place-items:center}
+#grid button>div{width:100%;aspect-ratio:1.25;position:relative;margin-bottom:12px}
+#grid button{padding-inline:14px}
+#grid button>div{width:calc(100% + 28px);margin-inline:-14px}
+#grid span{position:absolute;bottom:7px;right:7px;color:#cbdce5;background:#101821db;font:12px system-ui;padding:3px 7px;border-radius:4px}
+#grid img{position:absolute;width:94%;height:94%;object-fit:contain;image-rendering:pixelated}
+small{display:block;font-weight:400;margin-top:4px}
+dialog{width:min(1080px,94vw);max-height:92dvh;padding:18px;border:1px solid #435464;border-radius:14px;background:#141e27;color:inherit}
+dialog::backdrop{background:#050a10df}
+body:has(dialog[open]){overflow:hidden}
+#controls{gap:6px;margin-bottom:14px}
+#controls button{font-size:22px;line-height:1;min-width:44px}
+#layout{display:grid;grid-template-columns:56% 1fr;gap:24px}
+#stage{border-radius:9px;min-height:340px}
+#stage img{width:100%;height:clamp(340px,55vh,540px);object-fit:contain;image-rendering:pixelated}
+article{padding:8px 24px 16px 0;min-width:0}
+#code{color:var(--mint);overflow-wrap:anywhere}
+h2{margin-top:9px}
+p{color:#becbd6}
+#clips,#links{display:flex;gap:6px;flex-wrap:wrap;margin-top:18px}
+#clips button,#links button{border:1px solid #3b505e;font-size:14px;overflow-wrap:anywhere;max-width:100%}
+#links button{color:var(--mint);border:0;text-align:left;padding:3px}
+footer{margin-top:20px;gap:6px;flex-wrap:wrap}
+#download{background:var(--gold);color:#19232c;font-weight:650}
+@media(max-width:900px){
+main{display:block;margin:16px 3vw}
+aside{display:flex;position:static;width:auto;overflow:auto;white-space:nowrap;margin-bottom:18px}
+#grid{grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:10px}
+#layout{display:block}
+#stage{min-height:0}
+#stage img{height:35vh}
+article{padding:12px 0 0}
+header{flex-wrap:wrap;gap:8px;padding-top:10px}
+nav{order:4;width:100%;margin:0}
+nav a{padding:12px 8px}
+#top{flex-wrap:wrap;gap:10px}
+input{width:100%}
+strong{font-size:16px}
+select{padding:5px}
+}
