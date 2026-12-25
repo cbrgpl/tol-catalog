@@ -5,9 +5,14 @@ const lang = Object.hasOwn(library.labels, params.get('lang')) ? params.get('lan
 const t = library.labels[lang]
 const dialog = $('dialog')
 const groups = ['all','units','buildings','environment','abilities','effects','shots','auras','icons','textures']
+if (gallery) {
+  for (const item of library.items) {
+    item.movies = item.movies.filter(path => !path.startsWith('media/scenarios/'))
+  }
+}
 const source = library.items.filter(item => !gallery || item.movies.length)
-if (gallery) groups.splice(1,0,'scenarios')
-let group = gallery && location.hash==='#scenarios' ? 'scenarios' : 'all', visible, current
+if (!gallery) groups.splice(1,0,'scenarios')
+let group = !gallery && location.hash==='#scenarios' ? 'scenarios' : 'all', visible, current
 function matches(item,key) {
   if (key==='scenarios') return item.group!=='buildings' && item.movies[0]?.startsWith('media/scenarios/')
   return key==='all' || item.group===key
@@ -49,7 +54,7 @@ function render() {
   $('#grid').replaceChildren()
   for (const item of visible) {
     const card = button($('#grid'),item.title,()=>openItem(item))
-    const poster = gallery && item.poster ? item.poster : item.pics[0] || item.poster
+    const poster = group==='scenarios' ? item.poster : item.pics[0] || item.poster
     const img = Object.assign(new Image(),{loading:'lazy',alt:'',src:poster})
     const preview = document.createElement('div')
     preview.append(img)
@@ -74,7 +79,7 @@ function openItem(item) {
   $('#code').textContent=t[item.group]+' / '+item.id
   $('#doc').href=item.doc
   $('#clips').replaceChildren()
-  const files=gallery?[...item.movies,...item.pics]:[...item.pics,...item.movies]
+  const files=gallery ? item.movies : group==='scenarios' ? [...item.movies,...item.pics] : [...item.pics,...item.movies]
   for (const path of files) {
     const name=path.split('/').pop().split('.')[0]
     const scene=path.startsWith('media/scenarios/')
@@ -91,7 +96,7 @@ function openItem(item) {
   }
   $('#clips').firstChild.click()
   $('#links').replaceChildren()
-  for(const other of library.items) {
+  for(const other of source) {
     if (other!==item && (item.links.includes(other.id)||other.links.includes(item.id)||other.id===item.id))
       button($('#links'),t[other.group]+' · '+other.title,()=>openItem(other))
   }

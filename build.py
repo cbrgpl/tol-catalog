@@ -55,10 +55,28 @@ def entry(card, group):
                 pics=list(map(media,pics)),movies=list(map(media,movies)),doc=media(card))
 
 
+# Игровые состояния из clips.json и фазы боевых эффектов.
+GAME_CLIPS = {
+    'units': {'idle', 'move', 'attack', 'cast', 'death'},
+    'buildings': {'idle', 'attack', 'activate', 'damage', 'spawn', 'destroy', 'ruin-destroy', 'restore'},
+    'environment': {'idle', 'gust', 'strong-gust'},
+}
+EFFECT_PHASES = {'cast', 'projectile', 'impact', 'persistent', 'expire'}
+
+
+def is_clip(group, path):
+    file = Path(path)
+    if file.suffix == '.png':
+        return file.stem in EFFECT_PHASES
+    return file.stem.removesuffix('-alt') in GAME_CLIPS.get(group, ())
+
+
 def render(site, items):
     labels = {f.stem:json.loads(f.read_text()) for f in (ROOT/'i18n').glob('*.json')}
     assert len(labels)==9 and all(v.keys()==labels['ru'].keys() for v in labels.values())
     for item in items:
+        item['movies'] = [path for path in item['movies']
+                          if path.startswith('media/scenarios/') or is_clip(item['group'], path)]
         for path in [*item['pics'], *item['movies'], item['doc'], item.get('poster', item['doc'])]:
             if not (site/path).is_file():
                 raise FileNotFoundError(path)
