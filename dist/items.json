@@ -386,12 +386,8 @@
     "movies": [
       "media/units/cyber-wolf/gifs/motion.gif",
       "media/units/cyber-wolf/gifs/idle.gif",
-      "media/units/cyber-wolf/gifs/actions-compare.gif",
-      "media/units/cyber-wolf/gifs/actions-slow.gif",
       "media/units/cyber-wolf/gifs/attack.gif",
       "media/units/cyber-wolf/gifs/cast.gif",
-      "media/units/cyber-wolf/gifs/death-compare.gif",
-      "media/units/cyber-wolf/gifs/death-slow.gif",
       "media/units/cyber-wolf/gifs/death.gif",
       "media/units/cyber-wolf/gifs/move.gif",
       "media/units/cyber-wolf/gifs/views.gif"
