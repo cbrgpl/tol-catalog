@@ -59,7 +59,7 @@ def entry(card, group):
 GAME_CLIPS = {
     'units': {'idle', 'move', 'attack', 'cast', 'death'},
     'buildings': {'idle', 'attack', 'activate', 'damage', 'spawn', 'destroy', 'ruin-destroy', 'restore'},
-    'environment': {'idle', 'gust', 'strong-gust'},
+    'environment': {'idle'},
 }
 EFFECT_PHASES = {'cast', 'projectile', 'impact', 'persistent', 'expire'}
 

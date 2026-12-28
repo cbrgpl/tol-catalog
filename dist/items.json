@@ -3266,12 +3266,7 @@
       "media/environment/forest-spruce/scene/trimmed.png"
     ],
     "movies": [
-      "media/environment/forest-spruce/gifs/motion.gif",
-      "media/environment/forest-spruce/gifs/idle.gif",
-      "media/environment/forest-spruce/gifs/grove.gif",
-      "media/environment/forest-spruce/gifs/gust.gif",
-      "media/environment/forest-spruce/gifs/stabilization.gif",
-      "media/environment/forest-spruce/gifs/strong-gust.gif"
+      "media/environment/forest-spruce/gifs/idle.gif"
     ],
     "doc": "media/environment/forest-spruce/description.md"
   },
