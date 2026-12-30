@@ -83,8 +83,7 @@ function openItem(item) {
   for (const path of files) {
     const name=path.split('/').pop().split('.')[0]
     const scene=path.startsWith('media/scenarios/')
-    const label=scene?t.scenario:['master','icon'].includes(name)?t.image:
-      Object.hasOwn(t,name.replace('-alt',''))?t[name.replace('-alt','')]+(name.endsWith('-alt')?' B':''):name
+    const label=scene?t.scenario:['master','icon'].includes(name)?t.image:Object.hasOwn(t,name)?t[name]:name
     const b=button($('#clips'),label,()=>{
       $('#art').src=path
       $('#art').alt=item.title

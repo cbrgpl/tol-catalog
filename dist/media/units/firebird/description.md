@@ -39,6 +39,8 @@
 
 ## Движение
 
+[Режиссура четырёх действий](animations/readme.md) · [Сравнение](gifs/compare.gif) · [Профиль](gifs/profile.gif)
+
 [Исходная сцена](review/collection/models/firebird.blend) · [Риг](../../rigs/readme.md) · [Облёт](gifs/orbit.gif) · [Постановка в Blender](build/readme.md) · [Контракт экспорта](review/collection/models/exports/animation-contract.json)
 
 Время событий хранится в миллисекундах. На спрайте 192 px наземная опора около (96, 150). Внутри клипа позы считаются с нуля. Для импорта использовать тайминги атласа, а не округлённые кадры авторской сцены.

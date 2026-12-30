@@ -68,7 +68,7 @@ def is_clip(group, path):
     file = Path(path)
     if file.suffix == '.png':
         return file.stem in EFFECT_PHASES
-    return file.stem.removesuffix('-alt') in GAME_CLIPS.get(group, ())
+    return file.stem in GAME_CLIPS.get(group, ())
 
 
 def render(site, items):

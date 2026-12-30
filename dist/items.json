@@ -1,5 +1,23 @@
 [
   {
+    "id": "antimatter-phantom",
+    "group": "units",
+    "title": "Антиматериальный фантом",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/antimatter-phantom/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/antimatter-phantom/gifs/motion.gif",
+      "media/units/antimatter-phantom/gifs/idle.gif",
+      "media/units/antimatter-phantom/gifs/attack.gif",
+      "media/units/antimatter-phantom/gifs/death.gif",
+      "media/units/antimatter-phantom/gifs/move.gif"
+    ],
+    "doc": "media/units/antimatter-phantom/description.md"
+  },
+  {
     "id": "ash-devourer",
     "group": "units",
     "title": "Пепельный пожиратель",
@@ -11,12 +29,8 @@
     "movies": [
       "media/units/ash-devourer/gifs/motion.gif",
       "media/units/ash-devourer/gifs/idle.gif",
-      "media/units/ash-devourer/gifs/attack-alt.gif",
       "media/units/ash-devourer/gifs/attack.gif",
-      "media/units/ash-devourer/gifs/death-alt.gif",
       "media/units/ash-devourer/gifs/death.gif",
-      "media/units/ash-devourer/gifs/idle-alt.gif",
-      "media/units/ash-devourer/gifs/move-alt.gif",
       "media/units/ash-devourer/gifs/move.gif"
     ],
     "doc": "media/units/ash-devourer/description.md"
@@ -33,12 +47,8 @@
     "movies": [
       "media/units/astral-lancer/gifs/motion.gif",
       "media/units/astral-lancer/gifs/idle.gif",
-      "media/units/astral-lancer/gifs/attack-alt.gif",
       "media/units/astral-lancer/gifs/attack.gif",
-      "media/units/astral-lancer/gifs/death-alt.gif",
       "media/units/astral-lancer/gifs/death.gif",
-      "media/units/astral-lancer/gifs/idle-alt.gif",
-      "media/units/astral-lancer/gifs/move-alt.gif",
       "media/units/astral-lancer/gifs/move.gif"
     ],
     "doc": "media/units/astral-lancer/description.md"
@@ -55,12 +65,8 @@
     "movies": [
       "media/units/aurion-god-of-singularity/gifs/motion.gif",
       "media/units/aurion-god-of-singularity/gifs/idle.gif",
-      "media/units/aurion-god-of-singularity/gifs/attack-alt.gif",
       "media/units/aurion-god-of-singularity/gifs/attack.gif",
-      "media/units/aurion-god-of-singularity/gifs/death-alt.gif",
       "media/units/aurion-god-of-singularity/gifs/death.gif",
-      "media/units/aurion-god-of-singularity/gifs/idle-alt.gif",
-      "media/units/aurion-god-of-singularity/gifs/move-alt.gif",
       "media/units/aurion-god-of-singularity/gifs/move.gif"
     ],
     "doc": "media/units/aurion-god-of-singularity/description.md"
@@ -77,12 +83,8 @@
     "movies": [
       "media/units/azure-manticore/gifs/motion.gif",
       "media/units/azure-manticore/gifs/idle.gif",
-      "media/units/azure-manticore/gifs/attack-alt.gif",
       "media/units/azure-manticore/gifs/attack.gif",
-      "media/units/azure-manticore/gifs/death-alt.gif",
       "media/units/azure-manticore/gifs/death.gif",
-      "media/units/azure-manticore/gifs/idle-alt.gif",
-      "media/units/azure-manticore/gifs/move-alt.gif",
       "media/units/azure-manticore/gifs/move.gif"
     ],
     "doc": "media/units/azure-manticore/description.md"
@@ -99,12 +101,8 @@
     "movies": [
       "media/units/bone-chimera/gifs/motion.gif",
       "media/units/bone-chimera/gifs/idle.gif",
-      "media/units/bone-chimera/gifs/attack-alt.gif",
       "media/units/bone-chimera/gifs/attack.gif",
-      "media/units/bone-chimera/gifs/death-alt.gif",
       "media/units/bone-chimera/gifs/death.gif",
-      "media/units/bone-chimera/gifs/idle-alt.gif",
-      "media/units/bone-chimera/gifs/move-alt.gif",
       "media/units/bone-chimera/gifs/move.gif"
     ],
     "doc": "media/units/bone-chimera/description.md"
@@ -121,12 +119,8 @@
     "movies": [
       "media/units/bone-drone/gifs/motion.gif",
       "media/units/bone-drone/gifs/idle.gif",
-      "media/units/bone-drone/gifs/attack-alt.gif",
       "media/units/bone-drone/gifs/attack.gif",
-      "media/units/bone-drone/gifs/death-alt.gif",
       "media/units/bone-drone/gifs/death.gif",
-      "media/units/bone-drone/gifs/idle-alt.gif",
-      "media/units/bone-drone/gifs/move-alt.gif",
       "media/units/bone-drone/gifs/move.gif"
     ],
     "doc": "media/units/bone-drone/description.md"
@@ -143,15 +137,29 @@
     "movies": [
       "media/units/celestial-leviathan/gifs/motion.gif",
       "media/units/celestial-leviathan/gifs/idle.gif",
-      "media/units/celestial-leviathan/gifs/attack-alt.gif",
       "media/units/celestial-leviathan/gifs/attack.gif",
-      "media/units/celestial-leviathan/gifs/death-alt.gif",
       "media/units/celestial-leviathan/gifs/death.gif",
-      "media/units/celestial-leviathan/gifs/idle-alt.gif",
-      "media/units/celestial-leviathan/gifs/move-alt.gif",
       "media/units/celestial-leviathan/gifs/move.gif"
     ],
     "doc": "media/units/celestial-leviathan/description.md"
+  },
+  {
+    "id": "cherub-drone",
+    "group": "units",
+    "title": "Херувим-дрон",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/cherub-drone/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/cherub-drone/gifs/motion.gif",
+      "media/units/cherub-drone/gifs/idle.gif",
+      "media/units/cherub-drone/gifs/attack.gif",
+      "media/units/cherub-drone/gifs/death.gif",
+      "media/units/cherub-drone/gifs/move.gif"
+    ],
+    "doc": "media/units/cherub-drone/description.md"
   },
   {
     "id": "chrome-boar",
@@ -165,12 +173,8 @@
     "movies": [
       "media/units/chrome-boar/gifs/motion.gif",
       "media/units/chrome-boar/gifs/idle.gif",
-      "media/units/chrome-boar/gifs/attack-alt.gif",
       "media/units/chrome-boar/gifs/attack.gif",
-      "media/units/chrome-boar/gifs/death-alt.gif",
       "media/units/chrome-boar/gifs/death.gif",
-      "media/units/chrome-boar/gifs/idle-alt.gif",
-      "media/units/chrome-boar/gifs/move-alt.gif",
       "media/units/chrome-boar/gifs/move.gif"
     ],
     "doc": "media/units/chrome-boar/description.md"
@@ -187,12 +191,8 @@
     "movies": [
       "media/units/chrome-brute/gifs/motion.gif",
       "media/units/chrome-brute/gifs/idle.gif",
-      "media/units/chrome-brute/gifs/attack-alt.gif",
       "media/units/chrome-brute/gifs/attack.gif",
-      "media/units/chrome-brute/gifs/death-alt.gif",
       "media/units/chrome-brute/gifs/death.gif",
-      "media/units/chrome-brute/gifs/idle-alt.gif",
-      "media/units/chrome-brute/gifs/move-alt.gif",
       "media/units/chrome-brute/gifs/move.gif"
     ],
     "doc": "media/units/chrome-brute/description.md"
@@ -209,12 +209,8 @@
     "movies": [
       "media/units/chrono-adept/gifs/motion.gif",
       "media/units/chrono-adept/gifs/idle.gif",
-      "media/units/chrono-adept/gifs/attack-alt.gif",
       "media/units/chrono-adept/gifs/attack.gif",
-      "media/units/chrono-adept/gifs/death-alt.gif",
       "media/units/chrono-adept/gifs/death.gif",
-      "media/units/chrono-adept/gifs/idle-alt.gif",
-      "media/units/chrono-adept/gifs/move-alt.gif",
       "media/units/chrono-adept/gifs/move.gif"
     ],
     "doc": "media/units/chrono-adept/description.md"
@@ -231,12 +227,8 @@
     "movies": [
       "media/units/circuit-seraph/gifs/motion.gif",
       "media/units/circuit-seraph/gifs/idle.gif",
-      "media/units/circuit-seraph/gifs/attack-alt.gif",
       "media/units/circuit-seraph/gifs/attack.gif",
-      "media/units/circuit-seraph/gifs/death-alt.gif",
       "media/units/circuit-seraph/gifs/death.gif",
-      "media/units/circuit-seraph/gifs/idle-alt.gif",
-      "media/units/circuit-seraph/gifs/move-alt.gif",
       "media/units/circuit-seraph/gifs/move.gif"
     ],
     "doc": "media/units/circuit-seraph/description.md"
@@ -253,14 +245,9 @@
     "movies": [
       "media/units/circuit-volkhv/gifs/motion.gif",
       "media/units/circuit-volkhv/gifs/idle.gif",
-      "media/units/circuit-volkhv/gifs/attack-alt.gif",
       "media/units/circuit-volkhv/gifs/attack.gif",
-      "media/units/circuit-volkhv/gifs/cast-alt.gif",
       "media/units/circuit-volkhv/gifs/cast.gif",
-      "media/units/circuit-volkhv/gifs/death-alt.gif",
       "media/units/circuit-volkhv/gifs/death.gif",
-      "media/units/circuit-volkhv/gifs/idle-alt.gif",
-      "media/units/circuit-volkhv/gifs/move-alt.gif",
       "media/units/circuit-volkhv/gifs/move.gif"
     ],
     "doc": "media/units/circuit-volkhv/description.md"
@@ -277,12 +264,8 @@
     "movies": [
       "media/units/clockwork-archivist/gifs/motion.gif",
       "media/units/clockwork-archivist/gifs/idle.gif",
-      "media/units/clockwork-archivist/gifs/attack-alt.gif",
       "media/units/clockwork-archivist/gifs/attack.gif",
-      "media/units/clockwork-archivist/gifs/death-alt.gif",
       "media/units/clockwork-archivist/gifs/death.gif",
-      "media/units/clockwork-archivist/gifs/idle-alt.gif",
-      "media/units/clockwork-archivist/gifs/move-alt.gif",
       "media/units/clockwork-archivist/gifs/move.gif"
     ],
     "doc": "media/units/clockwork-archivist/description.md"
@@ -299,15 +282,29 @@
     "movies": [
       "media/units/copper-automaton/gifs/motion.gif",
       "media/units/copper-automaton/gifs/idle.gif",
-      "media/units/copper-automaton/gifs/attack-alt.gif",
       "media/units/copper-automaton/gifs/attack.gif",
-      "media/units/copper-automaton/gifs/death-alt.gif",
       "media/units/copper-automaton/gifs/death.gif",
-      "media/units/copper-automaton/gifs/idle-alt.gif",
-      "media/units/copper-automaton/gifs/move-alt.gif",
       "media/units/copper-automaton/gifs/move.gif"
     ],
     "doc": "media/units/copper-automaton/description.md"
+  },
+  {
+    "id": "crimson-cultist",
+    "group": "units",
+    "title": "Багровый культист",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/crimson-cultist/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/crimson-cultist/gifs/motion.gif",
+      "media/units/crimson-cultist/gifs/idle.gif",
+      "media/units/crimson-cultist/gifs/attack.gif",
+      "media/units/crimson-cultist/gifs/death.gif",
+      "media/units/crimson-cultist/gifs/move.gif"
+    ],
+    "doc": "media/units/crimson-cultist/description.md"
   },
   {
     "id": "crystal-engineer",
@@ -321,12 +318,8 @@
     "movies": [
       "media/units/crystal-engineer/gifs/motion.gif",
       "media/units/crystal-engineer/gifs/idle.gif",
-      "media/units/crystal-engineer/gifs/attack-alt.gif",
       "media/units/crystal-engineer/gifs/attack.gif",
-      "media/units/crystal-engineer/gifs/death-alt.gif",
       "media/units/crystal-engineer/gifs/death.gif",
-      "media/units/crystal-engineer/gifs/idle-alt.gif",
-      "media/units/crystal-engineer/gifs/move-alt.gif",
       "media/units/crystal-engineer/gifs/move.gif"
     ],
     "doc": "media/units/crystal-engineer/description.md"
@@ -345,8 +338,8 @@
       "media/units/cyber-bear/gifs/idle.gif",
       "media/units/cyber-bear/gifs/attack.gif",
       "media/units/cyber-bear/gifs/death.gif",
-      "media/units/cyber-bear/gifs/grass.gif",
       "media/units/cyber-bear/gifs/move.gif",
+      "media/units/cyber-bear/gifs/grass.gif",
       "media/units/cyber-bear/gifs/rot.gif",
       "media/units/cyber-bear/gifs/views.gif"
     ],
@@ -364,12 +357,8 @@
     "movies": [
       "media/units/cyber-berserker/gifs/motion.gif",
       "media/units/cyber-berserker/gifs/idle.gif",
-      "media/units/cyber-berserker/gifs/attack-alt.gif",
       "media/units/cyber-berserker/gifs/attack.gif",
-      "media/units/cyber-berserker/gifs/death-alt.gif",
       "media/units/cyber-berserker/gifs/death.gif",
-      "media/units/cyber-berserker/gifs/idle-alt.gif",
-      "media/units/cyber-berserker/gifs/move-alt.gif",
       "media/units/cyber-berserker/gifs/move.gif"
     ],
     "doc": "media/units/cyber-berserker/description.md"
@@ -406,12 +395,8 @@
     "movies": [
       "media/units/cyborg-zombie/gifs/motion.gif",
       "media/units/cyborg-zombie/gifs/idle.gif",
-      "media/units/cyborg-zombie/gifs/attack-alt.gif",
       "media/units/cyborg-zombie/gifs/attack.gif",
-      "media/units/cyborg-zombie/gifs/death-alt.gif",
       "media/units/cyborg-zombie/gifs/death.gif",
-      "media/units/cyborg-zombie/gifs/idle-alt.gif",
-      "media/units/cyborg-zombie/gifs/move-alt.gif",
       "media/units/cyborg-zombie/gifs/move.gif"
     ],
     "doc": "media/units/cyborg-zombie/description.md"
@@ -428,12 +413,8 @@
     "movies": [
       "media/units/death-knight/gifs/motion.gif",
       "media/units/death-knight/gifs/idle.gif",
-      "media/units/death-knight/gifs/attack-alt.gif",
       "media/units/death-knight/gifs/attack.gif",
-      "media/units/death-knight/gifs/death-alt.gif",
       "media/units/death-knight/gifs/death.gif",
-      "media/units/death-knight/gifs/idle-alt.gif",
-      "media/units/death-knight/gifs/move-alt.gif",
       "media/units/death-knight/gifs/move.gif"
     ],
     "doc": "media/units/death-knight/description.md"
@@ -450,14 +431,9 @@
     "movies": [
       "media/units/druzhinnik/gifs/motion.gif",
       "media/units/druzhinnik/gifs/idle.gif",
-      "media/units/druzhinnik/gifs/attack-alt.gif",
       "media/units/druzhinnik/gifs/attack.gif",
-      "media/units/druzhinnik/gifs/cast-alt.gif",
       "media/units/druzhinnik/gifs/cast.gif",
-      "media/units/druzhinnik/gifs/death-alt.gif",
       "media/units/druzhinnik/gifs/death.gif",
-      "media/units/druzhinnik/gifs/idle-alt.gif",
-      "media/units/druzhinnik/gifs/move-alt.gif",
       "media/units/druzhinnik/gifs/move.gif"
     ],
     "doc": "media/units/druzhinnik/description.md"
@@ -474,12 +450,8 @@
     "movies": [
       "media/units/eclipse-warden/gifs/motion.gif",
       "media/units/eclipse-warden/gifs/idle.gif",
-      "media/units/eclipse-warden/gifs/attack-alt.gif",
       "media/units/eclipse-warden/gifs/attack.gif",
-      "media/units/eclipse-warden/gifs/death-alt.gif",
       "media/units/eclipse-warden/gifs/death.gif",
-      "media/units/eclipse-warden/gifs/idle-alt.gif",
-      "media/units/eclipse-warden/gifs/move-alt.gif",
       "media/units/eclipse-warden/gifs/move.gif"
     ],
     "doc": "media/units/eclipse-warden/description.md"
@@ -496,12 +468,8 @@
     "movies": [
       "media/units/ether-witch/gifs/motion.gif",
       "media/units/ether-witch/gifs/idle.gif",
-      "media/units/ether-witch/gifs/attack-alt.gif",
       "media/units/ether-witch/gifs/attack.gif",
-      "media/units/ether-witch/gifs/death-alt.gif",
       "media/units/ether-witch/gifs/death.gif",
-      "media/units/ether-witch/gifs/idle-alt.gif",
-      "media/units/ether-witch/gifs/move-alt.gif",
       "media/units/ether-witch/gifs/move.gif"
     ],
     "doc": "media/units/ether-witch/description.md"
@@ -518,12 +486,8 @@
     "movies": [
       "media/units/fiber-fox/gifs/motion.gif",
       "media/units/fiber-fox/gifs/idle.gif",
-      "media/units/fiber-fox/gifs/attack-alt.gif",
       "media/units/fiber-fox/gifs/attack.gif",
-      "media/units/fiber-fox/gifs/death-alt.gif",
       "media/units/fiber-fox/gifs/death.gif",
-      "media/units/fiber-fox/gifs/idle-alt.gif",
-      "media/units/fiber-fox/gifs/move-alt.gif",
       "media/units/fiber-fox/gifs/move.gif"
     ],
     "doc": "media/units/fiber-fox/description.md"
@@ -540,11 +504,11 @@
     "movies": [
       "media/units/firebird/gifs/motion.gif",
       "media/units/firebird/gifs/idle.gif",
-      "media/units/firebird/gifs/actions.gif",
       "media/units/firebird/gifs/attack.gif",
       "media/units/firebird/gifs/death.gif",
-      "media/units/firebird/gifs/grass.gif",
       "media/units/firebird/gifs/move.gif",
+      "media/units/firebird/gifs/actions.gif",
+      "media/units/firebird/gifs/grass.gif",
       "media/units/firebird/gifs/orbit.gif",
       "media/units/firebird/gifs/views.gif"
     ],
@@ -581,12 +545,8 @@
     "movies": [
       "media/units/granite-besieger/gifs/motion.gif",
       "media/units/granite-besieger/gifs/idle.gif",
-      "media/units/granite-besieger/gifs/attack-alt.gif",
       "media/units/granite-besieger/gifs/attack.gif",
-      "media/units/granite-besieger/gifs/death-alt.gif",
       "media/units/granite-besieger/gifs/death.gif",
-      "media/units/granite-besieger/gifs/idle-alt.gif",
-      "media/units/granite-besieger/gifs/move-alt.gif",
       "media/units/granite-besieger/gifs/move.gif"
     ],
     "doc": "media/units/granite-besieger/description.md"
@@ -603,15 +563,29 @@
     "movies": [
       "media/units/hell-weaver/gifs/motion.gif",
       "media/units/hell-weaver/gifs/idle.gif",
-      "media/units/hell-weaver/gifs/attack-alt.gif",
       "media/units/hell-weaver/gifs/attack.gif",
-      "media/units/hell-weaver/gifs/death-alt.gif",
       "media/units/hell-weaver/gifs/death.gif",
-      "media/units/hell-weaver/gifs/idle-alt.gif",
-      "media/units/hell-weaver/gifs/move-alt.gif",
       "media/units/hell-weaver/gifs/move.gif"
     ],
     "doc": "media/units/hell-weaver/description.md"
+  },
+  {
+    "id": "hellhound",
+    "group": "units",
+    "title": "Адская гончая",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/hellhound/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/hellhound/gifs/motion.gif",
+      "media/units/hellhound/gifs/idle.gif",
+      "media/units/hellhound/gifs/attack.gif",
+      "media/units/hellhound/gifs/death.gif",
+      "media/units/hellhound/gifs/move.gif"
+    ],
+    "doc": "media/units/hellhound/description.md"
   },
   {
     "id": "hexapod-sentry",
@@ -625,15 +599,29 @@
     "movies": [
       "media/units/hexapod-sentry/gifs/motion.gif",
       "media/units/hexapod-sentry/gifs/idle.gif",
-      "media/units/hexapod-sentry/gifs/attack-alt.gif",
       "media/units/hexapod-sentry/gifs/attack.gif",
-      "media/units/hexapod-sentry/gifs/death-alt.gif",
       "media/units/hexapod-sentry/gifs/death.gif",
-      "media/units/hexapod-sentry/gifs/idle-alt.gif",
-      "media/units/hexapod-sentry/gifs/move-alt.gif",
       "media/units/hexapod-sentry/gifs/move.gif"
     ],
     "doc": "media/units/hexapod-sentry/description.md"
+  },
+  {
+    "id": "highway-biker",
+    "group": "units",
+    "title": "Магистральный байкер",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/highway-biker/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/highway-biker/gifs/motion.gif",
+      "media/units/highway-biker/gifs/idle.gif",
+      "media/units/highway-biker/gifs/attack.gif",
+      "media/units/highway-biker/gifs/death.gif",
+      "media/units/highway-biker/gifs/move.gif"
+    ],
+    "doc": "media/units/highway-biker/description.md"
   },
   {
     "id": "holo-succubus",
@@ -647,12 +635,8 @@
     "movies": [
       "media/units/holo-succubus/gifs/motion.gif",
       "media/units/holo-succubus/gifs/idle.gif",
-      "media/units/holo-succubus/gifs/attack-alt.gif",
       "media/units/holo-succubus/gifs/attack.gif",
-      "media/units/holo-succubus/gifs/death-alt.gif",
       "media/units/holo-succubus/gifs/death.gif",
-      "media/units/holo-succubus/gifs/idle-alt.gif",
-      "media/units/holo-succubus/gifs/move-alt.gif",
       "media/units/holo-succubus/gifs/move.gif"
     ],
     "doc": "media/units/holo-succubus/description.md"
@@ -669,12 +653,8 @@
     "movies": [
       "media/units/horned-cyberguard/gifs/motion.gif",
       "media/units/horned-cyberguard/gifs/idle.gif",
-      "media/units/horned-cyberguard/gifs/attack-alt.gif",
       "media/units/horned-cyberguard/gifs/attack.gif",
-      "media/units/horned-cyberguard/gifs/death-alt.gif",
       "media/units/horned-cyberguard/gifs/death.gif",
-      "media/units/horned-cyberguard/gifs/idle-alt.gif",
-      "media/units/horned-cyberguard/gifs/move-alt.gif",
       "media/units/horned-cyberguard/gifs/move.gif"
     ],
     "doc": "media/units/horned-cyberguard/description.md"
@@ -691,12 +671,8 @@
     "movies": [
       "media/units/hydraulic-minotaur/gifs/motion.gif",
       "media/units/hydraulic-minotaur/gifs/idle.gif",
-      "media/units/hydraulic-minotaur/gifs/attack-alt.gif",
       "media/units/hydraulic-minotaur/gifs/attack.gif",
-      "media/units/hydraulic-minotaur/gifs/death-alt.gif",
       "media/units/hydraulic-minotaur/gifs/death.gif",
-      "media/units/hydraulic-minotaur/gifs/idle-alt.gif",
-      "media/units/hydraulic-minotaur/gifs/move-alt.gif",
       "media/units/hydraulic-minotaur/gifs/move.gif"
     ],
     "doc": "media/units/hydraulic-minotaur/description.md"
@@ -713,12 +689,8 @@
     "movies": [
       "media/units/ice-circuit/gifs/motion.gif",
       "media/units/ice-circuit/gifs/idle.gif",
-      "media/units/ice-circuit/gifs/attack-alt.gif",
       "media/units/ice-circuit/gifs/attack.gif",
-      "media/units/ice-circuit/gifs/death-alt.gif",
       "media/units/ice-circuit/gifs/death.gif",
-      "media/units/ice-circuit/gifs/idle-alt.gif",
-      "media/units/ice-circuit/gifs/move-alt.gif",
       "media/units/ice-circuit/gifs/move.gif"
     ],
     "doc": "media/units/ice-circuit/description.md"
@@ -735,12 +707,8 @@
     "movies": [
       "media/units/implant-alchemist/gifs/motion.gif",
       "media/units/implant-alchemist/gifs/idle.gif",
-      "media/units/implant-alchemist/gifs/attack-alt.gif",
       "media/units/implant-alchemist/gifs/attack.gif",
-      "media/units/implant-alchemist/gifs/death-alt.gif",
       "media/units/implant-alchemist/gifs/death.gif",
-      "media/units/implant-alchemist/gifs/idle-alt.gif",
-      "media/units/implant-alchemist/gifs/move-alt.gif",
       "media/units/implant-alchemist/gifs/move.gif"
     ],
     "doc": "media/units/implant-alchemist/description.md"
@@ -757,12 +725,8 @@
     "movies": [
       "media/units/iron-boar/gifs/motion.gif",
       "media/units/iron-boar/gifs/idle.gif",
-      "media/units/iron-boar/gifs/attack-alt.gif",
       "media/units/iron-boar/gifs/attack.gif",
-      "media/units/iron-boar/gifs/death-alt.gif",
       "media/units/iron-boar/gifs/death.gif",
-      "media/units/iron-boar/gifs/idle-alt.gif",
-      "media/units/iron-boar/gifs/move-alt.gif",
       "media/units/iron-boar/gifs/move.gif"
     ],
     "doc": "media/units/iron-boar/description.md"
@@ -779,12 +743,8 @@
     "movies": [
       "media/units/kobold-collector/gifs/motion.gif",
       "media/units/kobold-collector/gifs/idle.gif",
-      "media/units/kobold-collector/gifs/attack-alt.gif",
       "media/units/kobold-collector/gifs/attack.gif",
-      "media/units/kobold-collector/gifs/death-alt.gif",
       "media/units/kobold-collector/gifs/death.gif",
-      "media/units/kobold-collector/gifs/idle-alt.gif",
-      "media/units/kobold-collector/gifs/move-alt.gif",
       "media/units/kobold-collector/gifs/move.gif"
     ],
     "doc": "media/units/kobold-collector/description.md"
@@ -801,12 +761,8 @@
     "movies": [
       "media/units/light-acolyte/gifs/motion.gif",
       "media/units/light-acolyte/gifs/idle.gif",
-      "media/units/light-acolyte/gifs/attack-alt.gif",
       "media/units/light-acolyte/gifs/attack.gif",
-      "media/units/light-acolyte/gifs/death-alt.gif",
       "media/units/light-acolyte/gifs/death.gif",
-      "media/units/light-acolyte/gifs/idle-alt.gif",
-      "media/units/light-acolyte/gifs/move-alt.gif",
       "media/units/light-acolyte/gifs/move.gif"
     ],
     "doc": "media/units/light-acolyte/description.md"
@@ -823,12 +779,8 @@
     "movies": [
       "media/units/liquid-metal-slime/gifs/motion.gif",
       "media/units/liquid-metal-slime/gifs/idle.gif",
-      "media/units/liquid-metal-slime/gifs/attack-alt.gif",
       "media/units/liquid-metal-slime/gifs/attack.gif",
-      "media/units/liquid-metal-slime/gifs/death-alt.gif",
       "media/units/liquid-metal-slime/gifs/death.gif",
-      "media/units/liquid-metal-slime/gifs/idle-alt.gif",
-      "media/units/liquid-metal-slime/gifs/move-alt.gif",
       "media/units/liquid-metal-slime/gifs/move.gif"
     ],
     "doc": "media/units/liquid-metal-slime/description.md"
@@ -845,12 +797,8 @@
     "movies": [
       "media/units/lunar-valkyrie/gifs/motion.gif",
       "media/units/lunar-valkyrie/gifs/idle.gif",
-      "media/units/lunar-valkyrie/gifs/attack-alt.gif",
       "media/units/lunar-valkyrie/gifs/attack.gif",
-      "media/units/lunar-valkyrie/gifs/death-alt.gif",
       "media/units/lunar-valkyrie/gifs/death.gif",
-      "media/units/lunar-valkyrie/gifs/idle-alt.gif",
-      "media/units/lunar-valkyrie/gifs/move-alt.gif",
       "media/units/lunar-valkyrie/gifs/move.gif"
     ],
     "doc": "media/units/lunar-valkyrie/description.md"
@@ -867,15 +815,29 @@
     "movies": [
       "media/units/magnetic-knight/gifs/motion.gif",
       "media/units/magnetic-knight/gifs/idle.gif",
-      "media/units/magnetic-knight/gifs/attack-alt.gif",
       "media/units/magnetic-knight/gifs/attack.gif",
-      "media/units/magnetic-knight/gifs/death-alt.gif",
       "media/units/magnetic-knight/gifs/death.gif",
-      "media/units/magnetic-knight/gifs/idle-alt.gif",
-      "media/units/magnetic-knight/gifs/move-alt.gif",
       "media/units/magnetic-knight/gifs/move.gif"
     ],
     "doc": "media/units/magnetic-knight/description.md"
+  },
+  {
+    "id": "matrix-lich",
+    "group": "units",
+    "title": "Лич матрицы",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/matrix-lich/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/matrix-lich/gifs/motion.gif",
+      "media/units/matrix-lich/gifs/idle.gif",
+      "media/units/matrix-lich/gifs/attack.gif",
+      "media/units/matrix-lich/gifs/death.gif",
+      "media/units/matrix-lich/gifs/move.gif"
+    ],
+    "doc": "media/units/matrix-lich/description.md"
   },
   {
     "id": "mecha-scorpion",
@@ -889,12 +851,8 @@
     "movies": [
       "media/units/mecha-scorpion/gifs/motion.gif",
       "media/units/mecha-scorpion/gifs/idle.gif",
-      "media/units/mecha-scorpion/gifs/attack-alt.gif",
       "media/units/mecha-scorpion/gifs/attack.gif",
-      "media/units/mecha-scorpion/gifs/death-alt.gif",
       "media/units/mecha-scorpion/gifs/death.gif",
-      "media/units/mecha-scorpion/gifs/idle-alt.gif",
-      "media/units/mecha-scorpion/gifs/move-alt.gif",
       "media/units/mecha-scorpion/gifs/move.gif"
     ],
     "doc": "media/units/mecha-scorpion/description.md"
@@ -911,15 +869,29 @@
     "movies": [
       "media/units/mercury-double/gifs/motion.gif",
       "media/units/mercury-double/gifs/idle.gif",
-      "media/units/mercury-double/gifs/attack-alt.gif",
       "media/units/mercury-double/gifs/attack.gif",
-      "media/units/mercury-double/gifs/death-alt.gif",
       "media/units/mercury-double/gifs/death.gif",
-      "media/units/mercury-double/gifs/idle-alt.gif",
-      "media/units/mercury-double/gifs/move-alt.gif",
       "media/units/mercury-double/gifs/move.gif"
     ],
     "doc": "media/units/mercury-double/description.md"
+  },
+  {
+    "id": "microchip-imp",
+    "group": "units",
+    "title": "Имп с микрочипом",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/microchip-imp/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/microchip-imp/gifs/motion.gif",
+      "media/units/microchip-imp/gifs/idle.gif",
+      "media/units/microchip-imp/gifs/attack.gif",
+      "media/units/microchip-imp/gifs/death.gif",
+      "media/units/microchip-imp/gifs/move.gif"
+    ],
+    "doc": "media/units/microchip-imp/description.md"
   },
   {
     "id": "morgath-chrome-king",
@@ -933,12 +905,8 @@
     "movies": [
       "media/units/morgath-chrome-king/gifs/motion.gif",
       "media/units/morgath-chrome-king/gifs/idle.gif",
-      "media/units/morgath-chrome-king/gifs/attack-alt.gif",
       "media/units/morgath-chrome-king/gifs/attack.gif",
-      "media/units/morgath-chrome-king/gifs/death-alt.gif",
       "media/units/morgath-chrome-king/gifs/death.gif",
-      "media/units/morgath-chrome-king/gifs/idle-alt.gif",
-      "media/units/morgath-chrome-king/gifs/move-alt.gif",
       "media/units/morgath-chrome-king/gifs/move.gif"
     ],
     "doc": "media/units/morgath-chrome-king/description.md"
@@ -955,12 +923,8 @@
     "movies": [
       "media/units/necron-lord-of-the-dead-net/gifs/motion.gif",
       "media/units/necron-lord-of-the-dead-net/gifs/idle.gif",
-      "media/units/necron-lord-of-the-dead-net/gifs/attack-alt.gif",
       "media/units/necron-lord-of-the-dead-net/gifs/attack.gif",
-      "media/units/necron-lord-of-the-dead-net/gifs/death-alt.gif",
       "media/units/necron-lord-of-the-dead-net/gifs/death.gif",
-      "media/units/necron-lord-of-the-dead-net/gifs/idle-alt.gif",
-      "media/units/necron-lord-of-the-dead-net/gifs/move-alt.gif",
       "media/units/necron-lord-of-the-dead-net/gifs/move.gif"
     ],
     "doc": "media/units/necron-lord-of-the-dead-net/description.md"
@@ -977,12 +941,8 @@
     "movies": [
       "media/units/neon-basilisk/gifs/motion.gif",
       "media/units/neon-basilisk/gifs/idle.gif",
-      "media/units/neon-basilisk/gifs/attack-alt.gif",
       "media/units/neon-basilisk/gifs/attack.gif",
-      "media/units/neon-basilisk/gifs/death-alt.gif",
       "media/units/neon-basilisk/gifs/death.gif",
-      "media/units/neon-basilisk/gifs/idle-alt.gif",
-      "media/units/neon-basilisk/gifs/move-alt.gif",
       "media/units/neon-basilisk/gifs/move.gif"
     ],
     "doc": "media/units/neon-basilisk/description.md"
@@ -999,12 +959,8 @@
     "movies": [
       "media/units/neon-goblin/gifs/motion.gif",
       "media/units/neon-goblin/gifs/idle.gif",
-      "media/units/neon-goblin/gifs/attack-alt.gif",
       "media/units/neon-goblin/gifs/attack.gif",
-      "media/units/neon-goblin/gifs/death-alt.gif",
       "media/units/neon-goblin/gifs/death.gif",
-      "media/units/neon-goblin/gifs/idle-alt.gif",
-      "media/units/neon-goblin/gifs/move-alt.gif",
       "media/units/neon-goblin/gifs/move.gif"
     ],
     "doc": "media/units/neon-goblin/description.md"
@@ -1021,12 +977,8 @@
     "movies": [
       "media/units/net-warlock/gifs/motion.gif",
       "media/units/net-warlock/gifs/idle.gif",
-      "media/units/net-warlock/gifs/attack-alt.gif",
       "media/units/net-warlock/gifs/attack.gif",
-      "media/units/net-warlock/gifs/death-alt.gif",
       "media/units/net-warlock/gifs/death.gif",
-      "media/units/net-warlock/gifs/idle-alt.gif",
-      "media/units/net-warlock/gifs/move-alt.gif",
       "media/units/net-warlock/gifs/move.gif"
     ],
     "doc": "media/units/net-warlock/description.md"
@@ -1043,12 +995,8 @@
     "movies": [
       "media/units/obsidian-automaton/gifs/motion.gif",
       "media/units/obsidian-automaton/gifs/idle.gif",
-      "media/units/obsidian-automaton/gifs/attack-alt.gif",
       "media/units/obsidian-automaton/gifs/attack.gif",
-      "media/units/obsidian-automaton/gifs/death-alt.gif",
       "media/units/obsidian-automaton/gifs/death.gif",
-      "media/units/obsidian-automaton/gifs/idle-alt.gif",
-      "media/units/obsidian-automaton/gifs/move-alt.gif",
       "media/units/obsidian-automaton/gifs/move.gif"
     ],
     "doc": "media/units/obsidian-automaton/description.md"
@@ -1065,12 +1013,8 @@
     "movies": [
       "media/units/orc-mercenary/gifs/motion.gif",
       "media/units/orc-mercenary/gifs/idle.gif",
-      "media/units/orc-mercenary/gifs/attack-alt.gif",
       "media/units/orc-mercenary/gifs/attack.gif",
-      "media/units/orc-mercenary/gifs/death-alt.gif",
       "media/units/orc-mercenary/gifs/death.gif",
-      "media/units/orc-mercenary/gifs/idle-alt.gif",
-      "media/units/orc-mercenary/gifs/move-alt.gif",
       "media/units/orc-mercenary/gifs/move.gif"
     ],
     "doc": "media/units/orc-mercenary/description.md"
@@ -1087,12 +1031,8 @@
     "movies": [
       "media/units/plasma-duelist/gifs/motion.gif",
       "media/units/plasma-duelist/gifs/idle.gif",
-      "media/units/plasma-duelist/gifs/attack-alt.gif",
       "media/units/plasma-duelist/gifs/attack.gif",
-      "media/units/plasma-duelist/gifs/death-alt.gif",
       "media/units/plasma-duelist/gifs/death.gif",
-      "media/units/plasma-duelist/gifs/idle-alt.gif",
-      "media/units/plasma-duelist/gifs/move-alt.gif",
       "media/units/plasma-duelist/gifs/move.gif"
     ],
     "doc": "media/units/plasma-duelist/description.md"
@@ -1109,12 +1049,8 @@
     "movies": [
       "media/units/plasma-mage/gifs/motion.gif",
       "media/units/plasma-mage/gifs/idle.gif",
-      "media/units/plasma-mage/gifs/attack-alt.gif",
       "media/units/plasma-mage/gifs/attack.gif",
-      "media/units/plasma-mage/gifs/death-alt.gif",
       "media/units/plasma-mage/gifs/death.gif",
-      "media/units/plasma-mage/gifs/idle-alt.gif",
-      "media/units/plasma-mage/gifs/move-alt.gif",
       "media/units/plasma-mage/gifs/move.gif"
     ],
     "doc": "media/units/plasma-mage/description.md"
@@ -1131,12 +1067,8 @@
     "movies": [
       "media/units/plasma-vortex/gifs/motion.gif",
       "media/units/plasma-vortex/gifs/idle.gif",
-      "media/units/plasma-vortex/gifs/attack-alt.gif",
       "media/units/plasma-vortex/gifs/attack.gif",
-      "media/units/plasma-vortex/gifs/death-alt.gif",
       "media/units/plasma-vortex/gifs/death.gif",
-      "media/units/plasma-vortex/gifs/idle-alt.gif",
-      "media/units/plasma-vortex/gifs/move-alt.gif",
       "media/units/plasma-vortex/gifs/move.gif"
     ],
     "doc": "media/units/plasma-vortex/description.md"
@@ -1153,12 +1085,8 @@
     "movies": [
       "media/units/porcelain-guard/gifs/motion.gif",
       "media/units/porcelain-guard/gifs/idle.gif",
-      "media/units/porcelain-guard/gifs/attack-alt.gif",
       "media/units/porcelain-guard/gifs/attack.gif",
-      "media/units/porcelain-guard/gifs/death-alt.gif",
       "media/units/porcelain-guard/gifs/death.gif",
-      "media/units/porcelain-guard/gifs/idle-alt.gif",
-      "media/units/porcelain-guard/gifs/move-alt.gif",
       "media/units/porcelain-guard/gifs/move.gif"
     ],
     "doc": "media/units/porcelain-guard/description.md"
@@ -1175,12 +1103,8 @@
     "movies": [
       "media/units/prism-drone/gifs/motion.gif",
       "media/units/prism-drone/gifs/idle.gif",
-      "media/units/prism-drone/gifs/attack-alt.gif",
       "media/units/prism-drone/gifs/attack.gif",
-      "media/units/prism-drone/gifs/death-alt.gif",
       "media/units/prism-drone/gifs/death.gif",
-      "media/units/prism-drone/gifs/idle-alt.gif",
-      "media/units/prism-drone/gifs/move-alt.gif",
       "media/units/prism-drone/gifs/move.gif"
     ],
     "doc": "media/units/prism-drone/description.md"
@@ -1197,12 +1121,8 @@
     "movies": [
       "media/units/protocol-archmage/gifs/motion.gif",
       "media/units/protocol-archmage/gifs/idle.gif",
-      "media/units/protocol-archmage/gifs/attack-alt.gif",
       "media/units/protocol-archmage/gifs/attack.gif",
-      "media/units/protocol-archmage/gifs/death-alt.gif",
       "media/units/protocol-archmage/gifs/death.gif",
-      "media/units/protocol-archmage/gifs/idle-alt.gif",
-      "media/units/protocol-archmage/gifs/move-alt.gif",
       "media/units/protocol-archmage/gifs/move.gif"
     ],
     "doc": "media/units/protocol-archmage/description.md"
@@ -1219,12 +1139,8 @@
     "movies": [
       "media/units/quantum-griffin/gifs/motion.gif",
       "media/units/quantum-griffin/gifs/idle.gif",
-      "media/units/quantum-griffin/gifs/attack-alt.gif",
       "media/units/quantum-griffin/gifs/attack.gif",
-      "media/units/quantum-griffin/gifs/death-alt.gif",
       "media/units/quantum-griffin/gifs/death.gif",
-      "media/units/quantum-griffin/gifs/idle-alt.gif",
-      "media/units/quantum-griffin/gifs/move-alt.gif",
       "media/units/quantum-griffin/gifs/move.gif"
     ],
     "doc": "media/units/quantum-griffin/description.md"
@@ -1241,12 +1157,8 @@
     "movies": [
       "media/units/reactor-demon/gifs/motion.gif",
       "media/units/reactor-demon/gifs/idle.gif",
-      "media/units/reactor-demon/gifs/attack-alt.gif",
       "media/units/reactor-demon/gifs/attack.gif",
-      "media/units/reactor-demon/gifs/death-alt.gif",
       "media/units/reactor-demon/gifs/death.gif",
-      "media/units/reactor-demon/gifs/idle-alt.gif",
-      "media/units/reactor-demon/gifs/move-alt.gif",
       "media/units/reactor-demon/gifs/move.gif"
     ],
     "doc": "media/units/reactor-demon/description.md"
@@ -1263,12 +1175,8 @@
     "movies": [
       "media/units/rift-spawn/gifs/motion.gif",
       "media/units/rift-spawn/gifs/idle.gif",
-      "media/units/rift-spawn/gifs/attack-alt.gif",
       "media/units/rift-spawn/gifs/attack.gif",
-      "media/units/rift-spawn/gifs/death-alt.gif",
       "media/units/rift-spawn/gifs/death.gif",
-      "media/units/rift-spawn/gifs/idle-alt.gif",
-      "media/units/rift-spawn/gifs/move-alt.gif",
       "media/units/rift-spawn/gifs/move.gif"
     ],
     "doc": "media/units/rift-spawn/description.md"
@@ -1304,12 +1212,8 @@
     "movies": [
       "media/units/rune-apprentice/gifs/motion.gif",
       "media/units/rune-apprentice/gifs/idle.gif",
-      "media/units/rune-apprentice/gifs/attack-alt.gif",
       "media/units/rune-apprentice/gifs/attack.gif",
-      "media/units/rune-apprentice/gifs/death-alt.gif",
       "media/units/rune-apprentice/gifs/death.gif",
-      "media/units/rune-apprentice/gifs/idle-alt.gif",
-      "media/units/rune-apprentice/gifs/move-alt.gif",
       "media/units/rune-apprentice/gifs/move.gif"
     ],
     "doc": "media/units/rune-apprentice/description.md"
@@ -1326,15 +1230,29 @@
     "movies": [
       "media/units/rune-golem/gifs/motion.gif",
       "media/units/rune-golem/gifs/idle.gif",
-      "media/units/rune-golem/gifs/attack-alt.gif",
       "media/units/rune-golem/gifs/attack.gif",
-      "media/units/rune-golem/gifs/death-alt.gif",
       "media/units/rune-golem/gifs/death.gif",
-      "media/units/rune-golem/gifs/idle-alt.gif",
-      "media/units/rune-golem/gifs/move-alt.gif",
       "media/units/rune-golem/gifs/move.gif"
     ],
     "doc": "media/units/rune-golem/description.md"
+  },
+  {
+    "id": "rune-smuggler",
+    "group": "units",
+    "title": "Рунный контрабандист",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/rune-smuggler/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/rune-smuggler/gifs/motion.gif",
+      "media/units/rune-smuggler/gifs/idle.gif",
+      "media/units/rune-smuggler/gifs/attack.gif",
+      "media/units/rune-smuggler/gifs/death.gif",
+      "media/units/rune-smuggler/gifs/move.gif"
+    ],
+    "doc": "media/units/rune-smuggler/description.md"
   },
   {
     "id": "sand-resonator",
@@ -1348,15 +1266,29 @@
     "movies": [
       "media/units/sand-resonator/gifs/motion.gif",
       "media/units/sand-resonator/gifs/idle.gif",
-      "media/units/sand-resonator/gifs/attack-alt.gif",
       "media/units/sand-resonator/gifs/attack.gif",
-      "media/units/sand-resonator/gifs/death-alt.gif",
       "media/units/sand-resonator/gifs/death.gif",
-      "media/units/sand-resonator/gifs/idle-alt.gif",
-      "media/units/sand-resonator/gifs/move-alt.gif",
       "media/units/sand-resonator/gifs/move.gif"
     ],
     "doc": "media/units/sand-resonator/description.md"
+  },
+  {
+    "id": "sarcophagus-walker",
+    "group": "units",
+    "title": "Саркофаговый странник",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/sarcophagus-walker/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/sarcophagus-walker/gifs/motion.gif",
+      "media/units/sarcophagus-walker/gifs/idle.gif",
+      "media/units/sarcophagus-walker/gifs/attack.gif",
+      "media/units/sarcophagus-walker/gifs/death.gif",
+      "media/units/sarcophagus-walker/gifs/move.gif"
+    ],
+    "doc": "media/units/sarcophagus-walker/description.md"
   },
   {
     "id": "servo-skeleton",
@@ -1370,12 +1302,8 @@
     "movies": [
       "media/units/servo-skeleton/gifs/motion.gif",
       "media/units/servo-skeleton/gifs/idle.gif",
-      "media/units/servo-skeleton/gifs/attack-alt.gif",
       "media/units/servo-skeleton/gifs/attack.gif",
-      "media/units/servo-skeleton/gifs/death-alt.gif",
       "media/units/servo-skeleton/gifs/death.gif",
-      "media/units/servo-skeleton/gifs/idle-alt.gif",
-      "media/units/servo-skeleton/gifs/move-alt.gif",
       "media/units/servo-skeleton/gifs/move.gif"
     ],
     "doc": "media/units/servo-skeleton/description.md"
@@ -1392,12 +1320,8 @@
     "movies": [
       "media/units/servo-spider/gifs/motion.gif",
       "media/units/servo-spider/gifs/idle.gif",
-      "media/units/servo-spider/gifs/attack-alt.gif",
       "media/units/servo-spider/gifs/attack.gif",
-      "media/units/servo-spider/gifs/death-alt.gif",
       "media/units/servo-spider/gifs/death.gif",
-      "media/units/servo-spider/gifs/idle-alt.gif",
-      "media/units/servo-spider/gifs/move-alt.gif",
       "media/units/servo-spider/gifs/move.gif"
     ],
     "doc": "media/units/servo-spider/description.md"
@@ -1414,12 +1338,8 @@
     "movies": [
       "media/units/singularity-angel/gifs/motion.gif",
       "media/units/singularity-angel/gifs/idle.gif",
-      "media/units/singularity-angel/gifs/attack-alt.gif",
       "media/units/singularity-angel/gifs/attack.gif",
-      "media/units/singularity-angel/gifs/death-alt.gif",
       "media/units/singularity-angel/gifs/death.gif",
-      "media/units/singularity-angel/gifs/idle-alt.gif",
-      "media/units/singularity-angel/gifs/move-alt.gif",
       "media/units/singularity-angel/gifs/move.gif"
     ],
     "doc": "media/units/singularity-angel/description.md"
@@ -1436,12 +1356,8 @@
     "movies": [
       "media/units/solar-paladin/gifs/motion.gif",
       "media/units/solar-paladin/gifs/idle.gif",
-      "media/units/solar-paladin/gifs/attack-alt.gif",
       "media/units/solar-paladin/gifs/attack.gif",
-      "media/units/solar-paladin/gifs/death-alt.gif",
       "media/units/solar-paladin/gifs/death.gif",
-      "media/units/solar-paladin/gifs/idle-alt.gif",
-      "media/units/solar-paladin/gifs/move-alt.gif",
       "media/units/solar-paladin/gifs/move.gif"
     ],
     "doc": "media/units/solar-paladin/description.md"
@@ -1458,12 +1374,8 @@
     "movies": [
       "media/units/spark-elemental/gifs/motion.gif",
       "media/units/spark-elemental/gifs/idle.gif",
-      "media/units/spark-elemental/gifs/attack-alt.gif",
       "media/units/spark-elemental/gifs/attack.gif",
-      "media/units/spark-elemental/gifs/death-alt.gif",
       "media/units/spark-elemental/gifs/death.gif",
-      "media/units/spark-elemental/gifs/idle-alt.gif",
-      "media/units/spark-elemental/gifs/move-alt.gif",
       "media/units/spark-elemental/gifs/move.gif"
     ],
     "doc": "media/units/spark-elemental/description.md"
@@ -1480,12 +1392,8 @@
     "movies": [
       "media/units/spectral-banshee/gifs/motion.gif",
       "media/units/spectral-banshee/gifs/idle.gif",
-      "media/units/spectral-banshee/gifs/attack-alt.gif",
       "media/units/spectral-banshee/gifs/attack.gif",
-      "media/units/spectral-banshee/gifs/death-alt.gif",
       "media/units/spectral-banshee/gifs/death.gif",
-      "media/units/spectral-banshee/gifs/idle-alt.gif",
-      "media/units/spectral-banshee/gifs/move-alt.gif",
       "media/units/spectral-banshee/gifs/move.gif"
     ],
     "doc": "media/units/spectral-banshee/description.md"
@@ -1502,12 +1410,8 @@
     "movies": [
       "media/units/star-colossus/gifs/motion.gif",
       "media/units/star-colossus/gifs/idle.gif",
-      "media/units/star-colossus/gifs/attack-alt.gif",
       "media/units/star-colossus/gifs/attack.gif",
-      "media/units/star-colossus/gifs/death-alt.gif",
       "media/units/star-colossus/gifs/death.gif",
-      "media/units/star-colossus/gifs/idle-alt.gif",
-      "media/units/star-colossus/gifs/move-alt.gif",
       "media/units/star-colossus/gifs/move.gif"
     ],
     "doc": "media/units/star-colossus/description.md"
@@ -1524,12 +1428,8 @@
     "movies": [
       "media/units/storm-trooper/gifs/motion.gif",
       "media/units/storm-trooper/gifs/idle.gif",
-      "media/units/storm-trooper/gifs/attack-alt.gif",
       "media/units/storm-trooper/gifs/attack.gif",
-      "media/units/storm-trooper/gifs/death-alt.gif",
       "media/units/storm-trooper/gifs/death.gif",
-      "media/units/storm-trooper/gifs/idle-alt.gif",
-      "media/units/storm-trooper/gifs/move-alt.gif",
       "media/units/storm-trooper/gifs/move.gif"
     ],
     "doc": "media/units/storm-trooper/description.md"
@@ -1546,12 +1446,8 @@
     "movies": [
       "media/units/street-shaman/gifs/motion.gif",
       "media/units/street-shaman/gifs/idle.gif",
-      "media/units/street-shaman/gifs/attack-alt.gif",
       "media/units/street-shaman/gifs/attack.gif",
-      "media/units/street-shaman/gifs/death-alt.gif",
       "media/units/street-shaman/gifs/death.gif",
-      "media/units/street-shaman/gifs/idle-alt.gif",
-      "media/units/street-shaman/gifs/move-alt.gif",
       "media/units/street-shaman/gifs/move.gif"
     ],
     "doc": "media/units/street-shaman/description.md"
@@ -1568,12 +1464,8 @@
     "movies": [
       "media/units/subway-ratman/gifs/motion.gif",
       "media/units/subway-ratman/gifs/idle.gif",
-      "media/units/subway-ratman/gifs/attack-alt.gif",
       "media/units/subway-ratman/gifs/attack.gif",
-      "media/units/subway-ratman/gifs/death-alt.gif",
       "media/units/subway-ratman/gifs/death.gif",
-      "media/units/subway-ratman/gifs/idle-alt.gif",
-      "media/units/subway-ratman/gifs/move-alt.gif",
       "media/units/subway-ratman/gifs/move.gif"
     ],
     "doc": "media/units/subway-ratman/description.md"
@@ -1590,12 +1482,8 @@
     "movies": [
       "media/units/synthetic-oracle/gifs/motion.gif",
       "media/units/synthetic-oracle/gifs/idle.gif",
-      "media/units/synthetic-oracle/gifs/attack-alt.gif",
       "media/units/synthetic-oracle/gifs/attack.gif",
-      "media/units/synthetic-oracle/gifs/death-alt.gif",
       "media/units/synthetic-oracle/gifs/death.gif",
-      "media/units/synthetic-oracle/gifs/idle-alt.gif",
-      "media/units/synthetic-oracle/gifs/move-alt.gif",
       "media/units/synthetic-oracle/gifs/move.gif"
     ],
     "doc": "media/units/synthetic-oracle/description.md"
@@ -1612,12 +1500,8 @@
     "movies": [
       "media/units/tarrax-reactor-dragon/gifs/motion.gif",
       "media/units/tarrax-reactor-dragon/gifs/idle.gif",
-      "media/units/tarrax-reactor-dragon/gifs/attack-alt.gif",
       "media/units/tarrax-reactor-dragon/gifs/attack.gif",
-      "media/units/tarrax-reactor-dragon/gifs/death-alt.gif",
       "media/units/tarrax-reactor-dragon/gifs/death.gif",
-      "media/units/tarrax-reactor-dragon/gifs/idle-alt.gif",
-      "media/units/tarrax-reactor-dragon/gifs/move-alt.gif",
       "media/units/tarrax-reactor-dragon/gifs/move.gif"
     ],
     "doc": "media/units/tarrax-reactor-dragon/description.md"
@@ -1634,12 +1518,8 @@
     "movies": [
       "media/units/technodruid/gifs/motion.gif",
       "media/units/technodruid/gifs/idle.gif",
-      "media/units/technodruid/gifs/attack-alt.gif",
       "media/units/technodruid/gifs/attack.gif",
-      "media/units/technodruid/gifs/death-alt.gif",
       "media/units/technodruid/gifs/death.gif",
-      "media/units/technodruid/gifs/idle-alt.gif",
-      "media/units/technodruid/gifs/move-alt.gif",
       "media/units/technodruid/gifs/move.gif"
     ],
     "doc": "media/units/technodruid/description.md"
@@ -1674,15 +1554,29 @@
     "movies": [
       "media/units/toxic-spore/gifs/motion.gif",
       "media/units/toxic-spore/gifs/idle.gif",
-      "media/units/toxic-spore/gifs/attack-alt.gif",
       "media/units/toxic-spore/gifs/attack.gif",
-      "media/units/toxic-spore/gifs/death-alt.gif",
       "media/units/toxic-spore/gifs/death.gif",
-      "media/units/toxic-spore/gifs/idle-alt.gif",
-      "media/units/toxic-spore/gifs/move-alt.gif",
       "media/units/toxic-spore/gifs/move.gif"
     ],
     "doc": "media/units/toxic-spore/description.md"
+  },
+  {
+    "id": "turbine-harpy",
+    "group": "units",
+    "title": "Турбинная гарпия",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/turbine-harpy/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/turbine-harpy/gifs/motion.gif",
+      "media/units/turbine-harpy/gifs/idle.gif",
+      "media/units/turbine-harpy/gifs/attack.gif",
+      "media/units/turbine-harpy/gifs/death.gif",
+      "media/units/turbine-harpy/gifs/move.gif"
+    ],
+    "doc": "media/units/turbine-harpy/description.md"
   },
   {
     "id": "veil-lynx",
@@ -1696,14 +1590,9 @@
     "movies": [
       "media/units/veil-lynx/gifs/motion.gif",
       "media/units/veil-lynx/gifs/idle.gif",
-      "media/units/veil-lynx/gifs/attack-alt.gif",
       "media/units/veil-lynx/gifs/attack.gif",
-      "media/units/veil-lynx/gifs/cast-alt.gif",
       "media/units/veil-lynx/gifs/cast.gif",
-      "media/units/veil-lynx/gifs/death-alt.gif",
       "media/units/veil-lynx/gifs/death.gif",
-      "media/units/veil-lynx/gifs/idle-alt.gif",
-      "media/units/veil-lynx/gifs/move-alt.gif",
       "media/units/veil-lynx/gifs/move.gif"
     ],
     "doc": "media/units/veil-lynx/description.md"
@@ -1720,12 +1609,8 @@
     "movies": [
       "media/units/vespera-digital-swarm-queen/gifs/motion.gif",
       "media/units/vespera-digital-swarm-queen/gifs/idle.gif",
-      "media/units/vespera-digital-swarm-queen/gifs/attack-alt.gif",
       "media/units/vespera-digital-swarm-queen/gifs/attack.gif",
-      "media/units/vespera-digital-swarm-queen/gifs/death-alt.gif",
       "media/units/vespera-digital-swarm-queen/gifs/death.gif",
-      "media/units/vespera-digital-swarm-queen/gifs/idle-alt.gif",
-      "media/units/vespera-digital-swarm-queen/gifs/move-alt.gif",
       "media/units/vespera-digital-swarm-queen/gifs/move.gif"
     ],
     "doc": "media/units/vespera-digital-swarm-queen/description.md"
@@ -1742,12 +1627,8 @@
     "movies": [
       "media/units/void-crystal/gifs/motion.gif",
       "media/units/void-crystal/gifs/idle.gif",
-      "media/units/void-crystal/gifs/attack-alt.gif",
       "media/units/void-crystal/gifs/attack.gif",
-      "media/units/void-crystal/gifs/death-alt.gif",
       "media/units/void-crystal/gifs/death.gif",
-      "media/units/void-crystal/gifs/idle-alt.gif",
-      "media/units/void-crystal/gifs/move-alt.gif",
       "media/units/void-crystal/gifs/move.gif"
     ],
     "doc": "media/units/void-crystal/description.md"
@@ -1764,15 +1645,29 @@
     "movies": [
       "media/units/void-ghoul/gifs/motion.gif",
       "media/units/void-ghoul/gifs/idle.gif",
-      "media/units/void-ghoul/gifs/attack-alt.gif",
       "media/units/void-ghoul/gifs/attack.gif",
-      "media/units/void-ghoul/gifs/death-alt.gif",
       "media/units/void-ghoul/gifs/death.gif",
-      "media/units/void-ghoul/gifs/idle-alt.gif",
-      "media/units/void-ghoul/gifs/move-alt.gif",
       "media/units/void-ghoul/gifs/move.gif"
     ],
     "doc": "media/units/void-ghoul/description.md"
+  },
+  {
+    "id": "walking-forge",
+    "group": "units",
+    "title": "Ходячая кузница",
+    "info": "",
+    "links": [],
+    "pics": [
+      "media/units/walking-forge/review/collection/master.png"
+    ],
+    "movies": [
+      "media/units/walking-forge/gifs/motion.gif",
+      "media/units/walking-forge/gifs/idle.gif",
+      "media/units/walking-forge/gifs/attack.gif",
+      "media/units/walking-forge/gifs/death.gif",
+      "media/units/walking-forge/gifs/move.gif"
+    ],
+    "doc": "media/units/walking-forge/description.md"
   },
   {
     "id": "winged-archdemon",
@@ -1786,12 +1681,8 @@
     "movies": [
       "media/units/winged-archdemon/gifs/motion.gif",
       "media/units/winged-archdemon/gifs/idle.gif",
-      "media/units/winged-archdemon/gifs/attack-alt.gif",
       "media/units/winged-archdemon/gifs/attack.gif",
-      "media/units/winged-archdemon/gifs/death-alt.gif",
       "media/units/winged-archdemon/gifs/death.gif",
-      "media/units/winged-archdemon/gifs/idle-alt.gif",
-      "media/units/winged-archdemon/gifs/move-alt.gif",
       "media/units/winged-archdemon/gifs/move.gif"
     ],
     "doc": "media/units/winged-archdemon/description.md"
@@ -1808,12 +1699,8 @@
     "movies": [
       "media/units/wired-wolf/gifs/motion.gif",
       "media/units/wired-wolf/gifs/idle.gif",
-      "media/units/wired-wolf/gifs/attack-alt.gif",
       "media/units/wired-wolf/gifs/attack.gif",
-      "media/units/wired-wolf/gifs/death-alt.gif",
       "media/units/wired-wolf/gifs/death.gif",
-      "media/units/wired-wolf/gifs/idle-alt.gif",
-      "media/units/wired-wolf/gifs/move-alt.gif",
       "media/units/wired-wolf/gifs/move.gif"
     ],
     "doc": "media/units/wired-wolf/description.md"
